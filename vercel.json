@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "other",
+  "framework": null,
   "buildCommand": "python3 deploy/build.py",
   "outputDirectory": "out",
   "redirects": [
