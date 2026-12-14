@@ -1358,5 +1358,277 @@
   "kunci": "C",
   "pembahasan": "Metrik tidak boleh disalin begitu saja; gunakan metrik umum (ITIL/COBIT) lalu petakan ke tujuan organisasi sendiri.",
   "ref": "Modul IT Enterprise hlm. 84–85"
+ },
+ {
+  "id": "IE-086",
+  "topik": "SAMM – kriteria",
+  "level": "C3",
+  "soal": "Dalam rapat IT Steering Committee, pimpinan BPS provinsi membahas urutan prioritas proyek TI tahun depan dan pembagian anggaran TI antarbidang. Pada model SAMM, kegiatan ini paling mencerminkan kriteria ...",
+  "opsi": {
+   "A": "Communications",
+   "B": "Partnership",
+   "C": "Skills",
+   "D": "Scope & Architecture",
+   "E": "Governance"
+  },
+  "kunci": "E",
+  "pembahasan": "Governance pada SAMM = diskusi formal tentang prioritas dan alokasi sumber daya TI (steering committee, manajemen investasi TI, kontrol anggaran).",
+  "ref": "Modul IT Enterprise hlm. 61–70"
+ },
+ {
+  "id": "IE-087",
+  "topik": "SAMM – analisis kesenjangan",
+  "level": "C4",
+  "soal": "Hasil pengukuran SAMM sebuah instansi: Communications 3,1; Value Measurements 2,8; Governance 2,6; Partnership 2,9; Scope & Architecture 2,0; Skills 2,7. Seluruh kriteria ditargetkan mencapai level 3. Prioritas perbaikan pertama yang paling beralasan adalah ...",
+  "opsi": {
+   "A": "Scope & Architecture, karena kesenjangannya terhadap target paling besar",
+   "B": "Communications, karena nilainya sudah paling tinggi sehingga paling mudah dinaikkan",
+   "C": "Governance, karena steering committee selalu menjadi prioritas utama",
+   "D": "Skills, karena aspek SDM selalu didahulukan dalam setiap perubahan",
+   "E": "Partnership, karena hubungan bisnis–TI menentukan semua kriteria lain"
+  },
+  "kunci": "A",
+  "pembahasan": "Analisis kesenjangan membandingkan kematangan yang diharapkan dengan realisasi. Gap terbesar ada pada Scope & Architecture (3 − 2,0 = 1,0), sehingga menjadi prioritas.",
+  "ref": "Modul IT Enterprise hlm. 61–70"
+ },
+ {
+  "id": "IE-088",
+  "topik": "COBIT – level kapabilitas",
+  "level": "C3",
+  "soal": "Proses pengelolaan insiden di sebuah instansi sudah dijalankan, dikelola, dan dibakukan sebagai proses standar yang diterapkan di seluruh unit, tetapi kinerjanya belum diukur dan dikendalikan secara kuantitatif. Menurut model kapabilitas proses COBIT 5, proses tersebut berada pada level ...",
+  "opsi": {
+   "A": "1 Performed",
+   "B": "3 Established",
+   "C": "2 Managed",
+   "D": "4 Predictable",
+   "E": "5 Optimizing"
+  },
+  "kunci": "B",
+  "pembahasan": "Level 3 Established = proses didefinisikan dan di-deploy sebagai proses standar (PA 3.1, 3.2). Pengukuran dan kontrol kuantitatif baru ada di level 4 Predictable.",
+  "ref": "Modul IT Enterprise hlm. 72–85"
+ },
+ {
+  "id": "IE-089",
+  "topik": "Strategi SI vs TI",
+  "level": "C3",
+  "soal": "Sebuah dokumen perencanaan menjawab pertanyaan \"aplikasi apa saja yang dibutuhkan fungsi statistik sosial untuk mendukung pendataan berbasis CAPI\" dan disusun dari sisi kebutuhan pengguna bisnis. Menurut Ward & Peppard, dokumen ini termasuk ...",
+  "opsi": {
+   "A": "Strategi bisnis",
+   "B": "Strategi teknologi informasi",
+   "C": "Strategi sistem informasi",
+   "D": "Strategi infrastruktur jaringan",
+   "E": "Strategi pengadaan perangkat keras"
+  },
+  "kunci": "C",
+  "pembahasan": "Strategi SI bersifat business based, demand oriented, application focused, dan menjawab *what is required*. Strategi TI menjawab *how it can be delivered* (supply oriented).",
+  "ref": "Modul IT Enterprise hlm. 86–95"
+ },
+ {
+  "id": "IE-090",
+  "topik": "EA – domain aplikasi",
+  "level": "C3",
+  "soal": "Saat menyusun domain arsitektur aplikasi, seorang anggota tim menuliskan versi DBMS, bahasa pemrograman, dan rancangan antarmuka setiap aplikasi secara rinci. Masukan yang paling tepat untuk anggota tim tersebut adalah ...",
+  "opsi": {
+   "A": "Sudah tepat, karena arsitektur aplikasi memang harus spesifik sampai level teknologi",
+   "B": "Rincian tersebut dipindahkan ke domain layanan agar terlihat oleh seluruh pengguna",
+   "C": "Rincian tersebut cukup ditulis pada domain data karena DBMS termasuk komponen data",
+   "D": "Domain aplikasi berisi kelompok kemampuan logis, bukan rancangan sistem atau teknologi",
+   "E": "Domain aplikasi dihapus saja karena isinya sudah tercakup dalam domain teknologi"
+  },
+  "kunci": "D",
+  "pembahasan": "Arsitektur aplikasi pada EA menggambarkan jenis sistem aplikasi sebagai grup logis kemampuan, tidak merancang sistem dan tidak merujuk teknologi khusus (aplikasinya stabil, teknologinya berubah). Pilihan teknologi ada di domain teknologi (Technology Portfolio Catalog).",
+  "ref": "Modul IT Enterprise hlm. 34–52"
+ },
+ {
+  "id": "IE-091",
+  "topik": "Arsitektur SPBE",
+  "level": "C2",
+  "soal": "Berikut ini merupakan domain Arsitektur SPBE sebagaimana diatur dalam Perpres 132/2022 tentang Arsitektur SPBE Nasional, kecuali ...",
+  "opsi": {
+   "A": "Proses Bisnis",
+   "B": "Data dan Informasi",
+   "C": "Organisasi dan SDM TI",
+   "D": "Keamanan SPBE",
+   "E": "Layanan SPBE"
+  },
+  "kunci": "C",
+  "pembahasan": "Domain Arsitektur SPBE: Proses Bisnis, Data dan Informasi, Infrastruktur SPBE, Aplikasi SPBE, Keamanan SPBE, Layanan SPBE. Organisasi/SDM bukan domain arsitektur SPBE (SDM termasuk manajemen SPBE).",
+  "ref": "Suplemen: Perpres 132/2022 (Arsitektur SPBE Nasional)"
+ },
+ {
+  "id": "IE-092",
+  "topik": "SPBE – aplikasi umum",
+  "level": "C3",
+  "soal": "Sebuah satuan kerja berencana membangun aplikasi naskah dinas elektronik sendiri, padahal aplikasi umum bidang kearsipan dinamis sudah ditetapkan dan tersedia secara nasional. Sikap yang sesuai dengan Perpres 95/2018 tentang SPBE adalah ...",
+  "opsi": {
+   "A": "Tetap membangun aplikasi sendiri karena merupakan kewenangan instansi",
+   "B": "Membangun aplikasi sendiri lalu mendaftarkannya sebagai aplikasi khusus",
+   "C": "Menunggu evaluasi SPBE tahun berikutnya sebelum mengambil keputusan",
+   "D": "Menggunakan aplikasi umum yang tersedia dan tidak membangun aplikasi sejenis",
+   "E": "Menyewa aplikasi komersial agar tidak perlu membangun maupun memakai aplikasi umum"
+  },
+  "kunci": "D",
+  "pembahasan": "Aplikasi Umum adalah aplikasi SPBE yang sama, standar, dan digunakan secara bagi pakai. Instansi wajib menggunakannya bila sudah tersedia dan tidak membangun aplikasi sejenis. Aplikasi khusus hanya untuk kebutuhan khas yang bukan kebutuhan instansi lain.",
+  "ref": "Suplemen: Perpres 95/2018 tentang SPBE"
+ },
+ {
+  "id": "IE-093",
+  "topik": "EA – roadmap",
+  "level": "C3",
+  "soal": "Tim EA telah memiliki daftar kesenjangan antara arsitektur saat ini dan target. Mereka kemudian menyusun workpackage dari solution architecture lengkap dengan tujuan, aksi, waktu, biaya, sumber daya, dan indikator. Tahap pengembangan EA yang sedang dikerjakan adalah ...",
+  "opsi": {
+   "A": "Persiapan (preliminary)",
+   "B": "Arsitektur as-is",
+   "C": "Arsitektur target",
+   "D": "Analisis kesenjangan",
+   "E": "Peta jalan (roadmap)"
+  },
+  "kunci": "E",
+  "pembahasan": "Roadmap memuat workpackage dari solution architecture beserta tujuan, aksi, struktur, waktu, biaya, sumber daya, dan indikator. Analisis kesenjangan sudah selesai sebelumnya.",
+  "ref": "Modul IT Enterprise hlm. 34–52"
+ },
+ {
+  "id": "IE-094",
+  "topik": "IT Governance – ITGI",
+  "level": "C2",
+  "soal": "Komponen IT Governance (ITGI) yang berfokus memastikan TI memberikan manfaat yang dijanjikan sesuai strategi, dengan mengoptimalkan biaya dan membuktikan nilai TI, adalah ...",
+  "opsi": {
+   "A": "Strategic alignment",
+   "B": "Value delivery",
+   "C": "Risk management",
+   "D": "Resource management",
+   "E": "Performance measurement"
+  },
+  "kunci": "B",
+  "pembahasan": "Value delivery = TI memberikan manfaat yang dijanjikan sesuai strategi, berfokus pada optimalisasi biaya dan pembuktian nilai intrinsik TI.",
+  "ref": "Modul IT Enterprise hlm. 72–85"
+ },
+ {
+  "id": "IE-095",
+  "topik": "Metrik ITIL",
+  "level": "C3",
+  "soal": "Kepala unit TI ingin melaporkan kepada pimpinan \"persentase pengguna yang menilai layanan helpdesk memuaskan\" dan \"biaya per tiket yang diselesaikan\". Kedua ukuran ini termasuk jenis metrik ...",
+  "opsi": {
+   "A": "Metrik layanan",
+   "B": "Metrik teknologi",
+   "C": "Metrik proses",
+   "D": "Metrik infrastruktur",
+   "E": "Metrik kapasitas"
+  },
+  "kunci": "A",
+  "pembahasan": "Metrik layanan mengukur kinerja end-to-end (survei kepuasan, biaya per transaksi) dan paling penting bagi manajemen. Metrik teknologi mengukur komponen, metrik proses mengukur aspek proses tertentu.",
+  "ref": "Modul IT Enterprise hlm. 72–85"
+ },
+ {
+  "id": "IE-096",
+  "topik": "Pengukuran kinerja TI",
+  "level": "C3",
+  "soal": "Dalam pengukuran kinerja TI pendataan survei, indikator \"jumlah petugas lapangan yang telah dilatih menggunakan aplikasi CAPI\" termasuk perspektif ...",
+  "opsi": {
+   "A": "Proses kinerja",
+   "B": "Proses pembelajaran",
+   "C": "Kinerja keuangan",
+   "D": "Kesehatan organisasi",
+   "E": "Kepuasan pelanggan"
+  },
+  "kunci": "B",
+  "pembahasan": "Pada contoh kasus Susenas di modul, proses pembelajaran = pelatihan petugas, sedangkan kesehatan organisasi = SDM pengguna TI.",
+  "ref": "Modul IT Enterprise hlm. 72–85"
+ },
+ {
+  "id": "IE-097",
+  "topik": "Evaluasi kinerja TI",
+  "level": "C4",
+  "soal": "Untuk mempercepat evaluasi, unit TI sebuah instansi menyalin seluruh KPI TI milik kementerian lain yang meraih predikat terbaik. Penilaian yang paling tepat atas langkah ini adalah ...",
+  "opsi": {
+   "A": "Kurang tepat; metrik harus diturunkan dari tujuan organisasi sendiri",
+   "B": "Tepat, karena KPI instansi yang berprestasi sudah teruji di lapangan",
+   "C": "Tepat, asalkan target angkanya diturunkan sedikit agar mudah dicapai",
+   "D": "Kurang tepat, karena KPI TI hanya boleh disusun oleh konsultan eksternal",
+   "E": "Tidak masalah, karena ISO telah menetapkan indikator kinerja TI yang baku"
+  },
+  "kunci": "A",
+  "pembahasan": "Modul menegaskan metrik tidak boleh disalin dari organisasi lain karena tujuan tiap organisasi unik. Gunakan metrik umum (ITIL/COBIT) lalu petakan ke tujuan sendiri. ISO tidak menentukan indikator spesifik.",
+  "ref": "Modul IT Enterprise hlm. 72–85"
+ },
+ {
+  "id": "IE-098",
+  "topik": "Fungsi anggaran",
+  "level": "C3",
+  "soal": "Kepala Bagian Umum membandingkan realisasi belanja TI triwulan III dengan rencana anggaran, lalu meminta koreksi pada pos yang menyimpang. Fungsi anggaran yang dijalankan adalah ...",
+  "opsi": {
+   "A": "Perencanaan",
+   "B": "Pelaksanaan",
+   "C": "Penganggaran ulang",
+   "D": "Pengawasan",
+   "E": "Akuntansi biaya"
+  },
+  "kunci": "D",
+  "pembahasan": "Tiga fungsi anggaran: perencanaan, pelaksanaan (pedoman kerja), dan pengawasan (membandingkan realisasi dengan rencana lalu melakukan koreksi).",
+  "ref": "Modul IT Enterprise hlm. 86–95"
+ },
+ {
+  "id": "IE-099",
+  "topik": "KAK",
+  "level": "C2",
+  "soal": "Dokumen yang menjelaskan apa, mengapa, siapa, kapan, di mana, bagaimana, dan berapa biaya suatu rencana pengadaan TI, berisi latar belakang, tujuan, ruang lingkup, masukan, dan hasil yang diharapkan, disebut ...",
+  "opsi": {
+   "A": "Business case investasi TI",
+   "B": "Service Level Agreement",
+   "C": "IT Strategic Plan (renstra TI)",
+   "D": "Rencana Kerja Tahunan unit",
+   "E": "Kerangka Acuan Kerja (KAK)"
+  },
+  "kunci": "E",
+  "pembahasan": "KAK memuat apa, mengapa, siapa, kapan, di mana, bagaimana, dan berapa biaya, dengan isi latar belakang, tujuan, ruang lingkup, masukan, dan hasil yang diharapkan.",
+  "ref": "Modul IT Enterprise hlm. 86–95"
+ },
+ {
+  "id": "IE-100",
+  "topik": "COBIT – tata kelola vs manajemen",
+  "level": "C3",
+  "soal": "Pimpinan instansi menilai pilihan investasi TI, menetapkan arah prioritasnya, lalu memantau apakah kinerja TI sesuai arah tersebut. Dalam COBIT 5, rangkaian kegiatan ini termasuk ...",
+  "opsi": {
+   "A": "Area manajemen dengan siklus Plan–Build–Run–Monitor",
+   "B": "Proses operasional layanan TI pada ITIL",
+   "C": "Area tata kelola dengan siklus Evaluate–Direct–Monitor",
+   "D": "Domain teknologi pada Enterprise Architecture",
+   "E": "Aktivitas service desk tingkat pertama"
+  },
+  "kunci": "C",
+  "pembahasan": "COBIT 5 memisahkan tata kelola (EDM: Evaluate, Direct, Monitor, dilakukan pimpinan/dewan) dari manajemen (PBRM: Plan, Build, Run, Monitor).",
+  "ref": "Modul IT Enterprise hlm. 72–85"
+ },
+ {
+  "id": "IE-101",
+  "topik": "GSBPM",
+  "level": "C3",
+  "soal": "Arsitektur bisnis target BPS mengacu pada GSBPM. Kegiatan membangun aplikasi CAPI, menyusun kuesioner elektronik, dan mengujinya sebelum pendataan lapangan dimulai termasuk fase ...",
+  "opsi": {
+   "A": "Design",
+   "B": "Collect",
+   "C": "Build",
+   "D": "Process",
+   "E": "Evaluate"
+  },
+  "kunci": "C",
+  "pembahasan": "Fase Build GSBPM mencakup membangun instrumen pengumpulan data dan komponen pemrosesan serta mengujinya. Collect adalah pelaksanaan pengumpulan data di lapangan.",
+  "ref": "Modul IT Enterprise hlm. 34–52 (kasus BPS); suplemen GSBPM v5.1"
+ },
+ {
+  "id": "IE-102",
+  "topik": "Komponen strategi TI",
+  "level": "C3",
+  "soal": "Tim Enterprise Architecture, tim manajemen layanan TI, dan bagian organisasi TI sering berbeda pendapat tentang prinsip dan standar yang harus diikuti. Di antara komponen utama strategi TI, komponen yang seharusnya menyediakan prinsip, kebijakan, dan standar sebagai acuan bersama adalah ...",
+  "opsi": {
+   "A": "Tata kelola TI",
+   "B": "Enterprise Architecture",
+   "C": "Manajemen layanan TI",
+   "D": "Organisasi (SDM) TI",
+   "E": "Rencana belanja TI"
+  },
+  "kunci": "A",
+  "pembahasan": "Tata kelola TI menyediakan prinsip, kebijakan, dan standar yang menjadi acuan EA, ITSM, dan Organisasi TI.",
+  "ref": "Modul IT Enterprise hlm. 5–21"
  }
 ]

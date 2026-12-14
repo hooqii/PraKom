@@ -1358,5 +1358,277 @@
   "kunci": "B",
   "pembahasan": "CDC mendeteksi perubahan sehingga replikasi cukup mengirim data yang berubah.",
   "ref": "Modul Pengelolaan Data hlm. 87–89"
+ },
+ {
+  "id": "PD-086",
+  "topik": "Data profiling",
+  "level": "C3",
+  "soal": "Sebelum menggabungkan data pegawai dari dua aplikasi, tim memeriksa format setiap kolom, jumlah nilai kosong dan nilai default (mis. tanggal lahir 01-01-1900), pola isian, serta kardinalitas kunci. Langkah integrasi data yang sedang dilakukan adalah ...",
+  "opsi": {
+   "A": "Requirement gathering",
+   "B": "Penyusunan business rule matching dan merging",
+   "C": "Perancangan solusi orkestrasi",
+   "D": "Purging data ganda",
+   "E": "Data profiling"
+  },
+  "kunci": "E",
+  "pembahasan": "Data profiling memeriksa format, null/blank/default, nilai tidak valid, pola dan kardinalitas, serta hubungan antar-dataset. Hasilnya menjadi dasar business rule untuk matching & merging.",
+  "ref": "Modul Pengelolaan Data hlm. 32–41"
+ },
+ {
+  "id": "PD-087",
+  "topik": "Pengarsipan vs purging",
+  "level": "C3",
+  "soal": "Data mentah survei tahun 2015 dipindahkan dari server produksi ke media penyimpanan tape, dan dapat dikembalikan bila suatu saat dibutuhkan untuk analisis ulang. Aktivitas pemeliharaan ini disebut ...",
+  "opsi": {
+   "A": "Purging",
+   "B": "Replikasi",
+   "C": "Pengarsipan",
+   "D": "Change data capture",
+   "E": "Retensi"
+  },
+  "kunci": "C",
+  "pembahasan": "Pengarsipan memindahkan data ke penyimpanan tidak langsung dan dapat dikembalikan. Purging menghapus total sehingga tidak dapat dikembalikan.",
+  "ref": "Modul Pengelolaan Data hlm. 87–95"
+ },
+ {
+  "id": "PD-088",
+  "topik": "Deferred update",
+  "level": "C3",
+  "soal": "Sebuah DBMS memakai teknik deferred update. Listrik padam saat sebuah transaksi belum mencapai commit. Saat pemulihan, terhadap transaksi tersebut ...",
+  "opsi": {
+   "A": "Tidak perlu undo karena perubahannya belum ditulis ke database",
+   "B": "Harus dilakukan undo karena perubahannya sudah tertulis di database",
+   "C": "Harus dilakukan undo dan redo sekaligus",
+   "D": "Harus dipulihkan dari shadow page",
+   "E": "Harus dipulihkan dari backup full terakhir"
+  },
+  "kunci": "A",
+  "pembahasan": "Pada deferred update, perubahan baru ditulis ke database setelah commit. Transaksi yang gagal sebelum commit tidak perlu di-undo; transaksi yang sudah commit mungkin perlu di-redo.",
+  "ref": "Modul Pengelolaan Data hlm. 87–95"
+ },
+ {
+  "id": "PD-089",
+  "topik": "Replikasi",
+  "level": "C3",
+  "soal": "Instansi membutuhkan salinan database di server sekunder dengan anggaran terbatas, dan masih dapat menoleransi kehilangan data beberapa menit terakhir bila server utama gagal. Teknik replikasi yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "Mirroring dengan two-phase commit",
+   "B": "Log shipping",
+   "C": "Shadow paging",
+   "D": "Purging berkala",
+   "E": "Clustering aktif-aktif"
+  },
+  "kunci": "B",
+  "pembahasan": "Log shipping menerapkan salinan log secara berkala ke server sekunder dan lebih murah. Mirroring langsung ke sekunder dengan two-phase commit, lebih mahal, untuk transaksi tinggi.",
+  "ref": "Modul Pengelolaan Data hlm. 87–95"
+ },
+ {
+  "id": "PD-090",
+  "topik": "Evaluasi model data mining",
+  "level": "C3",
+  "soal": "Model klasifikasi status pekerjaan menghasilkan pola dan tingkat ketepatan yang hampir sama ketika diuji pada data tahun yang berbeda. Kriteria evaluasi model yang ditunjukkan adalah ...",
+  "opsi": {
+   "A": "Akurasi",
+   "B": "Kegunaan",
+   "C": "Skalabilitas",
+   "D": "Kehandalan",
+   "E": "Interpretabilitas"
+  },
+  "kunci": "D",
+  "pembahasan": "Kriteria evaluasi model di modul: akurasi, kehandalan (pola yang sama pada dataset berbeda), dan kegunaan.",
+  "ref": "Modul Pengelolaan Data hlm. 49–57"
+ },
+ {
+  "id": "PD-091",
+  "topik": "Data mining – outlier",
+  "level": "C3",
+  "soal": "Tim pengolahan ingin menemukan isian kuesioner yang nilainya sangat menyimpang dari pola umum, misalnya pengeluaran rumah tangga yang ratusan kali lipat dari rata-rata, untuk diperiksa ulang. Fungsi data mining yang tepat adalah ...",
+  "opsi": {
+   "A": "Association analysis",
+   "B": "Outlier analysis",
+   "C": "Classification",
+   "D": "Trend and evolution analysis",
+   "E": "Characterization"
+  },
+  "kunci": "B",
+  "pembahasan": "Outlier analysis mendeteksi data yang menyimpang atau kejadian langka, termasuk deteksi penipuan dan kesalahan isian.",
+  "ref": "Modul Pengelolaan Data hlm. 49–57"
+ },
+ {
+  "id": "PD-092",
+  "topik": "Clustering",
+  "level": "C3",
+  "soal": "Analis ingin mengelompokkan kabupaten/kota ke dalam beberapa kelompok berdasarkan kemiripan indikator sosial-ekonomi tanpa label kelompok yang ditentukan sebelumnya. Algoritma yang sesuai adalah ...",
+  "opsi": {
+   "A": "K-Means",
+   "B": "Regresi linier",
+   "C": "Naive Bayes",
+   "D": "Apriori",
+   "E": "Decision tree"
+  },
+  "kunci": "A",
+  "pembahasan": "Clustering (tanpa label) memakai K-Means, Fuzzy C-Means, atau K-Medoids. Naive Bayes dan decision tree untuk klasifikasi (berlabel), Apriori untuk asosiasi.",
+  "ref": "Modul Pengelolaan Data hlm. 49–57"
+ },
+ {
+  "id": "PD-093",
+  "topik": "Level model data",
+  "level": "C3",
+  "soal": "Agar query laporan lebih cepat, DBA menambahkan kolom total yang sebenarnya dapat dihitung dari tabel lain (denormalisasi) dan membuat indeks pada kolom yang sering difilter. Pekerjaan ini berada pada tahap ...",
+  "opsi": {
+   "A": "Conceptual model",
+   "B": "Logical model",
+   "C": "Business model",
+   "D": "Model ERD",
+   "E": "Physical model"
+  },
+  "kunci": "E",
+  "pembahasan": "Physical model siap diimplementasikan pada RDBMS tertentu dan dapat didenormalisasi demi performa, termasuk indeks dan organisasi file. Normalisasi dilakukan di logical model.",
+  "ref": "Modul Pengelolaan Data hlm. 49–57, 77–86"
+ },
+ {
+  "id": "PD-094",
+  "topik": "Kategori entitas",
+  "level": "C3",
+  "soal": "Dalam pemodelan data layanan konsultasi statistik, entitas \"Pengaduan Layanan Data\" yang merekam kejadian keluhan pengguna termasuk kategori entitas ...",
+  "opsi": {
+   "A": "Who",
+   "B": "What",
+   "C": "Where",
+   "D": "Why",
+   "E": "How"
+  },
+  "kunci": "D",
+  "pembahasan": "Kategori Why berisi kejadian/transaksi (Order, Return, Complaint). How berisi dokumentasi kejadian (Contract, Invoice).",
+  "ref": "Modul Pengelolaan Data hlm. 49–57"
+ },
+ {
+  "id": "PD-095",
+  "topik": "Klasifikasi aset informasi",
+  "level": "C3",
+  "soal": "Berdasarkan contoh klasifikasi di modul, data gaji dan penilaian kinerja pegawai termasuk kelas informasi ... dan pihak ketiga yang mengaksesnya wajib menandatangani NDA.",
+  "opsi": {
+   "A": "Publik",
+   "B": "Terbatas",
+   "C": "Rahasia",
+   "D": "Internal umum",
+   "E": "Terbuka dengan syarat"
+  },
+  "kunci": "C",
+  "pembahasan": "Kelas rahasia mencakup IP address, password, rencana anggaran, data gaji & kinerja, serta data kesehatan pegawai; pihak ketiga wajib NDA.",
+  "ref": "Modul Pengelolaan Data hlm. 19–31"
+ },
+ {
+  "id": "PD-096",
+  "topik": "Kebijakan vs standar data",
+  "level": "C3",
+  "soal": "Ketentuan \"nama tabel ditulis dengan huruf kecil, dipisah garis bawah, dan diawali kode subject matter\" termasuk dokumen ...",
+  "opsi": {
+   "A": "Kebijakan data",
+   "B": "Prosedur",
+   "C": "Strategi data",
+   "D": "Standar data",
+   "E": "Pernyataan lingkup"
+  },
+  "kunci": "D",
+  "pembahasan": "Standar data adalah kesepakatan rinci tentang representasi, format, dan penamaan (mis. standar penamaan). Kebijakan berisi apa yang boleh/tidak; prosedur berisi langkah.",
+  "ref": "Modul Pengelolaan Data hlm. 12–18"
+ },
+ {
+  "id": "PD-097",
+  "topik": "Pengelolaan akses",
+  "level": "C3",
+  "soal": "Seorang pranata komputer dimutasi ke instansi lain. Berdasarkan contoh prosedur otorisasi di modul, hak akses akunnya harus dinonaktifkan paling lambat ...",
+  "opsi": {
+   "A": "1 hari",
+   "B": "3 hari",
+   "C": "14 hari",
+   "D": "30 hari",
+   "E": "7 hari"
+  },
+  "kunci": "E",
+  "pembahasan": "Contoh prosedur modul: akses pegawai mutasi dinonaktifkan maksimal 7 hari; review hak akses setiap 1 bulan; akses root/admin hanya untuk yang kompeten dengan pengalaman TI minimal 3 tahun dan persetujuan minimal Eselon 2.",
+  "ref": "Modul Pengelolaan Data hlm. 65–76"
+ },
+ {
+  "id": "PD-098",
+  "topik": "Retensi data",
+  "level": "C3",
+  "soal": "Tim menetapkan bahwa log akses aplikasi disimpan selama dua tahun lalu dihapus, dengan mempertimbangkan kebutuhan audit dan ketentuan hukum. Keputusan ini termasuk aktivitas pemeliharaan ...",
+  "opsi": {
+   "A": "Pengarsipan",
+   "B": "Change data capture",
+   "C": "Retensi",
+   "D": "Replikasi",
+   "E": "Resiliency"
+  },
+  "kunci": "C",
+  "pembahasan": "Retensi menetapkan berapa lama data disimpan; merupakan bagian dari physical design dan dapat berimplikasi hukum.",
+  "ref": "Modul Pengelolaan Data hlm. 87–95"
+ },
+ {
+  "id": "PD-099",
+  "topik": "Satu Data Indonesia",
+  "level": "C3",
+  "soal": "Data dari aplikasi kepegawaian, aset, dan statistik sektoral sulit digabungkan karena masing-masing memakai kode kabupaten/kota yang berbeda. Prinsip Satu Data Indonesia (Perpres 39/2019) yang paling relevan untuk mengatasinya adalah ...",
+  "opsi": {
+   "A": "Data harus memiliki metadata",
+   "B": "Data menggunakan kode referensi dan/atau data induk",
+   "C": "Data harus dipublikasikan sebagai data terbuka",
+   "D": "Data disimpan di Pusat Data Nasional",
+   "E": "Data dikelola oleh satu walidata nasional"
+  },
+  "kunci": "B",
+  "pembahasan": "Empat prinsip SDI: standar data, metadata, interoperabilitas, serta kode referensi dan/atau data induk. Kode wilayah yang seragam adalah kode referensi.",
+  "ref": "Suplemen: Perpres 39/2019 tentang Satu Data Indonesia"
+ },
+ {
+  "id": "PD-100",
+  "topik": "Peran Satu Data",
+  "level": "C2",
+  "soal": "Dalam Satu Data Indonesia, unit pada instansi yang melaksanakan pengumpulan, pemeriksaan, dan pengelolaan data dari produsen data serta menyebarluaskan data disebut ...",
+  "opsi": {
+   "A": "Walidata",
+   "B": "Pembina data",
+   "C": "Produsen data",
+   "D": "Forum Satu Data",
+   "E": "Pengguna data"
+  },
+  "kunci": "A",
+  "pembahasan": "Walidata mengumpulkan, memeriksa, dan mengelola data dari produsen data serta menyebarluaskannya. Produsen data menghasilkan data; pembina data (mis. BPS untuk data statistik) menetapkan standar.",
+  "ref": "Suplemen: Perpres 39/2019 tentang Satu Data Indonesia"
+ },
+ {
+  "id": "PD-101",
+  "topik": "Publikasi mikrodata & PDP",
+  "level": "C4",
+  "soal": "Mikrodata survei akan dibagikan kepada peneliti. Data memuat tanggal lahir lengkap, kode desa, jenis pekerjaan, dan jumlah anggota rumah tangga, tanpa nama. Langkah yang paling tepat sebelum dibagikan adalah ...",
+  "opsi": {
+   "A": "Langsung dibagikan, karena berkas tersebut tidak memuat nama responden",
+   "B": "Anonimisasi: tanggal lahir menjadi kelompok umur, level wilayah dinaikkan",
+   "C": "Mengenkripsi berkas lalu mengirimkan kunci dekripsi bersama berkasnya",
+   "D": "Menghapus kolom jumlah anggota rumah tangga, lalu membagikan sisanya",
+   "E": "Mengubah format berkas dari CSV menjadi PDF agar tidak mudah diolah"
+  },
+  "kunci": "B",
+  "pembahasan": "Kombinasi atribut dapat mengidentifikasi seseorang (data pribadi menurut UU 27/2022) dan melanggar kerahasiaan responden (UU 16/1997). Generalisasi dan agregasi mengurangi risiko re-identifikasi.",
+  "ref": "Suplemen: UU 27/2022 (PDP), UU 16/1997; Modul Pengelolaan Data hlm. 12–18"
+ },
+ {
+  "id": "PD-102",
+  "topik": "Checkpoint",
+  "level": "C2",
+  "soal": "Fasilitas DBMS yang menjadi titik sinkronisasi antara database dan log file, sehingga proses recovery tidak perlu menelusuri seluruh log dari awal, adalah ...",
+  "opsi": {
+   "A": "Shadow paging",
+   "B": "Incremental backup",
+   "C": "Change data capture",
+   "D": "Two-phase commit",
+   "E": "Checkpoint"
+  },
+  "kunci": "E",
+  "pembahasan": "Checkpoint adalah titik sinkronisasi database dan log; recovery cukup dimulai dari checkpoint terakhir sehingga lebih ringan.",
+  "ref": "Modul Pengelolaan Data hlm. 87–95"
  }
 ]

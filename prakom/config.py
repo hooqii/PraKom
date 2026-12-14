@@ -15,6 +15,7 @@ MODEL_PARAMS = DATA / "model_params.json"
 SSCASN_API = "https://api-rekrutmen.bkn.go.id"
 SSCASN_EVENTS = SSCASN_API + "/portal/api/event"
 SSCASN_SPF = SSCASN_API + "/portal/api/spf/{event_id}"
+SSCASN_TAHAPAN = SSCASN_API + "/portal/api/tahapan"  # jadwal per instansi (dipakai halaman beranda SSCASN)
 SSCASN_EVENT_NAME = "Seleksi CASN Nasional 2026"
 # Header yang sama dengan yang dikirim browser dari halaman resmi (CORS hanya
 # mengizinkan origin ini). Tidak ada token/kredensial.
@@ -25,8 +26,11 @@ SSCASN_HEADERS = {
     "Accept-Encoding": "gzip",
     "User-Agent": "prakom-monitor/0.1 (riset pribadi; polling jarang)",
 }
-# Frontend resmi meng-cache data 15 menit (ge=9e5 ms). Kita jauh lebih jarang:
-MIN_POLL_INTERVAL_HOURS = 6
+# Frontend resmi meng-cache data 15 menit (ge=9e5 ms), artinya setiap pengunjung mengunduh ulang tiap 15 menit.
+# Pemantauan otomatis (GitHub Actions) memakai 1 permintaan per jam: tetap jauh lebih jarang dari satu tab browser.
+MIN_POLL_INTERVAL_HOURS = 1
+# status.json ditulis ulang tanpa perubahan data paling sering tiap STATUS_REFRESH_HOURS (agar commit/deploy tidak tiap jam).
+STATUS_REFRESH_HOURS = 6
 
 # Field yang saat ini dikembalikan /portal/api/spf (2026-12-06). Field baru
 # akan dicatat sebagai "schema drift" -- mis. jika BKN menambah jumlah pelamar.

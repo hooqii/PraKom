@@ -9,7 +9,7 @@ BASE_CSS = r"""
 .viz-root{color-scheme:light;
  --paper:#F3EFE6;--page:#F3EFE6;--surface-1:#FBF9F4;--surface-2:#EAE5DA;--ink:#111111;--on-ink:#F3EFE6;
  --text-primary:#111111;--text-secondary:#5E5A52;--line:#111111;--grid:#DAD4C7;--axis:#9C968A;--border:rgba(17,17,17,.16);
- --accent:#E60026;--accent-soft:rgba(230,0,38,.10);--series-1:#111111;--series-2:#E60026;--muted:#CAC3B5;
+ --accent:#E60026;--accent-soft:rgba(230,0,38,.10);--series-1:#24519E;--series-2:#E60026;--muted:#CAC3B5;
  --good:#1F8A3A;--warning:#F2B705;--critical:#E60026;--ok-text:#176B2C;--bad-text:#C4001F;--sel:#FBE3E6;
  --gridline:rgba(17,17,17,.045);
  --f-display:"Anton","Zen Kaku Gothic New",Impact,"Arial Narrow",sans-serif;
@@ -19,7 +19,7 @@ BASE_CSS = r"""
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
  --paper:#0D0D0D;--page:#0D0D0D;--surface-1:#161616;--surface-2:#202020;--ink:#000;--on-ink:#F1ECE2;
  --text-primary:#F1ECE2;--text-secondary:#A39E94;--line:#F1ECE2;--grid:#2C2C2C;--axis:#4D4D4D;--border:rgba(241,236,226,.14);
- --accent:#FF2E45;--accent-soft:rgba(255,46,69,.14);--series-1:#F1ECE2;--series-2:#FF2E45;--muted:#3D3D3D;
+ --accent:#FF2E45;--accent-soft:rgba(255,46,69,.14);--series-1:#6E95F2;--series-2:#FF4D5E;--muted:#3D3D3D;
  --ok-text:#5BD27A;--bad-text:#FF7A8A;--sel:#3A0F16;--gridline:rgba(241,236,226,.035)}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0}
 .viz-root{background-color:var(--paper);
@@ -164,6 +164,26 @@ FOOT = ('<footer class="foot"><div class="in"><b>PRAKOM ACEH</b><span>Riset & be
 # bila dibuka langsung dari file, data disimpan di browser dan dikirim saat server aktif.
 SYNC_JS = r"""
 const API = location.protocol.startsWith("http") && ["localhost","127.0.0.1"].includes(location.hostname);
+// Pembaruan data otomatis: version.json berubah setiap kali data SSCASN/observasi berubah dan situs dibangun ulang.
+let DATA_VERSION="__DATA_VERSION__";
+// Halaman yang mendefinisikan window.onNewData (dashboard) memuat data.json & menggambar ulang di tempat;
+// halaman lain menampilkan tautan muat ulang.
+async function checkData(){
+  if(!location.protocol.startsWith("http")) return "static";
+  try{const r=await fetch("version.json?t="+Date.now(),{cache:"no-store"}); if(!r.ok) return "error";
+    const v=await r.json(); if(!v.data||v.data===DATA_VERSION) return "same";
+    const el=document.getElementById("syncState");
+    if(typeof window.onNewData==="function"){ const msg=await window.onNewData(v);
+      if(msg){ DATA_VERSION=v.data; if(el) el.textContent="● "+msg+" · "+new Date().toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"}); return "updated" } }
+    if(el) el.innerHTML='<a href="" onclick="location.reload();return false">● Data SSCASN baru tersedia · klik untuk memuat ulang</a>';
+    return "new";
+  }catch(e){return "error"}
+}
+function watchVersion(){
+  if(!location.protocol.startsWith("http")) return;
+  setInterval(checkData,5*60*1000); document.addEventListener("visibilitychange",()=>{if(!document.hidden) checkData()});
+}
+watchVersion();
 async function apiGet(p){ if(!API) return null; try{const r=await fetch(p,{cache:"no-store"}); return r.ok? r.json():null}catch(e){return null} }
 async function apiPost(p,body){ if(!API) return false; try{const r=await fetch(p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}); return r.ok}catch(e){return false} }
 async function flushPending(){
@@ -181,10 +201,40 @@ async function showSync(){
 """
 
 
+def data_version():
+    """Sidik data yang tampil di situs: arsip SSCASN terbaru, peristiwa status, dan observasi manual."""
+    import glob
+    import hashlib
+    import json
+    from .config import DATA, RAW
+    h = hashlib.sha1()
+    for pat in ("spf_bps_*.json", "tahapan_bps_*.json"):
+        files = sorted(glob.glob(str(RAW / "sscasn" / pat)))
+        h.update((files[-1].rsplit("/", 1)[-1] if files else "-").encode())
+    st = RAW / "sscasn" / "status.json"
+    if st.exists():
+        s = json.loads(st.read_text(encoding="utf-8"))
+        h.update(json.dumps([s.get("events"), s.get("ok"), s.get("last_change"), s.get("last_check"),
+                              s.get("quota_total")]).encode())
+    seed = DATA / "seed_observations.csv"
+    if seed.exists():
+        h.update(seed.read_bytes())
+    return h.hexdigest()[:12]
+
+
+def write_version():
+    import json
+    from datetime import datetime, timezone
+    from .config import OUT
+    OUT.mkdir(exist_ok=True)
+    (OUT / "version.json").write_text(json.dumps({"data": data_version(), "built_at": datetime.now(timezone.utc)
+                                                  .replace(microsecond=0).isoformat().replace("+00:00", "Z")}))
+
+
 def page(template, active, extra_css=""):
     """Isi placeholder bersama: <!--__HEAD__-->, /*__CSS__*/, <!--__NAV__-->, <!--__FOOT__-->, /*__SYNC__*/."""
     return (template.replace("<!--__HEAD__-->", HEAD, 1)
             .replace("/*__CSS__*/", BASE_CSS + NAV_CSS + extra_css, 1)
             .replace("<!--__NAV__-->", nav(active), 1)
             .replace("<!--__FOOT__-->", FOOT, 1)
-            .replace("/*__SYNC__*/", SYNC_JS, 1))
+            .replace("/*__SYNC__*/", SYNC_JS.replace("__DATA_VERSION__", data_version(), 1), 1))

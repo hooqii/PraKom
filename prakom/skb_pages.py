@@ -22,13 +22,15 @@ def build():
     con.close()
     paket = skb.load_paket()
     common = {"modules": skb.MODULES, "rules": skb.RULES, "personal": PERSONAL, "n_paket": skb.N_PAKET,
-              "official": skb.OFFICIAL, "unverified": skb.UNVERIFIED, "per_modul": per}
+              "official": skb.OFFICIAL, "unverified": skb.UNVERIFIED, "per_modul": per, "paket_label": skb.PAKET_LABEL}
     OUT.mkdir(exist_ok=True)
     b = page(BELAJAR, "belajar", BELAJAR_CSS).replace("/*__DATA__*/null", _embed(dict(common, materi=materi)), 1)
     (OUT / "belajar.html").write_text(b, encoding="utf-8")
     t = page(TRYOUT, "tryout", TRYOUT_CSS).replace(
         "/*__DATA__*/null", _embed(dict(common, bank=bank, snapshot=snap, paket=paket)), 1)
     (OUT / "tryout.html").write_text(t, encoding="utf-8")
+    from .web import write_version
+    write_version()
     return [OUT / "belajar.html", OUT / "tryout.html"], per
 
 
@@ -91,7 +93,7 @@ function render(){
   s+=`</div>`;
   const cur=D.materi.find(m=>m.key===key);
   if(cur) s+=`<nav class="toc" aria-label="Isi modul">${cur.toc.map(([a,t])=>`<a href="#${cur.key}" data-anchor="${a}">${esc(t)}</a>`).join("")}</nav>`;
-  s+=`<p class="small note">Suplemen Infrastruktur TI dan SI & Multimedia tidak ada di folder SKB_Materi; tersedia hanya sebagai soal latihan berlabel <b>suplemen</b>.</p>`;
+  s+=`<p class="small note">Materi bertanda <b>suplemen</b> (Infrastruktur TI, SI & Multimedia, Regulasi) tidak ada di folder SKB_Materi; disusun dari standar & peraturan umum, jadi verifikasi bila ragu.</p>`;
   side.innerHTML=s;
   side.querySelector(".mod.on")?.scrollIntoView({block:"nearest",inline:"center"});
   side.querySelectorAll("[data-anchor]").forEach(a=>a.onclick=e=>{e.preventDefault();const t=document.getElementById(a.dataset.anchor);
@@ -104,7 +106,7 @@ function render(){
     <div class="card"><table class="info">${D.official.map(([k,v,s])=>`<tr><td>${esc(k)} <span class="pill ok">Resmi</span></td><td>${esc(v)}<div class="small">${esc(s)}</div></td></tr>`).join("")}
     ${D.unverified.map(([k,v,s])=>`<tr><td>${esc(k)} <span class="pill warn">Belum terverifikasi</span></td><td>${esc(v)}<div class="small">${esc(s)}</div></td></tr>`).join("")}</table></div>
     <h2>Cara belajar yang disarankan</h2>
-    <ol><li><b>Baca ringkasan per modul</b> (menu modul), terutama bagian <i>Jebakan soal yang sering muncul</i>.</li>
+    <ol><li><b>Baca <a href="#FMT">Analisis Bentuk Soal SKB 2026</a></b> dulu, lalu ringkasan per modul (menu modul), terutama bagian <i>Jebakan soal yang sering muncul</i>.</li>
     <li><b>Latihan per modul</b> di halaman Tryout (umpan balik langsung + pembahasan) sampai akurasi ≥ 80%.</li>
     <li><b>Kerjakan Paket 1–${D.n_paket}</b> di halaman Tryout: tiap paket ${R.n_soal} soal / ${R.durasi_menit} menit seperti CAT, tanpa soal yang berulang antarpaket. Satu paket per sesi, beri jeda 1–2 hari untuk membahas soal yang salah sebelum paket berikutnya. Target tempo ±${Math.round(R.durasi_menit*60/R.n_soal)} detik/soal.</li>
     <li><b>Ulangi soal yang salah</b> (mode khusus di Tryout) dan baca ulang halaman modul yang dirujuk.</li>
@@ -117,9 +119,10 @@ function render(){
   } else {
     const i=D.materi.findIndex(x=>x.key===key), m=D.materi[i]; if(!m){location.hash="info";return}
     const nx=D.materi[i+1];
-    doc.innerHTML=`<p class="eyebrow"><span>Modul ${pad(i+1)} / ${pad(D.materi.length)}</span><span>${D.per_modul[m.key]} soal latihan</span></p><h1>${esc(m.judul)}</h1>
-    <div class="cta"><a class="btn primary" href="tryout.html#latihan=${m.key}">Latihan soal modul ini →</a></div>${m.html}
-    <div class="cta" style="margin-top:36px;border-top:3px solid var(--line);padding-top:18px"><a class="btn primary" href="tryout.html#latihan=${m.key}">Latihan soal modul ini →</a>${nx?`<a class="btn" href="#${nx.key}">Modul ${pad(i+2)}: ${esc(nx.judul)}</a>`:""}</div>`;
+    const lat=m.mod?`<a class="btn primary" href="tryout.html#latihan=${m.mod}">Latihan soal modul ini →</a>`:`<a class="btn primary" href="tryout.html">Ke Tryout →</a>`;
+    doc.innerHTML=`<p class="eyebrow"><span>Modul ${pad(i+1)} / ${pad(D.materi.length)}${m.suplemen?' · suplemen':''}</span><span>${m.mod?D.per_modul[m.mod]+" soal latihan":"Lintas modul"}</span></p><h1>${esc(m.judul)}</h1>
+    <div class="cta">${lat}</div>${m.html}
+    <div class="cta" style="margin-top:36px;border-top:3px solid var(--line);padding-top:18px">${lat}${nx?`<a class="btn" href="#${nx.key}">Modul ${pad(i+2)}: ${esc(nx.judul)}</a>`:""}</div>`;
   }
   window.scrollTo(0,0);
 }
@@ -266,7 +269,7 @@ function renderHome(){
   const pCards=PK.map(k=>{const st=paketStat(k);
     return `<div class="pk ${st.n?"done":""}">${st.n?`<span class="hanko" title="Sudah dikerjakan">済</span>`:""}
       <div class="pk-top"><span class="pk-l">Paket</span><span class="pk-n">${pad(k)}</span></div>
-      <div class="st">${st.n?`Dikerjakan ${st.n}× · terakhir ${st.last}/${R.skor_maks}`:"Belum dikerjakan"}</div>
+      ${(D.paket_label||{})[k]?`<div class="small"><b>${esc(D.paket_label[k])}</b></div>`:""}<div class="st">${st.n?`Dikerjakan ${st.n}× · terakhir ${st.last}/${R.skor_maks}`:"Belum dikerjakan"}</div>
       <div class="sc">${st.best!=null?st.best:"—"}<span class="small"> ${st.best!=null?"terbaik":""}</span></div>
       <button class="btn ${st.n?"":"primary"}" data-paket="${k}" aria-label="${st.n?"Ulangi":"Kerjakan"} Paket ${k}">${st.n?"Ulangi":"Kerjakan"}</button></div>`}).join("");
   app.innerHTML=`<header class="hero">
@@ -293,7 +296,7 @@ function renderHome(){
      <ul class="small" style="padding-left:18px"><li>Tidak ada umpan balik sampai selesai. Tandai <b>ragu-ragu</b> lalu kembali lewat grid nomor.</li>
      <li>Tidak ada pengurangan nilai → <b>jawab semua soal</b>.</li><li>Waktu habis = otomatis dikumpulkan. Aman bila halaman tertutup/ter-refresh.</li>
      <li>Topik soal disembunyikan selama ujian.</li><li>${esc(R.status)}</li></ul>
-     <p class="small">Sudah menyelesaikan kelima paket? Simulasi acak mengambil ${R.n_soal} soal dengan kisi-kisi yang sama dari seluruh bank, mengutamakan soal yang paling jarang Anda lihat.</p>
+     <p class="small">Sudah menyelesaikan semua ${PK.length} paket? Simulasi acak mengambil ${R.n_soal} soal dengan kisi-kisi yang sama dari seluruh bank, mengutamakan soal yang paling jarang Anda lihat.</p>
      <button class="btn" id="bTry" style="width:100%">Simulasi acak</button></div>
    <div class="card"><h3>Catat skor tryout SKD <span class="j" aria-hidden="true">記</span></h3><p class="small">Dipakai untuk proyeksi nilai akhir di dashboard (terbaik saat ini: ${D.snapshot.best_skd}).</p>
      <div class="skd-in"><label>TWK<input type="number" id="twk" min="0" max="150" inputmode="numeric"></label><label>TIU<input type="number" id="tiu" min="0" max="175" inputmode="numeric"></label><label>TKP<input type="number" id="tkp" min="0" max="225" inputmode="numeric"></label></div>

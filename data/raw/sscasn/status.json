@@ -1,0 +1,28 @@
+{
+ "last_check": "2026-12-14T15:58:45Z",
+ "ok": true,
+ "error": null,
+ "last_change": "2026-12-14T15:46:32Z",
+ "rows_total": 28683,
+ "rows_bps": 135,
+ "bps_quota_sum": 7285,
+ "target_rows": [
+  {
+   "formation_type": "UMUM",
+   "quota": 11,
+   "extra_fields": null
+  },
+  {
+   "formation_type": "PENYANDANG DISABILITAS",
+   "quota": 1,
+   "extra_fields": null
+  }
+ ],
+ "quota_total": 142954,
+ "new_keys": [],
+ "events": [],
+ "events_at": null,
+ "spf_file": "spf_bps_2026-12-14T154131Z.json",
+ "tahapan_file": "tahapan_bps_2026-12-14T154632Z.json",
+ "interval": "tiap jam (GitHub Actions)"
+}

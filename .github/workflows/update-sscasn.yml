@@ -1,0 +1,72 @@
+# Pemantauan otomatis data formasi & jadwal SSCASN (endpoint publik, tanpa kredensial).
+# Tiap jam: ambil data -> bila berubah, commit ke main -> Vercel otomatis deploy ulang situs.
+# Bila ada peristiwa penting (field jumlah pelamar muncul, kuota/jadwal BPS berubah) dibuka issue -> notifikasi GitHub.
+name: Update data SSCASN
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # tiap jam menit ke-17 (UTC); GitHub dapat menunda beberapa menit
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sscasn-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ambil data SSCASN (formasi + jadwal BPS)
+        id: up
+        env:
+          PRAKOM_DB_PATH: ${{ runner.temp }}/prakom.sqlite   # DB sementara; riwayat tryout pribadi tidak ikut
+        run: python3 run.py autoupdate
+
+      - name: Commit bila ada perubahan
+        if: steps.up.outputs.commit == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/sscasn
+          if git diff --cached --quiet; then echo "tidak ada perubahan"; exit 0; fi
+          git commit -m "data: pembaruan otomatis SSCASN ${{ steps.up.outputs.stamp }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Picu deploy Vercel (opsional, bila secret VERCEL_DEPLOY_HOOK diisi)
+        if: steps.up.outputs.commit == 'true'
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK" > /dev/null && echo "deploy hook dipicu"; else echo "tanpa deploy hook (Vercel deploy dari push)"; fi
+
+      - name: Buka issue untuk perubahan penting
+        if: steps.up.outputs.events != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENTS: ${{ steps.up.outputs.events }}
+          STAMP: ${{ steps.up.outputs.stamp }}
+        run: |
+          gh issue create \
+            --title "SSCASN berubah: ${EVENTS:0:90}" \
+            --body "Terdeteksi oleh pemantauan otomatis pada ${STAMP} (UTC).
+
+          ${EVENTS}
+
+          Detail: data/raw/sscasn/status.json · arsip terbaru di data/raw/sscasn/"
+
+      - name: Tandai gagal bila pengambilan data gagal
+        if: steps.up.outputs.ok != 'true'
+        run: |
+          echo "::warning::Pengambilan data SSCASN gagal (lihat log langkah 'Ambil data'). Status gagal sudah dicatat di status.json."

@@ -1103,5 +1103,277 @@
   "pembahasan": "Patch management yang baik: uji di staging, jadwalkan jendela pemeliharaan melalui manajemen perubahan, siapkan rollback.",
   "ref": "Suplemen: NIST SP 800-40",
   "suplemen": true
+ },
+ {
+  "id": "INF-066",
+  "topik": "Infrastruktur – Subnetting",
+  "level": "C3",
+  "soal": "Jaringan 10.20.0.0/24 akan dibagi agar setiap ruang memperoleh subnet yang mampu menampung 50 host. Prefix yang paling efisien untuk setiap subnet adalah ...",
+  "opsi": {
+   "A": "/25",
+   "B": "/26",
+   "C": "/27",
+   "D": "/28",
+   "E": "/29"
+  },
+  "kunci": "B",
+  "pembahasan": "/26 menyediakan 2^6 − 2 = 62 host (cukup untuk 50); /27 hanya 30 host. Pilih prefix terkecil yang masih mencukupi kebutuhan.",
+  "ref": "Suplemen Infrastruktur TI: pengalamatan IPv4 & CIDR",
+  "suplemen": true
+ },
+ {
+  "id": "INF-067",
+  "topik": "Infrastruktur – Subnetting",
+  "level": "C4",
+  "soal": "Sebuah komputer memiliki alamat 192.168.20.200/27. Alamat network dari subnet tempat komputer tersebut berada adalah ...",
+  "opsi": {
+   "A": "192.168.20.160",
+   "B": "192.168.20.199",
+   "C": "192.168.20.200",
+   "D": "192.168.20.192",
+   "E": "192.168.20.224"
+  },
+  "kunci": "D",
+  "pembahasan": "/27 berukuran blok 32: subnet .160–.191, .192–.223, dan seterusnya. Alamat .200 berada di subnet .192 (broadcast .223).",
+  "ref": "Suplemen Infrastruktur TI: pengalamatan IPv4 & CIDR",
+  "suplemen": true
+ },
+ {
+  "id": "INF-068",
+  "topik": "Infrastruktur – Tier data center",
+  "level": "C3",
+  "soal": "Pusat data harus tetap melayani ketika salah satu jalur daya atau pendingin dimatikan untuk pemeliharaan terjadwal, tetapi belum disyaratkan tahan terhadap sembarang kegagalan tak terduga. Menurut klasifikasi Uptime Institute, kebutuhan ini paling sesuai dengan ...",
+  "opsi": {
+   "A": "Tier I",
+   "B": "Tier II",
+   "C": "Tier IV",
+   "D": "Tier V",
+   "E": "Tier III"
+  },
+  "kunci": "E",
+  "pembahasan": "Tier III = concurrently maintainable (pemeliharaan tanpa mematikan layanan, ±99,982%). Tier IV = fault tolerant (±99,995%). Klasifikasi Uptime hanya sampai Tier IV.",
+  "ref": "Suplemen Infrastruktur TI: tier data center",
+  "suplemen": true
+ },
+ {
+  "id": "INF-069",
+  "topik": "Infrastruktur – RPO/RTO",
+  "level": "C3",
+  "soal": "Untuk server pengolahan sensus ditetapkan RPO 1 jam dan RTO 4 jam. Makna penetapan tersebut adalah ...",
+  "opsi": {
+   "A": "Data hilang paling banyak 1 jam terakhir; layanan pulih paling lama 4 jam",
+   "B": "Backup dilakukan tiap 4 jam dan layanan harus pulih paling lama 1 jam",
+   "C": "Server hanya boleh mati 1 jam per tahun dan backup disimpan selama 4 hari",
+   "D": "Layanan harus pulih dalam 1 jam dan data hilang paling banyak 4 jam terakhir",
+   "E": "Replikasi data dilakukan tiap 4 jam dengan uji restore dilakukan setiap 1 jam"
+  },
+  "kunci": "A",
+  "pembahasan": "RPO = batas data yang boleh hilang (menentukan frekuensi backup/replikasi ≤ 1 jam). RTO = batas lama layanan boleh mati (pulih ≤ 4 jam).",
+  "ref": "Suplemen Infrastruktur TI: kontinuitas layanan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-070",
+  "topik": "Infrastruktur – Backup",
+  "level": "C3",
+  "soal": "Kebijakan backup: full backup setiap Minggu malam dan differential backup setiap malam Senin–Sabtu. Server rusak pada Kamis siang. Agar data dipulihkan semutakhir mungkin, backup yang perlu di-restore adalah ...",
+  "opsi": {
+   "A": "Full Minggu saja",
+   "B": "Full Minggu dan differential Senin, Selasa, serta Rabu malam",
+   "C": "Full Minggu dan differential Rabu malam",
+   "D": "Differential Rabu malam saja",
+   "E": "Full Minggu dan differential Kamis malam"
+  },
+  "kunci": "C",
+  "pembahasan": "Differential berisi semua perubahan sejak full terakhir, sehingga cukup full Minggu + differential terbaru (Rabu malam). Pada incremental, semua backup sejak full harus di-restore berurutan.",
+  "ref": "Suplemen Infrastruktur TI: strategi backup",
+  "suplemen": true
+ },
+ {
+  "id": "INF-071",
+  "topik": "Infrastruktur – Availability",
+  "level": "C3",
+  "soal": "SLA bulanan sebuah layanan menjanjikan ketersediaan 99,9% untuk bulan dengan 30 hari. Downtime maksimum yang masih memenuhi SLA tersebut sekitar ...",
+  "opsi": {
+   "A": "43,2 menit",
+   "B": "4,3 menit",
+   "C": "7,2 jam",
+   "D": "8,76 jam",
+   "E": "72 menit"
+  },
+  "kunci": "A",
+  "pembahasan": "30 hari = 43.200 menit. 0,1% × 43.200 = 43,2 menit.",
+  "ref": "Suplemen Infrastruktur TI: ketersediaan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-072",
+  "topik": "Infrastruktur – Cloud",
+  "level": "C3",
+  "soal": "BPS provinsi menyewa mesin virtual pada layanan cloud model IaaS untuk menjalankan aplikasi web. Pihak yang bertanggung jawab memasang patch keamanan sistem operasi pada mesin virtual tersebut adalah ...",
+  "opsi": {
+   "A": "Penyedia cloud, karena seluruh lapisan dikelola penyedia",
+   "B": "Penyedia jaringan internet",
+   "C": "Instansi sebagai pelanggan",
+   "D": "Produsen perangkat keras server",
+   "E": "BSSN sebagai pembina keamanan siber"
+  },
+  "kunci": "C",
+  "pembahasan": "Pada IaaS, penyedia mengelola fisik, jaringan, dan virtualisasi; pelanggan mengelola OS, middleware, aplikasi, dan data, termasuk patch OS.",
+  "ref": "Suplemen Infrastruktur TI: NIST SP 800-145, shared responsibility",
+  "suplemen": true
+ },
+ {
+  "id": "INF-073",
+  "topik": "Infrastruktur – DR site",
+  "level": "C3",
+  "soal": "Layanan diseminasi data ditetapkan memiliki RTO beberapa menit saja sehingga harus segera dapat dialihkan bila pusat data utama lumpuh. Jenis DR site yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "Cold site",
+   "B": "Warm site",
+   "C": "Mobile site",
+   "D": "Tape vault",
+   "E": "Hot site"
+  },
+  "kunci": "E",
+  "pembahasan": "Hot site siap mengambil alih seketika dengan replikasi data real time (RTO sangat kecil, biaya tertinggi). Warm dan cold site memerlukan waktu pemulihan lebih lama.",
+  "ref": "Suplemen Infrastruktur TI: kontinuitas layanan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-074",
+  "topik": "Infrastruktur – Tanda tangan digital",
+  "level": "C3",
+  "soal": "Seorang pejabat menandatangani dokumen elektronik dengan tanda tangan digital. Penerima memverifikasi keaslian dan keutuhan dokumen tersebut menggunakan ...",
+  "opsi": {
+   "A": "Kunci privat pejabat penandatangan",
+   "B": "Kunci privat penerima",
+   "C": "Kunci publik penerima",
+   "D": "Kunci publik pejabat penandatangan",
+   "E": "Kunci simetris yang dibagikan bersama"
+  },
+  "kunci": "D",
+  "pembahasan": "Tanda tangan digital dibuat dengan kunci privat penandatangan dan diverifikasi dengan kunci publiknya (dari sertifikat digital), sehingga menjamin keaslian, keutuhan, dan nirsangkal.",
+  "ref": "Suplemen Infrastruktur TI: kriptografi & PKI",
+  "suplemen": true
+ },
+ {
+  "id": "INF-075",
+  "topik": "Infrastruktur – IDS/IPS",
+  "level": "C2",
+  "soal": "Perangkat keamanan yang dipasang in-line pada jalur trafik dan secara otomatis memblokir trafik yang cocok dengan pola serangan disebut ...",
+  "opsi": {
+   "A": "IDS",
+   "B": "IPS",
+   "C": "SIEM",
+   "D": "Proxy cache",
+   "E": "Honeypot"
+  },
+  "kunci": "B",
+  "pembahasan": "IPS (Intrusion Prevention System) berada in-line dan memblokir; IDS hanya mendeteksi dan memberi peringatan. SIEM mengorelasikan log.",
+  "ref": "Suplemen Infrastruktur TI: keamanan jaringan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-076",
+  "topik": "Infrastruktur – Zero trust",
+  "level": "C3",
+  "soal": "Kebijakan baru mewajibkan setiap akses ke aplikasi internal diverifikasi identitas, perangkat, dan otorisasinya dengan MFA, termasuk bagi pegawai yang terhubung dari jaringan kantor sendiri. Pendekatan keamanan ini disebut ...",
+  "opsi": {
+   "A": "Defense in depth",
+   "B": "Security through obscurity",
+   "C": "Zero trust",
+   "D": "Perimeter security",
+   "E": "Air gap"
+  },
+  "kunci": "C",
+  "pembahasan": "Zero trust: never trust, always verify. Tidak ada kepercayaan otomatis berdasarkan lokasi jaringan; setiap akses diverifikasi.",
+  "ref": "Suplemen Infrastruktur TI: keamanan infrastruktur",
+  "suplemen": true
+ },
+ {
+  "id": "INF-077",
+  "topik": "Infrastruktur – Container",
+  "level": "C3",
+  "soal": "Tim ingin menjalankan banyak layanan kecil (microservices) yang ringan, cepat dinyalakan, dan berbagi kernel sistem operasi host yang sama. Teknologi yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "Hypervisor tipe 2 dengan satu VM per layanan",
+   "B": "Container, misalnya Docker, dengan orkestrasi",
+   "C": "Server fisik terpisah untuk setiap layanan",
+   "D": "Emulator perangkat keras",
+   "E": "Dual boot sistem operasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Container berbagi kernel OS host sehingga lebih ringan dan cepat dibanding VM yang masing-masing membawa OS sendiri. Orkestrasinya misalnya Kubernetes.",
+  "ref": "Suplemen Infrastruktur TI: virtualisasi & container",
+  "suplemen": true
+ },
+ {
+  "id": "INF-078",
+  "topik": "Infrastruktur – Lokasi data",
+  "level": "C3",
+  "soal": "Sebuah instansi pemerintah berencana menyimpan seluruh data layanan publiknya pada penyedia cloud di luar negeri, padahal layanan serupa tersedia di dalam negeri. Menurut PP 71/2019, rencana ini ...",
+  "opsi": {
+   "A": "Diperbolehkan, asalkan penyedia cloud tersebut bersertifikat ISO/IEC 27001",
+   "B": "Diperbolehkan, karena lokasi penyimpanan data pemerintah tidak diatur khusus",
+   "C": "Diperbolehkan, bila rencana tersebut sudah disetujui oleh kepala unit TI",
+   "D": "Tidak sesuai, karena PSE lingkup publik wajib menyimpan datanya di Indonesia",
+   "E": "Tidak sesuai, karena instansi hanya boleh memakai server fisik milik sendiri"
+  },
+  "kunci": "D",
+  "pembahasan": "PP 71/2019: PSE lingkup publik wajib mengelola, memproses, dan/atau menyimpan sistem dan data elektronik di wilayah Indonesia, kecuali teknologinya tidak tersedia di dalam negeri.",
+  "ref": "Suplemen: PP 71/2019 tentang PSTE",
+  "suplemen": true
+ },
+ {
+  "id": "INF-079",
+  "topik": "Infrastruktur – Ransomware",
+  "level": "C4",
+  "soal": "Ransomware mengenkripsi server berkas sekaligus NAS backup yang selalu terhubung ke jaringan yang sama. Perbaikan arsitektur backup yang paling tepat untuk mencegah kejadian serupa adalah ...",
+  "opsi": {
+   "A": "Aturan 3-2-1 dengan salinan off-site yang offline/immutable dan uji restore",
+   "B": "Menambah kapasitas NAS backup yang sama agar dapat menyimpan lebih banyak versi",
+   "C": "Mengganti konfigurasi RAID 5 menjadi RAID 10 pada server berkas yang terdampak",
+   "D": "Menjalankan backup lebih sering, misalnya setiap jam, ke NAS yang sama",
+   "E": "Memindahkan berkas backup ke folder tersembunyi di dalam server berkas"
+  },
+  "kunci": "A",
+  "pembahasan": "Backup yang selalu terhubung ikut terenkripsi. Aturan 3-2-1 dengan salinan off-site yang offline/immutable menjamin data dapat dipulihkan. RAID bukan backup.",
+  "ref": "Suplemen Infrastruktur TI: strategi backup & keamanan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-080",
+  "topik": "Infrastruktur – VLAN",
+  "level": "C3",
+  "soal": "Kantor ingin memisahkan jaringan tamu dan jaringan pegawai yang memakai switch yang sama, sehingga broadcast keduanya tidak saling bercampur. Solusi yang tepat adalah ...",
+  "opsi": {
+   "A": "Menambahkan hub terpisah untuk tamu yang disambungkan ke switch yang sama",
+   "B": "Mengganti seluruh kabel UTP pada switch tersebut dengan kabel fiber optik",
+   "C": "Memberikan alamat IP publik kepada seluruh perangkat milik tamu",
+   "D": "Menonaktifkan layanan DHCP di seluruh jaringan kantor tersebut",
+   "E": "Membuat VLAN terpisah; lalu lintas antar-VLAN lewat router/switch L3"
+  },
+  "kunci": "E",
+  "pembahasan": "VLAN memisahkan broadcast domain secara logis pada switch yang sama. Lalu lintas antar-VLAN harus melewati router/switch L3 sehingga dapat dikendalikan.",
+  "ref": "Suplemen Infrastruktur TI: switching",
+  "suplemen": true
+ },
+ {
+  "id": "INF-081",
+  "topik": "Infrastruktur – DNS",
+  "level": "C3",
+  "soal": "Instansi memindahkan layanan surel ke server baru. Agar surel yang dikirim ke alamat @domain instansi diterima oleh server baru tersebut, record DNS yang harus diperbarui adalah ...",
+  "opsi": {
+   "A": "A",
+   "B": "MX",
+   "C": "CNAME",
+   "D": "PTR",
+   "E": "AAAA"
+  },
+  "kunci": "B",
+  "pembahasan": "Record MX menunjuk server surel penerima untuk suatu domain. A/AAAA memetakan nama ke IP, CNAME untuk alias, PTR untuk reverse lookup.",
+  "ref": "Suplemen Infrastruktur TI: DNS",
+  "suplemen": true
  }
 ]

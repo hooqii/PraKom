@@ -1358,5 +1358,277 @@
   "kunci": "C",
   "pembahasan": "Problem control mencari akar masalah dengan teknik seperti brainstorming, 5-Why, dan Ishikawa/fishbone (6M).",
   "ref": "Modul Manajemen Layanan TI hlm. 70–73"
+ },
+ {
+  "id": "ML-086",
+  "topik": "Prioritas insiden",
+  "level": "C3",
+  "soal": "Aplikasi pengolahan data survei mengalami gangguan yang menghentikan pekerjaan satu bidang (dampak tinggi), tetapi batas waktu pengolahan masih dua minggu lagi (urgensi sedang). Berdasarkan matriks prioritas di modul, prioritas insiden ini adalah ...",
+  "opsi": {
+   "A": "1",
+   "B": "3",
+   "C": "4",
+   "D": "5",
+   "E": "2"
+  },
+  "kunci": "E",
+  "pembahasan": "Prioritas = dampak × urgensi. Dampak High dengan urgensi Mid menghasilkan prioritas 2.",
+  "ref": "Modul Manajemen Layanan TI hlm. 61–76"
+ },
+ {
+  "id": "ML-087",
+  "topik": "Insiden berulang",
+  "level": "C4",
+  "soal": "Dalam satu bulan, server aplikasi presensi empat kali tidak dapat diakses, dan setiap kali tim hanya melakukan restart sehingga layanan pulih. Tindakan yang paling tepat menurut ITIL adalah ...",
+  "opsi": {
+   "A": "Tetap melakukan restart karena layanan selalu pulih dengan cepat",
+   "B": "Mencatatnya sebagai problem dan mencari akar masalahnya; restart dicatat sebagai workaround",
+   "C": "Mengganti server dengan unit baru tanpa melakukan analisis apa pun",
+   "D": "Menutup tiket insiden tanpa catatan agar statistik insiden tidak naik",
+   "E": "Mengajukan RFC untuk menghentikan layanan presensi elektronik sementara"
+  },
+  "kunci": "B",
+  "pembahasan": "Insiden berulang menjadi problem. Problem management mencari akar masalah (pencegahan), sementara restart didokumentasikan sebagai workaround/known error di KEDB.",
+  "ref": "Modul Manajemen Layanan TI hlm. 61–76"
+ },
+ {
+  "id": "ML-088",
+  "topik": "Availability",
+  "level": "C3",
+  "soal": "Layanan portal data disepakati beroperasi 720 jam dalam sebulan (AST). Selama bulan itu tercatat total downtime 7,2 jam. Tingkat ketersediaannya adalah ...",
+  "opsi": {
+   "A": "99,9%",
+   "B": "99,5%",
+   "C": "98,0%",
+   "D": "99,0%",
+   "E": "90,0%"
+  },
+  "kunci": "D",
+  "pembahasan": "Availability = (AST − downtime) / AST × 100% = (720 − 7,2)/720 × 100% = 99%.",
+  "ref": "Modul Manajemen Layanan TI hlm. 22–44"
+ },
+ {
+  "id": "ML-089",
+  "topik": "Business relationship management",
+  "level": "C3",
+  "soal": "Seorang account manager di unit TI rutin bertemu pimpinan setiap bidang untuk memahami kebutuhan utility dan warranty mereka serta mewakili unit TI dalam pembahasan portofolio layanan. Proses ITIL yang dijalankan adalah ...",
+  "opsi": {
+   "A": "Service level management",
+   "B": "Demand management process",
+   "C": "Business relationship management",
+   "D": "Supplier management process",
+   "E": "Service catalogue management"
+  },
+  "kunci": "C",
+  "pembahasan": "BRM membangun hubungan dengan pelanggan, memahami kebutuhan utility & warranty, mewakili penyedia layanan, dan dijalankan oleh account manager.",
+  "ref": "Modul Manajemen Layanan TI hlm. 4–21"
+ },
+ {
+  "id": "ML-090",
+  "topik": "Jenis SLA",
+  "level": "C3",
+  "soal": "Unit TI menyusun satu SLA khusus untuk Bidang Statistik Distribusi yang mencakup seluruh layanan yang dipakai bidang tersebut (surel, VPN, dan aplikasi pengolahan). Jenis SLA ini adalah ...",
+  "opsi": {
+   "A": "Customer-based SLA",
+   "B": "Service-based SLA",
+   "C": "Corporate-level SLA",
+   "D": "Operational Level Agreement",
+   "E": "Underpinning contract"
+  },
+  "kunci": "A",
+  "pembahasan": "Customer-based SLA = satu SLA untuk satu kelompok pengguna yang mencakup semua layanannya. Service-based = satu layanan untuk semua pengguna.",
+  "ref": "Modul Manajemen Layanan TI hlm. 22–44"
+ },
+ {
+  "id": "ML-091",
+  "topik": "Event management",
+  "level": "C3",
+  "soal": "Sistem monitoring mengirim notifikasi bahwa kapasitas storage server pengolahan telah terisi 85% dan terus naik. Kategori event ini adalah ...",
+  "opsi": {
+   "A": "Exception",
+   "B": "Informational",
+   "C": "Warning",
+   "D": "Incident",
+   "E": "Problem"
+  },
+  "kunci": "C",
+  "pembahasan": "Warning = kondisi yang akan menimbulkan kegagalan bila dibiarkan, bersifat proaktif (mis. memori 90%). Exception = galat yang harus segera ditangani.",
+  "ref": "Modul Manajemen Layanan TI hlm. 61–76"
+ },
+ {
+  "id": "ML-092",
+  "topik": "Katalog layanan",
+  "level": "C3",
+  "soal": "Unit TI menyusun katalog yang memuat komponen, server, basis data, dan konfigurasi yang mendukung setiap layanan, dan katalog ini hanya dapat diakses oleh staf TI tertentu. Katalog tersebut adalah ...",
+  "opsi": {
+   "A": "Katalog layanan teknis",
+   "B": "Katalog layanan bisnis",
+   "C": "Service pipeline",
+   "D": "Service portfolio",
+   "E": "Retired services"
+  },
+  "kunci": "A",
+  "pembahasan": "Katalog layanan teknis memuat komponen dan konfigurasi pendukung serta hanya diakses pihak tertentu. Katalog layanan bisnis terlihat oleh pengguna dan dikaitkan dengan unit dan proses bisnis.",
+  "ref": "Modul Manajemen Layanan TI hlm. 22–44"
+ },
+ {
+  "id": "ML-093",
+  "topik": "Otorisasi perubahan",
+  "level": "C3",
+  "soal": "Unit TI mengusulkan migrasi seluruh aplikasi ke platform baru yang berdampak besar dan memerlukan tambahan anggaran signifikan. Menurut modul, perubahan seperti ini memerlukan ...",
+  "opsi": {
+   "A": "Otorisasi middle management melalui RFC biasa",
+   "B": "Persetujuan service desk karena menyangkut pengguna",
+   "C": "Cukup dicatat sebagai standard change",
+   "D": "Persetujuan vendor platform baru",
+   "E": "Change proposal yang disetujui top management"
+  },
+  "kunci": "E",
+  "pembahasan": "Perubahan berdampak besar atau berimplikasi finansial memerlukan change proposal yang disetujui top management; perubahan berdampak kecil cukup diotorisasi middle management.",
+  "ref": "Modul Manajemen Layanan TI hlm. 45–60"
+ },
+ {
+  "id": "ML-094",
+  "topik": "7R",
+  "level": "C2",
+  "soal": "Saat menilai sebuah RFC, Change Advisory Board menanyakan \"apakah perubahan ini bergantung pada atau berbenturan dengan perubahan lain yang sedang berjalan?\". Pertanyaan ini termasuk unsur 7R ...",
+  "opsi": {
+   "A": "Raised",
+   "B": "Reason",
+   "C": "Return",
+   "D": "Relationship",
+   "E": "Resources"
+  },
+  "kunci": "D",
+  "pembahasan": "Relationship = keterkaitan perubahan dengan perubahan lain. Unsur 7R: Raised, Reason, Return, Resources, Responsible, Relationship, Risks.",
+  "ref": "Modul Manajemen Layanan TI hlm. 45–60"
+ },
+ {
+  "id": "ML-095",
+  "topik": "Rilis & penerapan",
+  "level": "C3",
+  "soal": "Setelah aplikasi monitoring lapangan versi baru diterapkan, tim pengembang tetap mendampingi pengguna secara intensif selama dua minggu pertama untuk menangani masalah awal sebelum diserahkan penuh ke tim operasional. Aktivitas ini disebut ...",
+  "opsi": {
+   "A": "Piloting",
+   "B": "Early life support",
+   "C": "Build and test",
+   "D": "Change evaluation",
+   "E": "Service validation"
+  },
+  "kunci": "B",
+  "pembahasan": "Dalam manajemen rilis & penerapan, early life support adalah dukungan intensif pasca-penerapan sebelum review & close.",
+  "ref": "Modul Manajemen Layanan TI hlm. 45–60"
+ },
+ {
+  "id": "ML-096",
+  "topik": "Manajemen kapasitas",
+  "level": "C3",
+  "soal": "Menjelang sensus, tim TI menganalisis tren pemakaian CPU, memori, dan bandwidth 12 bulan terakhir untuk memperkirakan kapan dan berapa server tambahan dibutuhkan. Proses ITIL yang dijalankan adalah ...",
+  "opsi": {
+   "A": "Manajemen ketersediaan, aktivitas reaktif",
+   "B": "Manajemen permintaan operasional",
+   "C": "Manajemen kontinuitas layanan TI",
+   "D": "Manajemen insiden",
+   "E": "Manajemen kapasitas, aktivitas proaktif"
+  },
+  "kunci": "E",
+  "pembahasan": "Manajemen kapasitas menjawab apa, kapan, dan berapa biaya peningkatan kapasitas. Analisis tren untuk prediksi termasuk aktivitas proaktif.",
+  "ref": "Modul Manajemen Layanan TI hlm. 22–44"
+ },
+ {
+  "id": "ML-097",
+  "topik": "Service portfolio",
+  "level": "C3",
+  "soal": "Layanan \"dashboard pemantauan pendataan Sensus Ekonomi\" sudah disetujui untuk dikembangkan tetapi masih dalam tahap perancangan. Dalam service portfolio, layanan ini berada di ...",
+  "opsi": {
+   "A": "Service catalogue",
+   "B": "Retired services",
+   "C": "Business catalogue",
+   "D": "Service pipeline",
+   "E": "Technical catalogue"
+  },
+  "kunci": "D",
+  "pembahasan": "Service pipeline berisi layanan yang diusulkan, direncanakan, atau dikembangkan (tahap strategy/design). Service catalogue berisi layanan yang berjalan atau siap dijalankan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 4–21"
+ },
+ {
+  "id": "ML-098",
+  "topik": "Model biaya",
+  "level": "C3",
+  "soal": "Instansi membeli server baru yang hanya digunakan untuk layanan surel dan akan dipakai selama lima tahun. Dalam cost model, biaya ini dikategorikan sebagai ...",
+  "opsi": {
+   "A": "Biaya tidak langsung dan biaya operasional",
+   "B": "Biaya tidak langsung dan biaya modal",
+   "C": "Biaya langsung dan biaya modal",
+   "D": "Biaya langsung dan biaya operasional",
+   "E": "Biaya tetap yang dibebankan melalui charging"
+  },
+  "kunci": "C",
+  "pembahasan": "Biaya langsung = khusus untuk satu layanan; biaya modal = aset jangka panjang yang dibayar di muka (server, jaringan). Biaya operasional = harian (gaji, listrik).",
+  "ref": "Modul Manajemen Layanan TI hlm. 4–21"
+ },
+ {
+  "id": "ML-099",
+  "topik": "Demand management",
+  "level": "C3",
+  "soal": "Agar server pusat tidak kelebihan beban, unit TI menetapkan jadwal unggah data hasil pendataan yang berbeda untuk setiap kelompok provinsi. Langkah ini merupakan contoh ...",
+  "opsi": {
+   "A": "Taktik memengaruhi pola permintaan",
+   "B": "Manajemen kapasitas yang bersifat reaktif",
+   "C": "Manajemen tingkat layanan (SLM)",
+   "D": "Business relationship management",
+   "E": "Manajemen ketersediaan layanan"
+  },
+  "kunci": "A",
+  "pembahasan": "Demand management operasional memakai taktik untuk memengaruhi pola permintaan, misalnya jadwal yang berbeda per kelompok pengguna (setara contoh jadwal daftar ulang per fakultas di modul).",
+  "ref": "Modul Manajemen Layanan TI hlm. 4–21"
+ },
+ {
+  "id": "ML-100",
+  "topik": "Penutupan insiden",
+  "level": "C3",
+  "soal": "Teknisi jaringan telah memperbaiki gangguan akses internet di satu lantai dan ingin langsung menutup tiketnya. Menurut modul, penutupan tiket insiden seharusnya ...",
+  "opsi": {
+   "A": "Dilakukan oleh teknisi yang memperbaiki karena paling memahami masalahnya",
+   "B": "Dikonfirmasi oleh service desk kepada pengguna sebelum tiket ditutup",
+   "C": "Menunggu persetujuan Change Advisory Board",
+   "D": "Dilakukan otomatis segera setelah status berubah menjadi resolved",
+   "E": "Diputuskan oleh manajer problem"
+  },
+  "kunci": "B",
+  "pembahasan": "Closure dikonfirmasi oleh service desk, bukan tim teknis. Tiket berstatus resolved 2–3 hari lalu ditutup otomatis, disertai survei kepuasan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 61–76"
+ },
+ {
+  "id": "ML-101",
+  "topik": "SACM",
+  "level": "C3",
+  "soal": "Audit internal menemukan bahwa jumlah laptop yang tercatat di CMDB berbeda dengan jumlah fisik di ruang kerja. Aktivitas SACM yang berfungsi mendeteksi ketidaksesuaian seperti ini adalah ...",
+  "opsi": {
+   "A": "Verifikasi dan audit",
+   "B": "Identifikasi konfigurasi",
+   "C": "Pengendalian konfigurasi",
+   "D": "Status accounting dan pelaporan",
+   "E": "Manajemen dan perencanaan"
+  },
+  "kunci": "A",
+  "pembahasan": "Verifikasi & audit memastikan baseline konfigurasi yang terdokumentasi sesuai dengan kondisi aktual.",
+  "ref": "Modul Manajemen Layanan TI hlm. 45–60"
+ },
+ {
+  "id": "ML-102",
+  "topik": "Problem control",
+  "level": "C3",
+  "soal": "Untuk mencari akar penyebab koneksi VPN yang sering putus, tim menggambar diagram dengan kategori Man, Machine, Method, Material, Measurement, dan Mother nature. Teknik dan fase problem management yang digunakan adalah ...",
+  "opsi": {
+   "A": "5-Why pada problem identification",
+   "B": "Brainstorming pada error control",
+   "C": "Ishikawa (fishbone) pada problem control",
+   "D": "Analisis tren pada problem identification",
+   "E": "Pareto pada incident management"
+  },
+  "kunci": "C",
+  "pembahasan": "Diagram Ishikawa/fishbone dengan kategori 6M dipakai pada fase problem control untuk menganalisis akar masalah.",
+  "ref": "Modul Manajemen Layanan TI hlm. 61–76"
  }
 ]

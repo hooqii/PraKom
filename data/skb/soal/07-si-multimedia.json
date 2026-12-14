@@ -1103,5 +1103,277 @@
   "pembahasan": "Adaptive bitrate streaming menyediakan beberapa varian kualitas dan berpindah sesuai bandwidth.",
   "ref": "Suplemen: teknologi streaming video",
   "suplemen": true
+ },
+ {
+  "id": "SIM-066",
+  "topik": "Model pengembangan",
+  "level": "C3",
+  "soal": "Aplikasi pemantauan progres pendataan lapangan harus segera dipakai, sementara kebutuhan fiturnya berubah hampir setiap minggu mengikuti masukan koordinator lapangan. Pendekatan pengembangan yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "Waterfall",
+   "B": "V-Model",
+   "C": "Agile (Scrum) dengan rilis bertahap",
+   "D": "Spiral dengan analisis risiko formal per putaran",
+   "E": "Big bang tanpa iterasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Agile/Scrum cocok untuk kebutuhan yang sering berubah karena iteratif-inkremental dan merilis increment secara bertahap. Waterfall cocok untuk kebutuhan yang jelas dan stabil.",
+  "ref": "Suplemen SI & Multimedia: model pengembangan",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-067",
+  "topik": "Kanban",
+  "level": "C3",
+  "soal": "Tim pemeliharaan aplikasi memakai papan berkolom To Do, Doing, dan Done, dan menetapkan bahwa kolom Doing berisi paling banyak tiga pekerjaan sekaligus tanpa sprint berdurasi tetap. Metode yang digunakan adalah ...",
+  "opsi": {
+   "A": "Kanban",
+   "B": "Scrum",
+   "C": "Waterfall",
+   "D": "Spiral",
+   "E": "Rapid Application Development"
+  },
+  "kunci": "A",
+  "pembahasan": "Kanban memvisualisasikan alur kerja dan membatasi WIP (work in progress) tanpa sprint tetap. Scrum bekerja dalam sprint berdurasi tetap.",
+  "ref": "Suplemen SI & Multimedia: Kanban",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-068",
+  "topik": "Pengujian – regresi",
+  "level": "C3",
+  "soal": "Setelah memperbaiki bug pada fitur ekspor data, tim menjalankan kembali kumpulan kasus uji untuk fitur-fitur lama guna memastikan perbaikan tersebut tidak merusak fungsi yang sebelumnya berjalan baik. Jenis pengujian ini adalah ...",
+  "opsi": {
+   "A": "Smoke testing",
+   "B": "Regression testing",
+   "C": "User acceptance testing",
+   "D": "Stress testing",
+   "E": "Unit testing"
+  },
+  "kunci": "B",
+  "pembahasan": "Regression testing memastikan perubahan kode tidak merusak fitur yang sebelumnya berfungsi.",
+  "ref": "Suplemen SI & Multimedia: pengujian",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-069",
+  "topik": "Pengujian – white box",
+  "level": "C3",
+  "soal": "Graf alir sebuah modul validasi memiliki 11 edge dan 9 node. Kompleksitas siklomatik (jumlah minimal jalur independen yang perlu diuji) modul tersebut adalah ...",
+  "opsi": {
+   "A": "2",
+   "B": "3",
+   "C": "5",
+   "D": "20",
+   "E": "4"
+  },
+  "kunci": "E",
+  "pembahasan": "V(G) = E − N + 2 = 11 − 9 + 2 = 4.",
+  "ref": "Suplemen SI & Multimedia: pengujian white-box",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-070",
+  "topik": "API – status HTTP",
+  "level": "C3",
+  "soal": "Seorang pengguna sudah berhasil login ke API data internal, tetapi ketika meminta data provinsi lain yang bukan kewenangannya, server menolak permintaan tersebut. Kode status HTTP yang paling tepat dikembalikan adalah ...",
+  "opsi": {
+   "A": "200 OK",
+   "B": "400 Bad Request",
+   "C": "401 Unauthorized",
+   "D": "403 Forbidden",
+   "E": "404 Not Found"
+  },
+  "kunci": "D",
+  "pembahasan": "403 = pengguna sudah terautentikasi tetapi tidak berhak atas sumber daya. 401 = belum terautentikasi.",
+  "ref": "Suplemen SI & Multimedia: REST API",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-071",
+  "topik": "Keamanan aplikasi – OWASP",
+  "level": "C3",
+  "soal": "Dengan mengganti angka id pada URL /responden?id=1203 menjadi /responden?id=1204, seorang pengguna dapat melihat data responden yang bukan miliknya. Kerentanan ini termasuk kategori OWASP ...",
+  "opsi": {
+   "A": "Injection",
+   "B": "Broken Access Control",
+   "C": "Cryptographic Failures",
+   "D": "Security Logging and Monitoring Failures",
+   "E": "Server-Side Request Forgery"
+  },
+  "kunci": "B",
+  "pembahasan": "Broken Access Control (IDOR): server tidak memeriksa apakah pengguna berhak atas objek yang diminta. Perbaikannya adalah pemeriksaan otorisasi di sisi server untuk setiap objek.",
+  "ref": "Suplemen SI & Multimedia: OWASP Top 10",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-072",
+  "topik": "Keamanan aplikasi – password",
+  "level": "C3",
+  "soal": "Cara yang paling tepat untuk menyimpan password pengguna aplikasi di database adalah ...",
+  "opsi": {
+   "A": "Hash lambat (bcrypt/Argon2) dengan salt unik per pengguna",
+   "B": "Teks asli di kolom khusus yang hanya dapat dibaca oleh admin",
+   "C": "Dienkripsi AES dengan kunci yang disimpan di server aplikasi",
+   "D": "Hash MD5 tanpa salt agar proses verifikasi login lebih cepat",
+   "E": "Dikodekan Base64 agar tidak dapat dibaca langsung oleh orang"
+  },
+  "kunci": "A",
+  "pembahasan": "Password disimpan sebagai hash satu arah yang lambat (bcrypt/Argon2) dengan salt unik. Enkripsi dapat dibalik, MD5 tanpa salt mudah diretas, dan Base64 hanyalah encoding.",
+  "ref": "Suplemen SI & Multimedia: keamanan aplikasi",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-073",
+  "topik": "SQL – HAVING",
+  "level": "C3",
+  "soal": "Tabel responden(id, kode_prov, ...) akan dipakai untuk menampilkan provinsi yang jumlah respondennya lebih dari 1.000. Klausa yang tepat adalah ...",
+  "opsi": {
+   "A": "WHERE COUNT(*) > 1000 GROUP BY kode_prov",
+   "B": "ORDER BY COUNT(*) > 1000",
+   "C": "GROUP BY kode_prov HAVING COUNT(*) > 1000",
+   "D": "GROUP BY kode_prov WHERE COUNT(*) > 1000",
+   "E": "HAVING kode_prov > 1000"
+  },
+  "kunci": "C",
+  "pembahasan": "Filter atas hasil agregasi memakai HAVING setelah GROUP BY. WHERE menyaring baris sebelum agregasi dan tidak dapat memuat fungsi agregat.",
+  "ref": "Suplemen SI & Multimedia: SQL",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-074",
+  "topik": "Normalisasi 3NF",
+  "level": "C4",
+  "soal": "Tabel PEGAWAI(NIP, nama, kode_unit, nama_unit) memiliki kunci primer NIP. Atribut nama_unit ditentukan oleh kode_unit, bukan langsung oleh NIP. Tabel ini belum memenuhi bentuk normal ...",
+  "opsi": {
+   "A": "Pertama (1NF), karena terdapat grup berulang",
+   "B": "Kedua (2NF), karena terdapat ketergantungan parsial",
+   "C": "BCNF, karena NIP bukan kunci kandidat",
+   "D": "Tidak ada, karena kuncinya tunggal",
+   "E": "Ketiga (3NF), karena terdapat ketergantungan transitif"
+  },
+  "kunci": "E",
+  "pembahasan": "NIP → kode_unit → nama_unit adalah ketergantungan transitif yang melanggar 3NF. 2NF terpenuhi karena kuncinya tunggal (tidak mungkin ada ketergantungan parsial).",
+  "ref": "Suplemen SI & Multimedia: normalisasi",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-075",
+  "topik": "Multimedia – Ukuran gambar",
+  "level": "C3",
+  "soal": "Ukuran berkas sebuah gambar bitmap 1000 × 800 piksel dengan kedalaman warna 24 bit tanpa kompresi adalah sekitar ...",
+  "opsi": {
+   "A": "800 KB",
+   "B": "1,92 MB",
+   "C": "19,2 MB",
+   "D": "2,4 MB",
+   "E": "24 MB"
+  },
+  "kunci": "D",
+  "pembahasan": "1000 × 800 × 24 bit ÷ 8 = 2.400.000 byte ≈ 2,4 MB.",
+  "ref": "Suplemen SI & Multimedia: ukuran berkas",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-076",
+  "topik": "Multimedia – Ukuran audio",
+  "level": "C3",
+  "soal": "Rekaman wawancara berdurasi 1 menit direkam dengan sample rate 48 kHz, 16 bit, stereo, tanpa kompresi. Ukuran berkasnya sekitar ...",
+  "opsi": {
+   "A": "11,52 MB",
+   "B": "2,88 MB",
+   "C": "5,76 MB",
+   "D": "46,08 MB",
+   "E": "92,16 MB"
+  },
+  "kunci": "A",
+  "pembahasan": "48.000 × 16 bit × 2 kanal × 60 detik ÷ 8 = 11.520.000 byte ≈ 11,52 MB.",
+  "ref": "Suplemen SI & Multimedia: audio digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-077",
+  "topik": "Multimedia – Codec & container",
+  "level": "C3",
+  "soal": "Berkas video_sosialisasi.mp4 dienkode menggunakan H.265/HEVC dengan audio AAC. Pernyataan yang tepat adalah ...",
+  "opsi": {
+   "A": "MP4 adalah codec video dan H.265 adalah format wadah",
+   "B": "H.265 dan AAC sama-sama format container",
+   "C": "MP4 adalah container yang membungkus aliran video H.265 dan audio AAC",
+   "D": "MP4 hanya dapat berisi video tanpa audio",
+   "E": "H.265 adalah kompresi lossless sehingga kualitas tidak berkurang"
+  },
+  "kunci": "C",
+  "pembahasan": "Container (MP4, MKV, MOV) membungkus aliran yang dienkode dengan codec (H.264/H.265 untuk video, AAC untuk audio). H.265 adalah kompresi lossy.",
+  "ref": "Suplemen SI & Multimedia: video digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-078",
+  "topik": "Multimedia – Grafik vektor",
+  "level": "C3",
+  "soal": "Logo instansi akan dipakai sekaligus pada ikon situs web berukuran kecil dan spanduk berukuran beberapa meter tanpa kehilangan ketajaman. Format yang paling tepat untuk berkas induknya adalah ...",
+  "opsi": {
+   "A": "JPEG beresolusi sangat tinggi",
+   "B": "GIF dengan palet 256 warna",
+   "C": "PNG beresolusi 72 ppi",
+   "D": "Grafik vektor, misalnya SVG",
+   "E": "BMP tanpa kompresi apa pun"
+  },
+  "kunci": "D",
+  "pembahasan": "Grafik vektor berbasis rumus geometris sehingga tetap tajam pada skala berapa pun. Format raster (JPEG, PNG, GIF, BMP) akan pecah bila diperbesar jauh.",
+  "ref": "Suplemen SI & Multimedia: grafika",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-079",
+  "topik": "Aksesibilitas – WCAG",
+  "level": "C3",
+  "soal": "Infografis pada situs web instansi tidak memiliki teks alternatif, sehingga pengguna tunanetra dengan pembaca layar tidak memperoleh informasinya. Prinsip WCAG yang dilanggar adalah ...",
+  "opsi": {
+   "A": "Operable",
+   "B": "Understandable",
+   "C": "Robust",
+   "D": "Responsive",
+   "E": "Perceivable"
+  },
+  "kunci": "E",
+  "pembahasan": "Perceivable mensyaratkan informasi dapat ditangkap semua pengguna, misalnya teks alternatif untuk gambar dan takarir untuk video.",
+  "ref": "Suplemen SI & Multimedia: WCAG 2.1",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-080",
+  "topik": "Pemeliharaan perangkat lunak",
+  "level": "C3",
+  "soal": "Aplikasi pengolahan harus diubah karena pemerintah menerbitkan perubahan kode wilayah administrasi, padahal tidak ada bug pada aplikasi tersebut. Jenis pemeliharaan ini adalah ...",
+  "opsi": {
+   "A": "Korektif",
+   "B": "Adaptif",
+   "C": "Perfektif",
+   "D": "Preventif",
+   "E": "Darurat"
+  },
+  "kunci": "B",
+  "pembahasan": "Pemeliharaan adaptif menyesuaikan perangkat lunak dengan perubahan lingkungan (regulasi, OS, kode referensi). Korektif memperbaiki bug; perfektif menambah atau meningkatkan fitur.",
+  "ref": "Suplemen SI & Multimedia: pemeliharaan perangkat lunak",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-081",
+  "topik": "Produksi multimedia",
+  "level": "C2",
+  "soal": "Pembuatan storyboard, naskah, serta jadwal dan anggaran untuk video sosialisasi sensus termasuk tahap produksi multimedia ...",
+  "opsi": {
+   "A": "Pra-produksi",
+   "B": "Produksi",
+   "C": "Pascaproduksi",
+   "D": "Distribusi",
+   "E": "Evaluasi"
+  },
+  "kunci": "A",
+  "pembahasan": "Pra-produksi meliputi konsep, naskah, storyboard, jadwal, dan anggaran. Produksi adalah pengambilan gambar/pembuatan aset; pascaproduksi adalah editing, mixing, dan rendering.",
+  "ref": "Suplemen SI & Multimedia: produksi multimedia",
+  "suplemen": true
  }
 ]

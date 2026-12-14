@@ -10,6 +10,7 @@ Apa yang dilakukan:
 Etika: hanya GET ke endpoint yang sama yang dipanggil browser, minimal jeda
 MIN_POLL_INTERVAL_HOURS, tanpa paralelisme, tanpa kredensial, tanpa data pribadi.
 """
+import glob
 import gzip
 import hashlib
 import http.client
@@ -23,9 +24,42 @@ from datetime import datetime, timedelta, timezone
 
 from . import db
 from .config import (
-    APPLICANT_HINT_PATTERNS, KNOWN_SPF_KEYS, MIN_POLL_INTERVAL_HOURS, RAW,
-    SSCASN_EVENT_NAME, SSCASN_EVENTS, SSCASN_HEADERS, SSCASN_SPF, TARGET,
+    APPLICANT_HINT_PATTERNS, KNOWN_SPF_KEYS, MIN_POLL_INTERVAL_HOURS, RAW, STATUS_REFRESH_HOURS,
+    SSCASN_EVENT_NAME, SSCASN_EVENTS, SSCASN_HEADERS, SSCASN_SPF, SSCASN_TAHAPAN, TARGET,
 )
+
+ARCHIVE = RAW / "sscasn"
+STATUS_FILE = ARCHIVE / "status.json"
+
+
+def _stamp(ts):
+    return ts.replace(":", "")  # 2026-12-06T12:03:33Z -> 2026-12-06T120333Z
+
+
+def stamp_to_iso(stamp):
+    return "%s:%s:%sZ" % (stamp[:13], stamp[13:15], stamp[15:17])
+
+
+def latest_file(prefix):
+    files = sorted(glob.glob(str(ARCHIVE / (prefix + "_*.json"))))
+    return files[-1] if files else None
+
+
+def _canon(obj):
+    if isinstance(obj, list):
+        obj = sorted(obj, key=lambda r: str(r.get("id")) if isinstance(r, dict) else str(r))
+    return json.dumps(obj, sort_keys=True, ensure_ascii=False)
+
+
+def _archive_if_changed(prefix, obj, retrieved_at):
+    """Simpan arsip hanya bila isinya berbeda dari arsip terakhir. Kembalikan (changed, path)."""
+    last = latest_file(prefix)
+    if last and _canon(json.load(open(last, encoding="utf-8"))) == _canon(obj):
+        return False, last
+    ARCHIVE.mkdir(parents=True, exist_ok=True)
+    path = ARCHIVE / ("%s_%s.json" % (prefix, _stamp(retrieved_at)))
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+    return True, str(path)
 
 
 def _get(url, timeout=600):
@@ -99,10 +133,11 @@ def _last_fetch(con):
     return r["fetched_at"] if r else None
 
 
-def ingest_rows(con, rows, source_url, retrieved_at, complete):
+def ingest_rows(con, rows, source_url, retrieved_at, complete, archive=True):
     bps = [r for r in rows if r.get("instansi") == TARGET["institution"]]
     report = {"rows_total": len(rows), "rows_bps": len(bps), "complete": complete,
-              "bps_quota_sum": sum(int(r.get("jumlah") or 0) for r in bps)}
+              "bps_quota_sum": sum(int(r.get("jumlah") or 0) for r in bps),
+              "quota_total": sum(int(r.get("jumlah") or 0) for r in rows) if complete else None}
 
     # --- schema drift: field baru di baris mana pun (diperiksa pada semua baris yang terbaca)
     all_keys = set()
@@ -140,11 +175,108 @@ def ingest_rows(con, rows, source_url, retrieved_at, complete):
                                       "extra_fields": extra or None})
     con.commit()
 
-    # arsip baris BPS (bukan seluruh 45 MB) untuk audit
-    stamp = retrieved_at.replace(":", "")  # 2026-12-06T120333Z
-    (RAW / "sscasn").mkdir(parents=True, exist_ok=True)
-    (RAW / "sscasn" / ("spf_bps_%s.json" % stamp)).write_text(json.dumps(bps, ensure_ascii=False, indent=1))
+    # arsip baris BPS (bukan seluruh 45 MB) untuk audit, hanya bila lengkap dan berubah
+    report["changed"] = False
+    if archive and complete:
+        report["changed"], report["archive"] = _archive_if_changed("spf_bps", bps, retrieved_at)
     return report
+
+
+def collect_tahapan(retrieved_at):
+    """Jadwal resmi BPS (CPNS, event nasional) dari endpoint publik /portal/api/tahapan."""
+    status, body = _get(SSCASN_TAHAPAN, timeout=120)
+    data = json.loads(body).get("data") or []
+    ent = next((e for e in data if (e.get("event_nama") or "").strip() == SSCASN_EVENT_NAME
+                and e.get("rekrutmen_instansi_nama") == TARGET["institution"]
+                and e.get("jenis_pengadaan_nama") == "CPNS"), None)
+    if not ent:
+        return {"error": "tahapan BPS tidak ditemukan"}
+    stages = [{k: t.get(k) for k in ("urutan", "nama", "tanggal_mulai", "tanggal_akhir", "tanggal_final", "link")}
+              for t in ent.get("rekrutmen_tahapan") or []]
+    changed, path = _archive_if_changed("tahapan_bps", stages, retrieved_at)
+    return {"changed": changed, "archive": path, "n_stages": len(stages)}
+
+
+def load_tahapan():
+    p = latest_file("tahapan_bps")
+    return (json.load(open(p, encoding="utf-8")), p.rsplit("_", 1)[-1][:-5]) if p else (None, None)
+
+
+def load_status():
+    return json.loads(STATUS_FILE.read_text(encoding="utf-8")) if STATUS_FILE.exists() else {}
+
+
+def _target_from_archive(path):
+    if not path:
+        return None
+    rows = json.load(open(path, encoding="utf-8"))
+    return sorted([[r.get("jenis_formasi"), r.get("jumlah")] for r in rows
+                   if r.get("jabatan_kode") == TARGET["jabatan_kode"] and r.get("lokasi_formasi") == TARGET["placement"]])
+
+
+def _stage_dates(stages):
+    return {s["nama"]: [s["tanggal_mulai"], s["tanggal_akhir"]] for s in stages or [] if s.get("nama")}
+
+
+def update_status(spf_report, tah_report, prev_spf, prev_tah, now):
+    """Tulis status.json bila ada perubahan atau status terakhir sudah > STATUS_REFRESH_HOURS.
+    Kembalikan (status, written, events) — events = hal penting yang baru terjadi (untuk notifikasi)."""
+    prev = load_status()
+    ok = "error" not in spf_report and "skipped" not in spf_report and spf_report.get("complete", False)
+    changed = bool(spf_report.get("changed") or tah_report.get("changed"))
+    events = []
+    if spf_report.get("ALERT") and spf_report.get("new_keys") != prev.get("new_keys"):
+        events.append(spf_report["ALERT"])
+    elif spf_report.get("new_keys") and spf_report.get("new_keys") != prev.get("new_keys"):
+        events.append("Field baru di API formasi: %s" % ", ".join(spf_report["new_keys"]))
+    if spf_report.get("changed"):
+        before, after = _target_from_archive(prev_spf), _target_from_archive(latest_file("spf_bps"))
+        if before is not None and before != after:
+            events.append("Kuota Prakom Aceh berubah: %s -> %s" % (before, after))
+    if tah_report.get("changed") and prev_tah:
+        old = _stage_dates(json.load(open(prev_tah, encoding="utf-8")))
+        new = _stage_dates(load_tahapan()[0])
+        diff = ["%s: %s -> %s" % (k, old.get(k), v) for k, v in new.items() if old.get(k) != v]
+        if diff:
+            events.append("Jadwal BPS berubah: " + "; ".join(diff[:5]))
+    status = {
+        "last_check": now, "ok": ok, "error": spf_report.get("error") or tah_report.get("error"),
+        "last_change": now if changed else prev.get("last_change"),
+        "rows_total": spf_report.get("rows_total"), "rows_bps": spf_report.get("rows_bps"),
+        "bps_quota_sum": spf_report.get("bps_quota_sum"), "target_rows": spf_report.get("target_rows"),
+        "quota_total": spf_report.get("quota_total") or prev.get("quota_total"),
+        "new_keys": spf_report.get("new_keys") or [], "events": events or prev.get("events") or [],
+        "events_at": now if events else prev.get("events_at"),
+        "spf_file": (latest_file("spf_bps") or "").rsplit("/", 1)[-1],
+        "tahapan_file": (latest_file("tahapan_bps") or "").rsplit("/", 1)[-1],
+        "interval": "tiap jam (GitHub Actions)",
+    }
+    age_h = None
+    if prev.get("last_check"):
+        age_h = (datetime.fromisoformat(now.replace("Z", "+00:00"))
+                 - datetime.fromisoformat(prev["last_check"].replace("Z", "+00:00"))).total_seconds() / 3600
+    write = (changed or bool(events) or prev.get("ok") != ok or age_h is None or age_h >= STATUS_REFRESH_HOURS
+             or status["quota_total"] != prev.get("quota_total"))
+    if write:
+        ARCHIVE.mkdir(parents=True, exist_ok=True)
+        STATUS_FILE.write_text(json.dumps(status, ensure_ascii=False, indent=1) + "\n")
+    return status, write, events
+
+
+def autoupdate(con):
+    """Satu putaran pemantauan: formasi + jadwal + status. Dipanggil `run.py autoupdate` (GitHub Actions)."""
+    now = db.utcnow()
+    prev_spf, prev_tah = latest_file("spf_bps"), latest_file("tahapan_bps")
+    try:
+        spf = collect(con, force=True)
+    except Exception as e:  # jaringan/HTTP: dicatat di status, bukan crash
+        spf = {"error": repr(e)}
+    try:
+        tah = collect_tahapan(now)
+    except Exception as e:
+        tah = {"error": repr(e)}
+    status, written, events = update_status(spf, tah, prev_spf, prev_tah, now)
+    return {"spf": spf, "tahapan": tah, "status_written": written, "events": events, "status": status}
 
 
 def collect(con, force=False):

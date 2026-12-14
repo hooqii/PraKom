@@ -16,7 +16,7 @@ SKB = DATA / "skb"
 # Disusun mengikuti 6 materi pokok SKB Prakom 2024 (Surat MenPANRB B/5457/M.SM.01.00/2024, dikutip pihak ketiga) yang
 # dipetakan ke 3 bidang uraian tugas resmi di SSCASN 2026: Tata Kelola & Tata Laksana TI (IE, ML, PD, MR),
 # Infrastruktur TI (INF), Sistem Informasi & Multimedia (SIM). Bobot dibuat hampir rata: 17/17/17/17/16/16.
-N_PAKET = 5
+N_PAKET = 6  # paket 1–5 = komposisi awal; paket 6 = "format 2026" (lebih banyak soal kasus & regulasi)
 MODULES = [
     {"key": "IE", "files": ["01-it-enterprise"], "nama": "IT Enterprise", "blueprint": 17, "sumber": "modul",
      "bidang": "Tata Kelola & Tata Laksana TI"},
@@ -32,10 +32,11 @@ MODULES = [
      "nama": "Sistem Informasi & Multimedia (suplemen)", "blueprint": 16, "sumber": "suplemen",
      "bidang": "Sistem Informasi & Multimedia"},
 ]
+PAKET_LABEL = {"6": "Format 2026 · kasus & regulasi"}
 RULES = {
     "n_soal": 100, "durasi_menit": 90, "benar": 5, "salah": 0, "kosong": 0, "skor_maks": 500,
-    "status": "Format 100 soal/90 menit/+5 benar/0 salah-kosong dikutip situs pihak ketiga dari KepmenPANRB 674/2026 "
-              "dan belum diverifikasi ke dokumen primer. Yang resmi (Pengumuman BPS B-2/02000/KP.100/2026): SKB dengan "
+    "status": "Format 100 soal/90 menit/+5 benar/0 salah-kosong dikutip banyak media & situs dari KepmenPANRB 674/2026 "
+              "(dicek ulang 14 Des 2026) tetapi naskah primernya belum diverifikasi. Yang resmi (Pengumuman BPS B-2/02000/KP.100/2026): SKB dengan "
               "CAT BKN berbobot 60%, peserta SKB maks. 3× kebutuhan, pelaksanaan 30 Mar–6 Apr 2027.",
     "konversi": "Nilai SKB skala 100 = skor/5. Nilai akhir = (SKD/550×100)×40% + (SKB skala 100)×60% "
                 "(pola integrasi BPS 2024: skor SKD ÷ 5,5 × 40% + nilai SKB × 60%).",
@@ -54,12 +55,18 @@ OFFICIAL = [
 UNVERIFIED = [
     ("SKD 2026 (pembanding)", "110 soal, 100 menit, maks. 550; ambang batas umum TWK 65 · TIU 80 · TKP 166",
      "Media nasional (CNBC Indonesia, Bisnis.com, Nov 2026) mengutip KepmenPANRB 674/2026"),
-    ("Jumlah soal & durasi", "100 soal, 90 menit (80 soal bila materi dominan hitungan)", "formasi-cpns.web.id, mengutip KepmenPANRB 674/2026"),
+    ("Jumlah soal & durasi", "100 soal, 90 menit (80 soal bila materi dominan hitungan; 120 menit bagi disabilitas sensorik netra)",
+     "Dikutip seragam oleh jadiasn.id, pajakku.com, latihancat.com, dll. dari KepmenPANRB 674/2026 (dicek 14 Des 2026)"),
     ("Penilaian", "Benar +5, salah/kosong 0 → maks. 500", "formasi-cpns.web.id"),
     ("Materi pokok (acuan 2024)", "IT Enterprise, Manajemen Layanan TI, Pengelolaan Data, Manajemen Risiko TI, Infrastruktur TI, "
                                   "Sistem Informasi & Multimedia", "rekrutmencpns.id, mengutip Surat MenPANRB B/5457/M.SM.01.00/2024; "
-                                  "PDF resmi di bkn.go.id kini 404 (dicek 6 Des 2026). Materi pokok 2026 belum terbit."),
-    ("Blueprint paket tryout", "17 IE · 17 ML · 17 PD · 17 MR · 16 Infrastruktur TI · 16 SI & Multimedia per paket",
+                                  "PDF resmi di bkn.go.id kini 404 (dicek 6 Des 2026). Per 14 Des 2026 materi pokok 2026 per jabatan "
+                                  "belum terbit (juga dilaporkan jadiasn.id per 8 Des 2026)."),
+    ("Tes tambahan SKB BPS", "Satu artikel pihak ketiga menyebut psikotes & wawancara untuk BPS, tanpa dokumen BPS",
+     "Tidak didukung Pengumuman BPS B-2/02000/KP.100/2026 (hanya CAT BKN). Slot 'SKB Tambahan' 3–12 Apr 2027 di jadwal "
+     "SSCASN ada di semua 23 instansi (templat BKN), bukan bukti khusus BPS. Pastikan di Pengumuman Jadwal SKB 24–29 Mar 2027."),
+    ("Blueprint paket tryout", "17 IE · 17 ML · 17 PD · 17 MR · 16 Infrastruktur TI · 16 SI & Multimedia per paket; "
+                               "Paket 6 berbentuk format 2026 (±70% kasus, plus regulasi)",
      "Asumsi sistem ini: 6 materi pokok dibobot hampir rata, dipetakan ke 3 bidang uraian tugas SSCASN"),
 ]
 
@@ -218,14 +225,31 @@ def md_to_html(md):
     return "\n".join(out)
 
 
+# Halaman materi (urutan tampil). "mod" = modul bank soal untuk tombol latihan (None = lintas modul).
+MATERI = [
+    {"key": "FMT", "file": "00-analisis-bentuk-soal", "mod": None},
+    {"key": "IE", "file": "01-it-enterprise", "mod": "IE"},
+    {"key": "ML", "file": "02-manajemen-layanan-ti", "mod": "ML"},
+    {"key": "PD", "file": "03-pengelolaan-data", "mod": "PD"},
+    {"key": "MR", "file": "04-manajemen-risiko-ti", "mod": "MR"},
+    {"key": "INF", "file": "05-infrastruktur-ti", "mod": "INF"},
+    {"key": "SIM", "file": "06-si-multimedia", "mod": "SIM"},
+    {"key": "REG", "file": "07-regulasi-ti-pemerintah", "mod": None},
+]
+
+
 def load_materi():
     res = []
-    for m in MODULES[:4]:
-        md = (SKB / "materi" / (m["files"][0] + ".md")).read_text(encoding="utf-8")
+    for m in MATERI:
+        path = SKB / "materi" / (m["file"] + ".md")
+        if not path.exists():
+            continue
+        md = path.read_text(encoding="utf-8")
         title = md.splitlines()[0].lstrip("# ").strip()
         body = "\n".join(md.splitlines()[1:])
         heads = re.findall(r"^## (.*)", body, re.M)
-        res.append({"key": m["key"], "judul": title, "html": md_to_html(body),
+        res.append({"key": m["key"], "mod": m["mod"], "judul": title, "html": md_to_html(body),
+                    "suplemen": m["mod"] not in ("IE", "ML", "PD", "MR"),
                     "toc": [(re.sub(r"[^a-z0-9]+", "-", h.lower()).strip("-"), h) for h in heads]})
     return res
 

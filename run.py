@@ -2,8 +2,14 @@
 """CLI Prakom BPS Aceh Applicant Intelligence.
 
   python3 run.py init                 # buat DB + muat data/seed_observations.csv + snapshot formasi
-  python3 run.py collect [--force]    # ambil API publik SSCASN (maks 1x / 6 jam), cek schema drift
+  python3 run.py collect [--force]    # ambil API publik SSCASN (maks 1x / jam), cek schema drift
+  python3 run.py autoupdate           # 1 putaran pemantauan: formasi + jadwal BPS + data/raw/sscasn/status.json
+                                      #   (dijalankan GitHub Actions tiap jam; commit hanya bila ada perubahan)
   python3 run.py add                  # tambah observasi manual (interaktif) — mis. rekap BKN harian
+  python3 run.py pelamar WAKTU --bps PILIH SUBMIT [--nasional PILIH SUBMIT] --sumber NAMA --url URL
+                                      [--status independently_reported] [--kepercayaan medium] [--catatan TEKS]
+                                      # rekap BKN baru -> data/seed_observations.csv + DB + bangun ulang dashboard
+                                      #   WAKTU = waktu data UTC, mis. 2026-12-15T05:00:00Z (12.00 WIB)
   python3 run.py parse-pdf FILE       # hitung peserta Prakom Aceh dari PDF pengumuman BPS (tanpa simpan nama)
   python3 run.py add-official FILE    # parse-pdf + konfirmasi manual -> simpan sebagai verified_official
   python3 run.py validate             # cek konsistensi & konflik antarsumber
@@ -31,13 +37,88 @@ def cmd_init():
             n += ok
     print("observasi baru: %d" % n)
     from prakom.collect_sscasn import ingest_rows
-    for path in sorted(glob.glob(str(RAW / "sscasn" / "spf_bps_*.json")))[:1]:
-        stamp = path.rsplit("_", 1)[-1].replace(".json", "")  # 2026-12-06T120333Z
-        ts = "%s:%s:%sZ" % (stamp[:13], stamp[13:15], stamp[15:17])
+    from prakom.collect_sscasn import stamp_to_iso
+    for path in sorted(glob.glob(str(RAW / "sscasn" / "spf_bps_*.json"))):  # semua snapshot, urut waktu
+        ts = stamp_to_iso(path.rsplit("_", 1)[-1].replace(".json", ""))
         rows = json.load(open(path, encoding="utf-8"))
         rep = ingest_rows(con, rows, "https://api-rekrutmen.bkn.go.id/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
-                          ts, True)
+                          ts, True, archive=False)
         print("snapshot %s: %d baris BPS, kuota %d, target %s" % (ts, rep["rows_bps"], rep["bps_quota_sum"], rep["target_rows"]))
+
+
+def cmd_autoupdate():
+    """Satu putaran pemantauan otomatis (dipakai GitHub Actions tiap jam; bisa juga dijalankan lokal)."""
+    import os
+    from prakom.collect_sscasn import autoupdate
+    cmd_init()
+    res = autoupdate(db.connect())
+    st = res["status"]
+    print(json.dumps({k: res[k] for k in ("spf", "tahapan", "status_written", "events")}, indent=1, ensure_ascii=False))
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as f:
+            f.write("commit=%s\n" % str(res["status_written"]).lower())
+            f.write("ok=%s\n" % str(st["ok"]).lower())
+            f.write("stamp=%s\n" % st["last_check"])
+            f.write("events=%s\n" % " | ".join(res["events"]).replace("\n", " "))
+
+
+def cmd_pelamar(argv):
+    """Catat rekap pelamar BKN (BPS & nasional) tanpa tanya-jawab. Baris CSV yang sama tidak ditulis dua kali."""
+    import argparse
+    from datetime import datetime
+    ap = argparse.ArgumentParser(prog="run.py pelamar")
+    ap.add_argument("waktu")
+    ap.add_argument("--bps", nargs=2, type=int, metavar=("PILIH", "SUBMIT"))
+    ap.add_argument("--nasional", nargs=2, type=int, metavar=("PILIH", "SUBMIT"))
+    ap.add_argument("--sumber", required=True)
+    ap.add_argument("--url", required=True)
+    ap.add_argument("--status", default="independently_reported", choices=sorted(DATA_STATUSES))
+    ap.add_argument("--kepercayaan", default="medium", choices=sorted(CONFIDENCE))
+    ap.add_argument("--catatan", default="")
+    a = ap.parse_args(argv)
+    if not (a.bps or a.nasional):
+        ap.error("isi --bps dan/atau --nasional")
+    try:
+        if "T" not in a.waktu or not a.waktu.endswith("Z"):
+            raise ValueError
+        datetime.fromisoformat(a.waktu.replace("Z", "+00:00"))
+    except ValueError:
+        ap.error("WAKTU harus ISO-8601 UTC, mis. 2026-12-15T05:00:00Z")
+    for name, v in (("bps", a.bps), ("nasional", a.nasional)):
+        if v and v[1] > v[0]:
+            ap.error("--%s: submit (%d) tidak boleh > memilih formasi (%d)" % (name, v[1], v[0]))
+    path = DATA / "seed_observations.csv"
+    with open(path, encoding="utf-8") as f:
+        rd = csv.DictReader(f)
+        cols, old = rd.fieldnames, list(rd)
+    new = []
+    for scope, v in (("BPS_ALL", a.bps), ("NASIONAL", a.nasional)):
+        if not v:
+            continue
+        rec = {c: "" for c in cols}
+        rec.update(timestamp=a.waktu, source_url=a.url, source_name=a.sumber, scope=scope,
+                   applicant_count=str(v[0]), submitted_count=str(v[1]), data_status=a.status,
+                   confidence_level=a.kepercayaan, notes=a.catatan)
+        if scope == "BPS_ALL":
+            rec.update(institution=TARGET["institution"], quota="7285")
+        if any(o["timestamp"] == rec["timestamp"] and o["scope"] == scope and o["source_url"] == rec["source_url"]
+               for o in old):
+            print("sudah ada, dilewati: %s %s" % (scope, a.waktu))
+            continue
+        new.append(rec)
+    if new:
+        with open(path, "a", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=cols)
+            for rec in new:
+                w.writerow(rec)
+        print("ditulis ke %s: %d baris" % (path.name, len(new)))
+    cmd_init()
+    from prakom.validate import check
+    for lvl, scope, msg in check(db.connect()):
+        print("[%s] %s: %s" % (lvl, scope, msg))
+    from prakom.dashboard import build
+    print(build())
 
 
 def _ask(prompt, choices=None, default=None):
@@ -112,8 +193,12 @@ def main(argv):
     elif c == "collect":
         from prakom.collect_sscasn import collect
         print(json.dumps(collect(db.connect(), force="--force" in argv), indent=1, ensure_ascii=False))
+    elif c == "autoupdate":
+        cmd_autoupdate()
     elif c == "add":
         cmd_add()
+    elif c == "pelamar":
+        cmd_pelamar(argv[2:])
     elif c == "parse-pdf":
         cmd_parse_pdf(argv[2])
     elif c == "add-official":
@@ -142,10 +227,10 @@ def main(argv):
         build(); build_skb()
         serve(int(argv[2]) if len(argv) > 2 else 8765)
     elif c == "all":
-        from prakom.collect_sscasn import collect
+        from prakom.collect_sscasn import autoupdate
         from prakom.dashboard import build
         from prakom.skb_pages import build as build_skb
-        print(json.dumps(collect(db.connect()), ensure_ascii=False))
+        print(json.dumps(autoupdate(db.connect())["status"], ensure_ascii=False))
         print(build())
         print(*build_skb()[0], sep="\n")
     else:
