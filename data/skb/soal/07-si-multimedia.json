@@ -1,0 +1,1107 @@
+[
+ {
+  "id": "SIM-001",
+  "topik": "SI – Model pengembangan",
+  "level": "C3",
+  "soal": "Pengguna belum dapat menjelaskan kebutuhan aplikasi secara rinci, sehingga tim membuat versi tiruan antarmuka yang dapat dicoba, mengumpulkan masukan, lalu memperbaikinya berulang kali. Model pengembangan ini adalah ...",
+  "opsi": {
+   "A": "Waterfall",
+   "B": "V-Model",
+   "C": "Prototyping",
+   "D": "Big bang",
+   "E": "Spiral tanpa iterasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Prototyping cocok saat kebutuhan belum jelas: prototipe dibuat, dievaluasi pengguna, lalu disempurnakan.",
+  "ref": "Suplemen: Pressman, Software Engineering",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-002",
+  "topik": "SI – Model pengembangan",
+  "level": "C2",
+  "soal": "Model pengembangan perangkat lunak yang menekankan analisis risiko di setiap putaran iterasinya adalah ...",
+  "opsi": {
+   "A": "Spiral",
+   "B": "Waterfall",
+   "C": "RAD",
+   "D": "Prototyping",
+   "E": "Code and fix"
+  },
+  "kunci": "A",
+  "pembahasan": "Model spiral (Boehm) memiliki kuadran analisis risiko pada setiap iterasi.",
+  "ref": "Suplemen: Boehm (1988), model spiral",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-003",
+  "topik": "SI – Agile",
+  "level": "C2",
+  "soal": "Menurut Agile Manifesto, hal yang lebih dihargai daripada \"mengikuti rencana\" adalah ...",
+  "opsi": {
+   "A": "Dokumentasi yang lengkap",
+   "B": "Merespons perubahan",
+   "C": "Negosiasi kontrak",
+   "D": "Proses dan alat",
+   "E": "Struktur organisasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Agile Manifesto: individu & interaksi, perangkat lunak yang berfungsi, kolaborasi pelanggan, dan merespons perubahan lebih dihargai daripada padanannya.",
+  "ref": "Suplemen: Agile Manifesto (2001)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-004",
+  "topik": "SI – Scrum",
+  "level": "C3",
+  "soal": "Di akhir setiap sprint, tim Scrum berkumpul untuk membahas apa yang berjalan baik, apa yang perlu diperbaiki dalam cara kerja tim, dan rencana perbaikannya. Event ini disebut ...",
+  "opsi": {
+   "A": "Sprint planning",
+   "B": "Daily scrum",
+   "C": "Sprint review dan demo",
+   "D": "Backlog refinement",
+   "E": "Sprint retrospective"
+  },
+  "kunci": "E",
+  "pembahasan": "Sprint retrospective membahas perbaikan cara kerja tim; sprint review mendemonstrasikan hasil kepada pemangku kepentingan.",
+  "ref": "Suplemen: The Scrum Guide (2020)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-005",
+  "topik": "SI – Scrum",
+  "level": "C2",
+  "soal": "Peran dalam Scrum yang bertugas memfasilitasi tim, menghilangkan hambatan, dan memastikan Scrum dipahami serta diterapkan adalah ...",
+  "opsi": {
+   "A": "Product owner",
+   "B": "Project sponsor",
+   "C": "Developer senior",
+   "D": "Scrum master",
+   "E": "Stakeholder"
+  },
+  "kunci": "D",
+  "pembahasan": "Scrum master memfasilitasi dan menghilangkan hambatan; product owner memprioritaskan backlog.",
+  "ref": "Suplemen: The Scrum Guide (2020)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-006",
+  "topik": "SI – Kanban",
+  "level": "C3",
+  "soal": "Dalam papan Kanban, tim membatasi maksimal tiga pekerjaan pada kolom \"Sedang dikerjakan\" agar alur kerja lancar dan tidak menumpuk. Konsep ini disebut ...",
+  "opsi": {
+   "A": "Story point",
+   "B": "WIP limit",
+   "C": "Velocity",
+   "D": "Burn-down",
+   "E": "Sprint goal"
+  },
+  "kunci": "B",
+  "pembahasan": "Work-In-Progress (WIP) limit membatasi jumlah pekerjaan aktif dalam satu tahap.",
+  "ref": "Suplemen: metode Kanban",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-007",
+  "topik": "SI – Requirement",
+  "level": "C3",
+  "soal": "Analis sistem mengikuti petugas pengolahan selama dua hari untuk melihat langsung cara mereka memeriksa dokumen. Teknik elisitasi kebutuhan ini adalah ...",
+  "opsi": {
+   "A": "Observasi",
+   "B": "Wawancara",
+   "C": "Kuesioner",
+   "D": "Studi dokumen",
+   "E": "Brainstorming"
+  },
+  "kunci": "A",
+  "pembahasan": "Observasi mengamati langsung proses kerja pengguna.",
+  "ref": "Suplemen: rekayasa kebutuhan",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-008",
+  "topik": "SI – Requirement",
+  "level": "C2",
+  "soal": "Berikut yang merupakan kebutuhan fungsional sistem adalah ...",
+  "opsi": {
+   "A": "Sistem harus tersedia 99,5% per bulan di luar jadwal pemeliharaan",
+   "B": "Halaman harus terbuka dalam 2 detik",
+   "C": "Sistem dapat mencetak rekapitulasi dokumen per kecamatan",
+   "D": "Password harus dienkripsi",
+   "E": "Sistem berjalan di browser modern"
+  },
+  "kunci": "C",
+  "pembahasan": "Kebutuhan fungsional menyatakan apa yang dilakukan sistem; ketersediaan, kinerja, keamanan, dan kompatibilitas adalah non-fungsional.",
+  "ref": "Suplemen: rekayasa kebutuhan",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-009",
+  "topik": "SI – Prioritas kebutuhan",
+  "level": "C2",
+  "soal": "Teknik prioritas kebutuhan yang mengelompokkan fitur menjadi Must have, Should have, Could have, dan Won't have disebut ...",
+  "opsi": {
+   "A": "SWOT",
+   "B": "RACI",
+   "C": "PDCA",
+   "D": "SMART goals",
+   "E": "MoSCoW"
+  },
+  "kunci": "E",
+  "pembahasan": "MoSCoW adalah teknik prioritas kebutuhan.",
+  "ref": "Suplemen: rekayasa kebutuhan (DSDM)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-010",
+  "topik": "SI – Pengujian",
+  "level": "C3",
+  "soal": "Setelah memperbaiki satu bug pada modul validasi, tim menjalankan ulang seluruh skenario uji untuk memastikan fitur lain tidak ikut rusak. Jenis pengujian ini adalah ...",
+  "opsi": {
+   "A": "Unit testing",
+   "B": "Smoke testing awal",
+   "C": "Usability testing",
+   "D": "Regression testing",
+   "E": "Alpha testing"
+  },
+  "kunci": "D",
+  "pembahasan": "Regression testing memastikan perubahan tidak merusak fungsi yang sudah berjalan.",
+  "ref": "Suplemen: ISTQB Foundation Syllabus",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-011",
+  "topik": "SI – Pengujian",
+  "level": "C3",
+  "soal": "Kolom umur pada aplikasi hanya menerima nilai 15–64. Dengan teknik boundary value analysis, kumpulan nilai uji yang paling tepat adalah ...",
+  "opsi": {
+   "A": "14, 15, 64, 65",
+   "B": "20, 30, 40",
+   "C": "0, 100",
+   "D": "15 saja",
+   "E": "-1, 0, 1000, 9999"
+  },
+  "kunci": "A",
+  "pembahasan": "Boundary value analysis menguji tepat di batas dan tepat di luar batas: 14, 15, 64, 65.",
+  "ref": "Suplemen: ISTQB Foundation Syllabus",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-012",
+  "topik": "SI – Pengujian",
+  "level": "C4",
+  "soal": "Graf alir sebuah fungsi memiliki 9 edge dan 7 node. Nilai cyclomatic complexity V(G) fungsi tersebut adalah ...",
+  "opsi": {
+   "A": "2",
+   "B": "3",
+   "C": "4",
+   "D": "9",
+   "E": "16"
+  },
+  "kunci": "C",
+  "pembahasan": "V(G) = E − N + 2 = 9 − 7 + 2 = 4, yaitu jumlah jalur independen minimum yang perlu diuji.",
+  "ref": "Suplemen: McCabe (1976), white box testing",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-013",
+  "topik": "SI – Pengujian",
+  "level": "C2",
+  "soal": "Pengujian yang memverifikasi bahwa modul-modul yang sudah diuji secara terpisah dapat bekerja sama dengan benar ketika digabungkan adalah ...",
+  "opsi": {
+   "A": "Unit testing",
+   "B": "Acceptance testing",
+   "C": "Penetration testing",
+   "D": "Integration testing",
+   "E": "Static review"
+  },
+  "kunci": "D",
+  "pembahasan": "Integration testing menguji antarmuka dan interaksi antarmodul.",
+  "ref": "Suplemen: ISTQB Foundation Syllabus",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-014",
+  "topik": "SI – Pengujian",
+  "level": "C3",
+  "soal": "Sebelum portal rilis data dibuka, tim mensimulasikan 10.000 pengguna bersamaan untuk melihat waktu respons dan titik jenuh server. Jenis pengujian ini adalah ...",
+  "opsi": {
+   "A": "Unit testing",
+   "B": "User acceptance testing",
+   "C": "Regression testing",
+   "D": "Black box testing fungsional",
+   "E": "Load/performance testing"
+  },
+  "kunci": "E",
+  "pembahasan": "Load/performance testing mengukur perilaku sistem di bawah beban tertentu.",
+  "ref": "Suplemen: pengujian non-fungsional",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-015",
+  "topik": "SI – UML",
+  "level": "C3",
+  "soal": "Diagram UML yang menggambarkan urutan pesan antarobjek berdasarkan waktu, misalnya alur login dari antarmuka ke server autentikasi lalu ke database, adalah ...",
+  "opsi": {
+   "A": "Class diagram",
+   "B": "Sequence diagram",
+   "C": "Use case diagram",
+   "D": "Deployment diagram",
+   "E": "Component diagram"
+  },
+  "kunci": "B",
+  "pembahasan": "Sequence diagram menampilkan interaksi antarobjek secara berurutan menurut waktu.",
+  "ref": "Suplemen: UML 2.5 (OMG)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-016",
+  "topik": "SI – UML",
+  "level": "C2",
+  "soal": "Diagram UML yang menggambarkan struktur statis sistem berupa kelas, atribut, metode, dan relasi antarkelas adalah ...",
+  "opsi": {
+   "A": "Class diagram",
+   "B": "Activity diagram",
+   "C": "Sequence diagram",
+   "D": "State diagram",
+   "E": "Use case diagram"
+  },
+  "kunci": "A",
+  "pembahasan": "Class diagram menggambarkan struktur statis: kelas, atribut, operasi, dan relasi.",
+  "ref": "Suplemen: UML 2.5 (OMG)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-017",
+  "topik": "SI – DFD",
+  "level": "C2",
+  "soal": "Dalam pemodelan DFD, diagram tingkat tertinggi yang menggambarkan seluruh sistem sebagai satu proses beserta entitas eksternalnya disebut ...",
+  "opsi": {
+   "A": "DFD level 2",
+   "B": "ERD",
+   "C": "Flowchart program",
+   "D": "Diagram kelas",
+   "E": "Diagram konteks"
+  },
+  "kunci": "E",
+  "pembahasan": "Diagram konteks (level 0) menampilkan sistem sebagai satu proses dan aliran data dengan entitas eksternal.",
+  "ref": "Suplemen: analisis terstruktur",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-018",
+  "topik": "SI – Desain perangkat lunak",
+  "level": "C3",
+  "soal": "Prinsip desain modul perangkat lunak yang baik adalah ...",
+  "opsi": {
+   "A": "High coupling, low cohesion",
+   "B": "High coupling, high cohesion",
+   "C": "Low coupling, high cohesion",
+   "D": "Low coupling, low cohesion",
+   "E": "Coupling dan cohesion tidak berpengaruh"
+  },
+  "kunci": "C",
+  "pembahasan": "Modul sebaiknya memiliki keterkaitan rendah dengan modul lain (low coupling) dan fokus pada satu tanggung jawab (high cohesion).",
+  "ref": "Suplemen: prinsip desain perangkat lunak",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-019",
+  "topik": "SI – OOP",
+  "level": "C3",
+  "soal": "Kelas Petugas dan Pengawas mewarisi atribut dan metode dari kelas Pegawai, lalu menambahkan perilaku masing-masing. Konsep OOP yang diterapkan adalah ...",
+  "opsi": {
+   "A": "Enkapsulasi",
+   "B": "Pewarisan (inheritance)",
+   "C": "Abstraksi data mentah",
+   "D": "Polimorfisme (overloading)",
+   "E": "Rekursi"
+  },
+  "kunci": "B",
+  "pembahasan": "Inheritance memungkinkan kelas turunan mewarisi atribut dan metode kelas induk.",
+  "ref": "Suplemen: pemrograman berorientasi objek",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-020",
+  "topik": "SI – Arsitektur aplikasi",
+  "level": "C2",
+  "soal": "Pola arsitektur yang memisahkan aplikasi menjadi komponen data, tampilan, dan pengendali alur adalah ...",
+  "opsi": {
+   "A": "Peer-to-peer",
+   "B": "Client-only",
+   "C": "Monolith tanpa pemisahan lapisan",
+   "D": "MVC (Model-View-Controller)",
+   "E": "Batch processing"
+  },
+  "kunci": "D",
+  "pembahasan": "MVC memisahkan Model (data), View (tampilan), dan Controller (alur/logika).",
+  "ref": "Suplemen: pola arsitektur perangkat lunak",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-021",
+  "topik": "SI – Arsitektur aplikasi",
+  "level": "C3",
+  "soal": "Aplikasi besar dipecah menjadi layanan-layanan kecil (misalnya layanan autentikasi, layanan wilayah, dan layanan pelaporan) yang dapat dikembangkan dan di-deploy secara terpisah serta berkomunikasi melalui API. Arsitektur ini disebut ...",
+  "opsi": {
+   "A": "Monolitik",
+   "B": "Microservices",
+   "C": "Client-server dua tingkat",
+   "D": "Mainframe",
+   "E": "File-based"
+  },
+  "kunci": "B",
+  "pembahasan": "Microservices terdiri atas layanan kecil yang independen dan berkomunikasi melalui API.",
+  "ref": "Suplemen: arsitektur perangkat lunak",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-022",
+  "topik": "SI – API",
+  "level": "C3",
+  "soal": "Pada REST API, metode HTTP yang paling tepat untuk menambahkan data responden baru adalah ...",
+  "opsi": {
+   "A": "GET",
+   "B": "DELETE",
+   "C": "HEAD",
+   "D": "POST",
+   "E": "OPTIONS"
+  },
+  "kunci": "D",
+  "pembahasan": "POST membuat resource baru; GET membaca, PUT/PATCH memperbarui, DELETE menghapus.",
+  "ref": "Suplemen: RFC 9110 & prinsip REST",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-023",
+  "topik": "SI – API",
+  "level": "C3",
+  "soal": "Aplikasi pihak ketiga ingin mengakses API data BPS atas izin pengguna tanpa pernah mengetahui password pengguna tersebut. Standar otorisasi yang tepat adalah ...",
+  "opsi": {
+   "A": "Basic authentication",
+   "B": "FTP anonymous",
+   "C": "Telnet",
+   "D": "Cookie tanpa enkripsi",
+   "E": "OAuth 2.0"
+  },
+  "kunci": "E",
+  "pembahasan": "OAuth 2.0 memberikan akses terdelegasi melalui token tanpa membagikan password.",
+  "ref": "Suplemen: RFC 6749 (OAuth 2.0)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-024",
+  "topik": "SI – Web service",
+  "level": "C2",
+  "soal": "Web service berbasis XML yang antarmukanya dideskripsikan dengan WSDL adalah ...",
+  "opsi": {
+   "A": "SOAP",
+   "B": "REST",
+   "C": "GraphQL",
+   "D": "WebSocket",
+   "E": "gRPC"
+  },
+  "kunci": "A",
+  "pembahasan": "SOAP memakai pesan XML dan WSDL untuk mendeskripsikan layanan.",
+  "ref": "Suplemen: W3C SOAP & WSDL",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-025",
+  "topik": "SI – SQL",
+  "level": "C3",
+  "soal": "Query untuk menampilkan provinsi yang jumlah usahanya lebih dari 1.000 dari tabel usaha(id, kd_prov) adalah ...",
+  "opsi": {
+   "A": "SELECT kd_prov, COUNT(*) FROM usaha WHERE COUNT(*) > 1000 GROUP BY kd_prov ORDER BY 2",
+   "B": "SELECT kd_prov FROM usaha ORDER BY COUNT(*) > 1000",
+   "C": "SELECT kd_prov, COUNT(*) FROM usaha GROUP BY kd_prov HAVING COUNT(*) > 1000",
+   "D": "SELECT COUNT(kd_prov) > 1000 FROM usaha",
+   "E": "SELECT kd_prov, SUM(id) FROM usaha HAVING id > 1000"
+  },
+  "kunci": "C",
+  "pembahasan": "Kondisi atas hasil agregasi memakai HAVING setelah GROUP BY; WHERE tidak dapat memuat fungsi agregat.",
+  "ref": "Suplemen: SQL (ISO/IEC 9075)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-026",
+  "topik": "SI – SQL",
+  "level": "C3",
+  "soal": "Jenis JOIN yang menampilkan seluruh baris tabel kiri beserta pasangan dari tabel kanan, dan mengisi NULL bila tidak ada pasangan, adalah ...",
+  "opsi": {
+   "A": "INNER JOIN",
+   "B": "CROSS JOIN",
+   "C": "SELF JOIN tanpa kondisi",
+   "D": "LEFT JOIN",
+   "E": "NATURAL JOIN"
+  },
+  "kunci": "D",
+  "pembahasan": "LEFT (OUTER) JOIN mempertahankan semua baris tabel kiri.",
+  "ref": "Suplemen: SQL (ISO/IEC 9075)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-027",
+  "topik": "SI – Normalisasi",
+  "level": "C4",
+  "soal": "Tabel nilai(nip, kd_diklat, nama_pegawai, skor) memiliki primary key gabungan (nip, kd_diklat). Kolom nama_pegawai hanya bergantung pada nip. Tabel ini melanggar bentuk normal ...",
+  "opsi": {
+   "A": "1NF",
+   "B": "2NF",
+   "C": "3NF",
+   "D": "BCNF karena multivalued",
+   "E": "Tidak melanggar apa pun"
+  },
+  "kunci": "B",
+  "pembahasan": "Ketergantungan parsial atribut non-kunci pada sebagian primary key gabungan melanggar 2NF.",
+  "ref": "Suplemen: Connolly & Begg, normalisasi",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-028",
+  "topik": "SI – Normalisasi",
+  "level": "C4",
+  "soal": "Tabel pegawai(nip, kd_unit, nama_unit) dengan primary key nip, di mana nama_unit bergantung pada kd_unit (bukan langsung pada nip), melanggar bentuk normal ...",
+  "opsi": {
+   "A": "1NF",
+   "B": "2NF",
+   "C": "4NF",
+   "D": "Tidak melanggar apa pun",
+   "E": "3NF"
+  },
+  "kunci": "E",
+  "pembahasan": "nip → kd_unit → nama_unit adalah ketergantungan transitif, yang melanggar 3NF.",
+  "ref": "Suplemen: Connolly & Begg, normalisasi",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-029",
+  "topik": "SI – Transaksi",
+  "level": "C3",
+  "soal": "Transfer anggaran antarakun harus mengurangi saldo akun A dan menambah saldo akun B; bila salah satu gagal, keduanya dibatalkan. Sifat transaksi ACID yang dimaksud adalah ...",
+  "opsi": {
+   "A": "Consistency",
+   "B": "Isolation",
+   "C": "Atomicity",
+   "D": "Durability",
+   "E": "Availability"
+  },
+  "kunci": "C",
+  "pembahasan": "Atomicity: transaksi dijalankan seluruhnya atau tidak sama sekali.",
+  "ref": "Suplemen: konsep transaksi basis data",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-030",
+  "topik": "SI – Indeks",
+  "level": "C3",
+  "soal": "Query pencarian berdasarkan kolom NIK pada tabel berisi jutaan baris sangat lambat. Langkah optimasi yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Membuat indeks pada kolom NIK",
+   "B": "Menghapus primary key",
+   "C": "Menambah kolom kosong",
+   "D": "Mengubah tipe data menjadi BLOB",
+   "E": "Menonaktifkan log transaksi"
+  },
+  "kunci": "A",
+  "pembahasan": "Indeks mempercepat pencarian berdasarkan kolom tertentu, dengan konsekuensi sedikit memperlambat operasi tulis.",
+  "ref": "Suplemen: optimasi basis data",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-031",
+  "topik": "SI – NoSQL",
+  "level": "C2",
+  "soal": "MongoDB yang menyimpan data dalam format mirip JSON termasuk jenis basis data NoSQL ...",
+  "opsi": {
+   "A": "Key-value",
+   "B": "Column-family",
+   "C": "Document",
+   "D": "Graph",
+   "E": "Relasional"
+  },
+  "kunci": "C",
+  "pembahasan": "MongoDB adalah document store; Redis key-value; Cassandra column-family; Neo4j graph.",
+  "ref": "Suplemen: basis data NoSQL",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-032",
+  "topik": "SI – OLTP vs OLAP",
+  "level": "C3",
+  "soal": "Perbedaan sistem OLTP dan OLAP yang tepat adalah ...",
+  "opsi": {
+   "A": "OLTP digunakan untuk analisis historis, sedangkan OLAP untuk input data harian",
+   "B": "OLTP tidak memakai basis data",
+   "C": "OLAP hanya untuk data real time",
+   "D": "Keduanya identik",
+   "E": "OLTP untuk transaksi harian; OLAP untuk analisis data historis teragregasi"
+  },
+  "kunci": "E",
+  "pembahasan": "OLTP berorientasi transaksi operasional; OLAP berorientasi analisis, biasanya di data warehouse.",
+  "ref": "Suplemen: data warehousing",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-033",
+  "topik": "SI – Data warehouse",
+  "level": "C3",
+  "soal": "Skema data warehouse dengan satu tabel fakta di tengah yang langsung terhubung ke beberapa tabel dimensi yang tidak dinormalisasi disebut ...",
+  "opsi": {
+   "A": "Snowflake schema",
+   "B": "Star schema",
+   "C": "Skema relasional 3NF",
+   "D": "Skema hierarkis",
+   "E": "Skema jaringan"
+  },
+  "kunci": "B",
+  "pembahasan": "Star schema: fakta di tengah dengan dimensi denormalisasi; snowflake menormalisasi dimensi menjadi beberapa tabel.",
+  "ref": "Suplemen: Kimball, dimensional modeling",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-034",
+  "topik": "SI – Keamanan aplikasi",
+  "level": "C3",
+  "soal": "Penyerang menyisipkan skrip JavaScript pada kolom komentar sehingga skrip tersebut berjalan di browser pengguna lain yang membuka halaman. Serangan ini disebut ...",
+  "opsi": {
+   "A": "SQL injection",
+   "B": "DDoS",
+   "C": "Brute force",
+   "D": "Cross-site scripting (XSS)",
+   "E": "ARP spoofing"
+  },
+  "kunci": "D",
+  "pembahasan": "XSS menyisipkan skrip berbahaya ke halaman yang dilihat pengguna lain; dicegah dengan output encoding dan validasi input.",
+  "ref": "Suplemen: OWASP Top 10",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-035",
+  "topik": "SI – Keamanan aplikasi",
+  "level": "C3",
+  "soal": "Cara menyimpan password pengguna di basis data yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Di-hash bersalt dengan algoritma lambat (bcrypt/Argon2)",
+   "B": "Teks asli agar mudah dipulihkan",
+   "C": "Dienkripsi dengan kunci yang disimpan pada tabel yang sama",
+   "D": "Diubah ke Base64",
+   "E": "Disimpan di file teks terpisah"
+  },
+  "kunci": "A",
+  "pembahasan": "Password disimpan sebagai hash bersalt dengan algoritma yang sengaja lambat (bcrypt/scrypt/Argon2). Base64 bukan enkripsi.",
+  "ref": "Suplemen: OWASP Password Storage Cheat Sheet",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-036",
+  "topik": "SI – Keamanan aplikasi",
+  "level": "C3",
+  "soal": "Pengguna biasa dapat membuka data milik pengguna lain hanya dengan mengganti angka ID pada URL. Kategori kerentanan OWASP yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "Cryptographic failure",
+   "B": "Security logging failure",
+   "C": "Server-side request forgery",
+   "D": "Broken access control",
+   "E": "Vulnerable components"
+  },
+  "kunci": "D",
+  "pembahasan": "Broken access control terjadi ketika otorisasi tidak diperiksa di sisi server untuk setiap objek.",
+  "ref": "Suplemen: OWASP Top 10 (2021) A01",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-037",
+  "topik": "SI – Validasi input",
+  "level": "C3",
+  "soal": "Validasi isian formulir sudah dilakukan dengan JavaScript di browser. Menurut praktik keamanan, validasi di sisi server ...",
+  "opsi": {
+   "A": "Tetap wajib karena validasi di browser dapat dilewati",
+   "B": "Tidak diperlukan lagi karena browser sudah memvalidasi input",
+   "C": "Hanya untuk kolom angka",
+   "D": "Cukup dilakukan sebulan sekali",
+   "E": "Diganti dengan captcha"
+  },
+  "kunci": "A",
+  "pembahasan": "Validasi sisi klien hanya untuk kenyamanan; penyerang dapat mengirim permintaan langsung ke server.",
+  "ref": "Suplemen: OWASP Input Validation Cheat Sheet",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-038",
+  "topik": "SI – DevOps",
+  "level": "C3",
+  "soal": "Setiap kali kode di-push ke repositori, sistem otomatis menjalankan build dan pengujian, lalu men-deploy ke server staging bila lulus. Praktik ini disebut ...",
+  "opsi": {
+   "A": "Waterfall",
+   "B": "Manual deployment",
+   "C": "CI/CD",
+   "D": "Cold backup",
+   "E": "Code freeze"
+  },
+  "kunci": "C",
+  "pembahasan": "CI/CD mengotomatiskan integrasi, pengujian, dan pengiriman perangkat lunak.",
+  "ref": "Suplemen: praktik DevOps",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-039",
+  "topik": "SI – Version control",
+  "level": "C3",
+  "soal": "Dua pengembang mengubah baris yang sama pada file yang sama di branch berbeda, sehingga Git tidak dapat menggabungkan perubahan secara otomatis. Kondisi ini disebut ...",
+  "opsi": {
+   "A": "Fast-forward",
+   "B": "Commit kosong",
+   "C": "Detached HEAD normal",
+   "D": "Tag",
+   "E": "Merge conflict"
+  },
+  "kunci": "E",
+  "pembahasan": "Merge conflict harus diselesaikan manual dengan memilih atau menggabungkan perubahan.",
+  "ref": "Suplemen: dokumentasi Git",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-040",
+  "topik": "SI – Pemeliharaan perangkat lunak",
+  "level": "C3",
+  "soal": "Aplikasi pengolahan dimodifikasi agar tetap berjalan setelah server dimigrasikan ke sistem operasi versi baru, tanpa penambahan fitur. Jenis pemeliharaan ini adalah ...",
+  "opsi": {
+   "A": "Korektif",
+   "B": "Adaptif",
+   "C": "Perfektif",
+   "D": "Preventif",
+   "E": "Darurat"
+  },
+  "kunci": "B",
+  "pembahasan": "Pemeliharaan adaptif menyesuaikan perangkat lunak dengan perubahan lingkungan; korektif memperbaiki bug; perfektif menambah/meningkatkan fitur.",
+  "ref": "Suplemen: ISO/IEC 14764",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-041",
+  "topik": "SI – Kualitas perangkat lunak",
+  "level": "C2",
+  "soal": "Dalam model kualitas ISO/IEC 25010, karakteristik yang menggambarkan kemudahan perangkat lunak untuk dimodifikasi, diperbaiki, dan diuji adalah ...",
+  "opsi": {
+   "A": "Usability",
+   "B": "Functional suitability",
+   "C": "Reliability",
+   "D": "Compatibility",
+   "E": "Maintainability"
+  },
+  "kunci": "E",
+  "pembahasan": "Maintainability mencakup modularitas, reusability, analisabilitas, modifiabilitas, dan testabilitas.",
+  "ref": "Suplemen: ISO/IEC 25010",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-042",
+  "topik": "SI – Usability",
+  "level": "C3",
+  "soal": "Aplikasi memakai istilah \"Simpan\" di satu halaman dan \"Submit\" di halaman lain untuk aksi yang sama, dengan posisi tombol yang berubah-ubah. Heuristik usability Nielsen yang dilanggar adalah ...",
+  "opsi": {
+   "A": "Error prevention",
+   "B": "Visibility of system status",
+   "C": "Help and documentation",
+   "D": "Consistency and standards",
+   "E": "Flexibility and efficiency"
+  },
+  "kunci": "D",
+  "pembahasan": "Consistency and standards: istilah dan tata letak untuk aksi yang sama harus konsisten.",
+  "ref": "Suplemen: Nielsen, 10 usability heuristics",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-043",
+  "topik": "SI – Aksesibilitas",
+  "level": "C3",
+  "soal": "Agar teks pada dashboard dapat dibaca pengguna dengan gangguan penglihatan, pedoman WCAG 2.x level AA mensyaratkan rasio kontras minimum teks normal terhadap latar sebesar ...",
+  "opsi": {
+   "A": "1,5 : 1",
+   "B": "4,5 : 1",
+   "C": "3 : 1",
+   "D": "7 : 1",
+   "E": "10 : 1"
+  },
+  "kunci": "B",
+  "pembahasan": "WCAG 2.x AA: kontras minimum 4,5:1 untuk teks normal (3:1 untuk teks besar); 7:1 untuk AAA.",
+  "ref": "Suplemen: WCAG 2.1 SC 1.4.3",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-044",
+  "topik": "SI – Aplikasi lapangan",
+  "level": "C3",
+  "soal": "Aplikasi pencacahan CAPI dipakai di daerah yang sinyalnya tidak stabil. Rancangan arsitektur yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Aplikasi hanya berjalan bila terhubung internet",
+   "B": "Semua data dikirim melalui SMS",
+   "C": "Offline-first: simpan lokal, sinkronkan saat ada koneksi",
+   "D": "Petugas mencatat di kertas lalu menginput ulang di kantor kabupaten",
+   "E": "Aplikasi berbasis desktop di kantor"
+  },
+  "kunci": "C",
+  "pembahasan": "Pola offline-first menyimpan data di penyimpanan lokal dan menyinkronkannya ketika koneksi tersedia.",
+  "ref": "Suplemen: arsitektur aplikasi mobile",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-045",
+  "topik": "SI – Satu Data Indonesia",
+  "level": "C3",
+  "soal": "Menurut Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia, prinsip penyelenggaraan data meliputi standar data, metadata, interoperabilitas data, dan ...",
+  "opsi": {
+   "A": "Kode referensi dan/atau data induk",
+   "B": "Enkripsi wajib semua data",
+   "C": "Penggunaan cloud publik untuk seluruh instansi",
+   "D": "Pengadaan terpusat",
+   "E": "Lisensi perangkat lunak tertutup"
+  },
+  "kunci": "A",
+  "pembahasan": "Empat prinsip SDI: standar data, metadata, interoperabilitas data, serta kode referensi dan/atau data induk.",
+  "ref": "Suplemen: Perpres 39/2019 tentang Satu Data Indonesia",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-046",
+  "topik": "SI – Satu Data Indonesia",
+  "level": "C2",
+  "soal": "Dalam Satu Data Indonesia, instansi yang berperan sebagai Pembina Data untuk data statistik di tingkat pusat adalah ...",
+  "opsi": {
+   "A": "Badan Pusat Statistik",
+   "B": "Kementerian Kominfo",
+   "C": "Bappenas sebagai pembina data statistik",
+   "D": "BSSN",
+   "E": "BIG"
+  },
+  "kunci": "A",
+  "pembahasan": "Pembina data statistik adalah BPS; pembina data geospasial adalah BIG.",
+  "ref": "Suplemen: Perpres 39/2019 tentang Satu Data Indonesia",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-047",
+  "topik": "SI – Interoperabilitas",
+  "level": "C3",
+  "soal": "Aplikasi kepegawaian dan aplikasi keuangan dapat saling bertukar data pegawai secara otomatis melalui API dengan format dan kode yang disepakati. Kemampuan ini disebut ...",
+  "opsi": {
+   "A": "Redundansi",
+   "B": "Isolasi",
+   "C": "Interoperabilitas",
+   "D": "Skalabilitas vertikal",
+   "E": "Enkripsi"
+  },
+  "kunci": "C",
+  "pembahasan": "Interoperabilitas adalah kemampuan sistem berbeda untuk bertukar dan memakai data.",
+  "ref": "Suplemen: Perpres 95/2018 & 39/2019",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-048",
+  "topik": "SI – Pelindungan data pribadi",
+  "level": "C3",
+  "soal": "Menurut UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, berikut yang termasuk data pribadi yang bersifat spesifik adalah ...",
+  "opsi": {
+   "A": "Nama lengkap",
+   "B": "Data dan informasi kesehatan",
+   "C": "Jenis kelamin",
+   "D": "Kewarganegaraan",
+   "E": "Agama yang dikombinasikan dengan nama"
+  },
+  "kunci": "B",
+  "pembahasan": "Data spesifik antara lain informasi kesehatan, biometrik, genetika, catatan kejahatan, data anak, dan keuangan pribadi; nama dan jenis kelamin adalah data umum.",
+  "ref": "Suplemen: UU 27/2022 Pasal 4",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-049",
+  "topik": "SI – Data terbuka",
+  "level": "C3",
+  "soal": "Agar tabel statistik mudah diolah ulang oleh mesin, format publikasi data terbuka yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Gambar PNG hasil tangkapan layar tabel",
+   "B": "PDF hasil pindai",
+   "C": "Dokumen cetak",
+   "D": "Video presentasi",
+   "E": "CSV atau JSON yang machine-readable"
+  },
+  "kunci": "E",
+  "pembahasan": "Data terbuka sebaiknya dalam format terstruktur yang dapat dibaca mesin seperti CSV atau JSON.",
+  "ref": "Suplemen: prinsip open data",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-050",
+  "topik": "SI – Manajemen proyek",
+  "level": "C4",
+  "soal": "Proyek memiliki aktivitas A (3 hari), B (5 hari, setelah A), C (2 hari, setelah A), dan D (4 hari, setelah B dan C). Durasi minimum proyek (lintasan kritis) adalah ...",
+  "opsi": {
+   "A": "9 hari",
+   "B": "10 hari",
+   "C": "14 hari",
+   "D": "12 hari",
+   "E": "7 hari"
+  },
+  "kunci": "D",
+  "pembahasan": "Lintasan A–B–D = 3 + 5 + 4 = 12 hari, lebih panjang dari A–C–D = 9 hari.",
+  "ref": "Suplemen: Critical Path Method",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-051",
+  "topik": "SI – Manajemen proyek",
+  "level": "C2",
+  "soal": "Dokumen yang memecah lingkup proyek menjadi paket-paket kerja yang lebih kecil dan terkelola secara hierarkis disebut ...",
+  "opsi": {
+   "A": "Work Breakdown Structure (WBS)",
+   "B": "Gantt chart",
+   "C": "Risk register proyek terperinci",
+   "D": "Business case",
+   "E": "Kontrak"
+  },
+  "kunci": "A",
+  "pembahasan": "WBS mendekomposisi lingkup menjadi paket kerja; Gantt chart menjadwalkan aktivitas dalam waktu.",
+  "ref": "Suplemen: PMBOK Guide",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-052",
+  "topik": "Multimedia – Format gambar",
+  "level": "C3",
+  "soal": "Infografis berisi teks tajam dan latar transparan akan diunggah ke situs web tanpa kehilangan kualitas. Format yang paling tepat adalah ...",
+  "opsi": {
+   "A": "JPEG",
+   "B": "PNG",
+   "C": "BMP",
+   "D": "GIF 8-bit untuk foto",
+   "E": "RAW"
+  },
+  "kunci": "B",
+  "pembahasan": "PNG menggunakan kompresi lossless dan mendukung transparansi (alpha channel).",
+  "ref": "Suplemen: format citra digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-053",
+  "topik": "Multimedia – Format gambar",
+  "level": "C2",
+  "soal": "Format GIF memiliki keterbatasan jumlah warna maksimal ... warna per frame.",
+  "opsi": {
+   "A": "16",
+   "B": "65.536",
+   "C": "16,7 juta",
+   "D": "1 miliar",
+   "E": "256"
+  },
+  "kunci": "E",
+  "pembahasan": "GIF memakai palet 8-bit sehingga maksimal 256 warna; mendukung animasi sederhana.",
+  "ref": "Suplemen: format citra digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-054",
+  "topik": "Multimedia – Resolusi",
+  "level": "C3",
+  "soal": "Poster akan dicetak berukuran 10 × 15 inci dengan kualitas cetak 300 dpi. Resolusi gambar minimum yang dibutuhkan adalah ...",
+  "opsi": {
+   "A": "1.000 × 1.500 piksel",
+   "B": "2.000 × 3.000 piksel",
+   "C": "300 × 450 piksel",
+   "D": "3.000 × 4.500 piksel",
+   "E": "720 × 1.080 piksel"
+  },
+  "kunci": "D",
+  "pembahasan": "10 × 300 = 3.000 piksel dan 15 × 300 = 4.500 piksel.",
+  "ref": "Suplemen: resolusi citra untuk cetak",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-055",
+  "topik": "Multimedia – Ukuran berkas",
+  "level": "C4",
+  "soal": "Ukuran berkas gambar tanpa kompresi berukuran 1920 × 1080 piksel dengan kedalaman warna 24 bit kira-kira adalah ...",
+  "opsi": {
+   "A": "0,6 MB",
+   "B": "2,1 MB",
+   "C": "6,2 MB",
+   "D": "24,9 MB",
+   "E": "49,8 MB"
+  },
+  "kunci": "C",
+  "pembahasan": "1920 × 1080 × 3 byte = 6.220.800 byte ≈ 6,2 MB.",
+  "ref": "Suplemen: representasi citra digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-056",
+  "topik": "Multimedia – Kedalaman warna",
+  "level": "C2",
+  "soal": "Kedalaman warna 24 bit (8 bit per kanal RGB) mampu merepresentasikan sekitar ... warna.",
+  "opsi": {
+   "A": "256",
+   "B": "65 ribu",
+   "C": "16,7 juta",
+   "D": "4,3 miliar",
+   "E": "1 juta"
+  },
+  "kunci": "C",
+  "pembahasan": "2^24 = 16.777.216 warna (true color).",
+  "ref": "Suplemen: representasi citra digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-057",
+  "topik": "Multimedia – Audio",
+  "level": "C3",
+  "soal": "Menurut teorema Nyquist, agar suara dengan frekuensi tertinggi 20 kHz dapat direkam tanpa aliasing, frekuensi sampling minimal adalah ...",
+  "opsi": {
+   "A": "10 kHz",
+   "B": "20 kHz",
+   "C": "80 kHz",
+   "D": "40 kHz",
+   "E": "8 kHz"
+  },
+  "kunci": "D",
+  "pembahasan": "Frekuensi sampling minimal 2 × frekuensi tertinggi = 40 kHz; karena itu CD memakai 44,1 kHz.",
+  "ref": "Suplemen: teorema sampling Nyquist–Shannon",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-058",
+  "topik": "Multimedia – Audio",
+  "level": "C4",
+  "soal": "Ukuran rekaman audio tanpa kompresi berdurasi 1 menit, stereo (2 kanal), 16 bit, dengan sampling 44,1 kHz kira-kira adalah ...",
+  "opsi": {
+   "A": "2,6 MB",
+   "B": "10,6 MB",
+   "C": "5,3 MB",
+   "D": "21,2 MB",
+   "E": "84,7 MB"
+  },
+  "kunci": "B",
+  "pembahasan": "44.100 × 2 byte × 2 kanal × 60 detik = 10.584.000 byte ≈ 10,6 MB.",
+  "ref": "Suplemen: representasi audio digital (PCM)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-059",
+  "topik": "Multimedia – Video",
+  "level": "C4",
+  "soal": "Video berdurasi 2 menit dengan bitrate rata-rata 4 Mbps akan berukuran kira-kira ...",
+  "opsi": {
+   "A": "60 MB",
+   "B": "8 MB",
+   "C": "30 MB",
+   "D": "480 MB",
+   "E": "960 MB"
+  },
+  "kunci": "A",
+  "pembahasan": "4 Mbps × 120 detik = 480 megabit ÷ 8 = 60 MB.",
+  "ref": "Suplemen: bitrate video",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-060",
+  "topik": "Multimedia – Video",
+  "level": "C2",
+  "soal": "Pernyataan yang tepat tentang codec dan container video adalah ...",
+  "opsi": {
+   "A": "MP4 adalah codec, H.264 adalah container",
+   "B": "Keduanya adalah resolusi layar",
+   "C": "Codec hanya untuk audio",
+   "D": "Container menentukan frame rate secara tetap",
+   "E": "H.264 adalah codec, MP4 adalah container"
+  },
+  "kunci": "E",
+  "pembahasan": "Codec mengompresi/mendekompresi aliran media; container membungkus aliran video, audio, dan metadata.",
+  "ref": "Suplemen: format video digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-061",
+  "topik": "Multimedia – Rasio aspek",
+  "level": "C2",
+  "soal": "Resolusi video 1280 × 720 piksel memiliki rasio aspek ...",
+  "opsi": {
+   "A": "4:3",
+   "B": "21:9",
+   "C": "1:1",
+   "D": "3:2",
+   "E": "16:9"
+  },
+  "kunci": "E",
+  "pembahasan": "1280 ÷ 720 = 1,78 = 16:9.",
+  "ref": "Suplemen: standar video HD",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-062",
+  "topik": "Multimedia – Animasi",
+  "level": "C2",
+  "soal": "Teknik animasi yang membuat frame-frame perantara secara otomatis di antara dua keyframe disebut ...",
+  "opsi": {
+   "A": "Rotoscoping",
+   "B": "Stop motion",
+   "C": "Rendering",
+   "D": "Tweening",
+   "E": "Chroma key"
+  },
+  "kunci": "D",
+  "pembahasan": "Tweening (in-betweening) menghasilkan frame perantara di antara keyframe.",
+  "ref": "Suplemen: prinsip animasi digital",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-063",
+  "topik": "Multimedia – Produksi",
+  "level": "C3",
+  "soal": "Sebelum memproduksi video sosialisasi sensus, tim membuat rangkaian sketsa adegan beserta narasi dan durasinya untuk disetujui pimpinan. Dokumen ini disebut ...",
+  "opsi": {
+   "A": "Rendering",
+   "B": "Storyboard",
+   "C": "Mixing audio",
+   "D": "Mastering",
+   "E": "Encoding"
+  },
+  "kunci": "B",
+  "pembahasan": "Storyboard dibuat pada tahap praproduksi untuk menggambarkan urutan adegan.",
+  "ref": "Suplemen: produksi multimedia",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-064",
+  "topik": "Multimedia – Desain visual",
+  "level": "C3",
+  "soal": "Dalam merancang infografis, elemen-elemen yang saling berhubungan diletakkan berdekatan agar pembaca memahaminya sebagai satu kelompok. Prinsip desain ini disebut ...",
+  "opsi": {
+   "A": "Proximity",
+   "B": "Contrast",
+   "C": "Repetition",
+   "D": "Alignment",
+   "E": "Emphasis"
+  },
+  "kunci": "A",
+  "pembahasan": "Proximity mengelompokkan elemen terkait; contrast menonjolkan perbedaan; repetition menjaga konsistensi; alignment merapikan posisi.",
+  "ref": "Suplemen: prinsip desain visual (Robin Williams, CRAP)",
+  "suplemen": true
+ },
+ {
+  "id": "SIM-065",
+  "topik": "Multimedia – Streaming",
+  "level": "C3",
+  "soal": "Siaran langsung rilis BRS secara otomatis menurunkan kualitas video ketika koneksi penonton melambat agar tidak terputus. Teknologi ini disebut ...",
+  "opsi": {
+   "A": "Progressive download tetap",
+   "B": "Kompresi lossless di sisi penonton secara otomatis",
+   "C": "Adaptive bitrate streaming (mis. HLS/DASH)",
+   "D": "Chroma key",
+   "E": "Interlacing"
+  },
+  "kunci": "C",
+  "pembahasan": "Adaptive bitrate streaming menyediakan beberapa varian kualitas dan berpindah sesuai bandwidth.",
+  "ref": "Suplemen: teknologi streaming video",
+  "suplemen": true
+ }
+]

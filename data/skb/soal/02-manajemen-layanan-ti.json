@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "ML-001",
+  "topik": "Service strategy – 4P",
+  "level": "C2",
+  "soal": "Dalam strategi layanan TI, unsur 4P yang berisi diferensiasi layanan dan target market adalah ...",
+  "opsi": {
+   "A": "Perspective",
+   "B": "Position",
+   "C": "Plans",
+   "D": "Patterns",
+   "E": "Portfolio"
+  },
+  "kunci": "B",
+  "pembahasan": "4P service strategy: Perspective (visi, misi, tujuan, sasaran), Position (diferensiasi dan target market), Plans (rencana jangka panjang), Patterns (pola layanan). Portfolio bukan bagian dari 4P.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 4"
+ },
+ {
+  "id": "ML-002",
+  "topik": "Service portfolio",
+  "level": "C3",
+  "soal": "Unit TI BPS Provinsi masih menggunakan aplikasi SAKTI versi lama, telah menyetujui migrasi ke versi baru yang siap dijalankan bulan depan, dan sedang merencanakan aplikasi dashboard eksekutif. Aplikasi versi baru yang telah disetujui dan siap dijalankan tercatat pada ...",
+  "opsi": {
+   "A": "service pipeline",
+   "B": "retired services",
+   "C": "technical service catalogue saja",
+   "D": "service catalogue",
+   "E": "known error database"
+  },
+  "kunci": "D",
+  "pembahasan": "Service catalogue berisi layanan yang sedang berjalan dan layanan yang sudah disetujui serta siap dijalankan. Service pipeline berisi layanan yang masih dalam usulan, perencanaan, atau pengembangan (dashboard eksekutif). Retired services berisi layanan yang sudah dihentikan.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 6–7"
+ },
+ {
+  "id": "ML-003",
+  "topik": "Service portfolio",
+  "level": "C2",
+  "soal": "Dari tiga bagian service portfolio (service pipeline, service catalogue, retired services), bagian yang terlihat oleh pelanggan adalah ...",
+  "opsi": {
+   "A": "service catalogue",
+   "B": "service pipeline",
+   "C": "retired services",
+   "D": "service pipeline dan service catalogue",
+   "E": "ketiganya"
+  },
+  "kunci": "A",
+  "pembahasan": "Modul menegaskan bahwa dari ketiga jenis layanan, hanya service catalogue yang terlihat oleh pelanggan. Portfolio lengkap disimpan dalam SKMS.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 7–8"
+ },
+ {
+  "id": "ML-004",
+  "topik": "Demand management",
+  "level": "C3",
+  "soal": "Untuk mengatasi lonjakan akses portal pada hari pertama pendaftaran, unit TI menetapkan jadwal akses yang berbeda per wilayah sehingga beban server merata. Aktivitas demand management yang diterapkan adalah ...",
+  "opsi": {
+   "A": "pembuatan user profile",
+   "B": "identifikasi dokumen referensi prediksi permintaan",
+   "C": "formulasi paket layanan",
+   "D": "manajemen permintaan berbasis aktivitas",
+   "E": "manajemen permintaan operasional"
+  },
+  "kunci": "E",
+  "pembahasan": "Manajemen permintaan operasional merumuskan dan menerapkan taktik untuk memengaruhi permintaan pelanggan agar sesuai keterbatasan kapasitas. Contoh di modul: jadwal daftar ulang yang berbeda per fakultas, atau diskon layanan di luar jam kantor.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 10–11"
+ },
+ {
+  "id": "ML-005",
+  "topik": "Demand management",
+  "level": "C2",
+  "soal": "Informasi tentang pola aktivitas pengguna dalam mengakses layanan TI, misalnya kapan staf mengakses aplikasi tertentu, diistilahkan dengan ...",
+  "opsi": {
+   "A": "User Profile (UP) kelompok pengguna",
+   "B": "Business case",
+   "C": "Patterns of Business Activity (PBA)",
+   "D": "Service Level Requirement (SLR)",
+   "E": "Known error"
+  },
+  "kunci": "C",
+  "pembahasan": "User Profiles berisi Patterns of Business Activity (PBA), yaitu pola kebutuhan layanan TI untuk tiap kelompok pengguna, termasuk kapan dan aplikasi apa yang diakses.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 10"
+ },
+ {
+  "id": "ML-006",
+  "topik": "Demand → portfolio",
+  "level": "C3",
+  "soal": "Untuk menyusun usulan paket layanan TI baru ke service portfolio agar katalog benar-benar sesuai kebutuhan pengguna, informasi yang dibutuhkan adalah ...",
+  "opsi": {
+   "A": "PBA dan financial analysis",
+   "B": "SLA dan OLA",
+   "C": "RFC dan change proposal",
+   "D": "KEDB dan workaround",
+   "E": "CMIS dan AMIS"
+  },
+  "kunci": "A",
+  "pembahasan": "Karakteristik kebutuhan pengguna dari PBA digabungkan dengan financial analysis untuk menyusun usulan paket layanan ke service portfolio (Gambar 2.5). Kunci soal latihan modul untuk pertanyaan serupa juga 'PBA dan Financial Analysis'.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 11, 19"
+ },
+ {
+  "id": "ML-007",
+  "topik": "Financial management",
+  "level": "C3",
+  "soal": "Unit TI membeli server yang hanya digunakan untuk layanan e-mail dan dibayar di muka untuk masa pakai 5 tahun. Berdasarkan cost model, biaya tersebut tergolong ...",
+  "opsi": {
+   "A": "indirect cost dan operational cost",
+   "B": "direct cost dan operational cost",
+   "C": "indirect cost dan capital cost",
+   "D": "direct cost dan capital cost",
+   "E": "charging cost"
+  },
+  "kunci": "D",
+  "pembahasan": "Direct cost adalah biaya komponen yang khusus untuk satu layanan (server khusus e-mail). Capital cost adalah biaya komponen jangka panjang yang dikeluarkan di muka (pembelian server). Biaya helpdesk bersama adalah contoh indirect cost, dan gaji serta listrik adalah operational cost.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 12–13"
+ },
+ {
+  "id": "ML-008",
+  "topik": "Financial management",
+  "level": "C2",
+  "soal": "Tiga aktivitas utama financial management for IT services adalah budgeting, accounting, dan charging. Dari ketiganya, yang bersifat opsional adalah ...",
+  "opsi": {
+   "A": "budgeting",
+   "B": "charging",
+   "C": "accounting",
+   "D": "budgeting dan accounting",
+   "E": "tidak ada yang opsional"
+  },
+  "kunci": "B",
+  "pembahasan": "Modul menyebut tiga aktivitas utama financial management: budgeting, accounting, dan charging, dengan charging bersifat opsional. Misalnya penyedia internal pemerintah tidak menagih pengguna.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 12"
+ },
+ {
+  "id": "ML-009",
+  "topik": "Business case",
+  "level": "C4",
+  "soal": "Bagian marketing meminta unit TI membangun layanan CRM. Unit TI menyusun dokumen berisi pendahuluan, metode dan asumsi, dampak bisnis (keuntungan, biaya, dan potensi masalah), serta rekomendasi. Pernyataan yang paling tepat tentang dokumen tersebut adalah ...",
+  "opsi": {
+   "A": "Dokumen tersebut adalah SLA karena memuat kesepakatan target dan tanggung jawab layanan antara unit TI dan pelanggan",
+   "B": "Dokumen tersebut adalah proposal teknis yang menguraikan arsitektur, spesifikasi, dan rencana implementasi sistem CRM",
+   "C": "Dokumen tersebut adalah RFC dalam manajemen perubahan yang harus diotorisasi sebelum CRM dibangun dan dirilis",
+   "D": "Dokumen tersebut adalah katalog layanan teknis yang memuat komponen dan konfigurasi pendukung layanan CRM",
+   "E": "Dokumen tersebut adalah business case, yaitu analisis keuangan untuk menjustifikasi layanan dengan inti cost-benefit analysis"
+  },
+  "kunci": "E",
+  "pembahasan": "Business case adalah dokumen analisis alasan dan biaya untuk menjustifikasi penyediaan layanan TI, dengan bagian utama cost-benefit analysis. Strukturnya: introduction, methods and assumptions, business impacts, recommendations. Modul menegaskan bahwa business case adalah analisis keuangan/proposal bisnis, bukan proposal teknis.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 14–15"
+ },
+ {
+  "id": "ML-010",
+  "topik": "Service portfolio management",
+  "level": "C2",
+  "soal": "Urutan aktivitas service portfolio management yang benar adalah ...",
+  "opsi": {
+   "A": "Analyse – Define – Approve – Charter",
+   "B": "Define – Approve – Analyse – Charter",
+   "C": "Define – Analyse – Approve – Charter",
+   "D": "Charter – Define – Analyse – Approve",
+   "E": "Define – Analyse – Charter – Approve"
+  },
+  "kunci": "C",
+  "pembahasan": "Aktivitas service portfolio management: Define (inventories, business case) → Analyse (value proposition, prioritization) → Approve (authorization) → Charter (communication, resource allocation).",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 16, 19–21"
+ },
+ {
+  "id": "ML-011",
+  "topik": "BRM",
+  "level": "C3",
+  "soal": "Seorang account manager unit TI rutin bertemu pimpinan unit teknis untuk memahami kebutuhan utility dan warranty mereka serta mewakili unit TI dalam koordinasi desain layanan. Proses ITIL yang dijalankan adalah ...",
+  "opsi": {
+   "A": "Business Relationship Management",
+   "B": "Demand Management",
+   "C": "Supplier Management",
+   "D": "Service Level Management",
+   "E": "Strategy Management for IT Services"
+  },
+  "kunci": "A",
+  "pembahasan": "BRM membangun dan menjaga hubungan baik antara penyedia dan pelanggan, memahami kebutuhan utility dan warranty, mewakili penyedia layanan, dan terlibat dalam service portfolio management serta design coordination. BRM biasanya dijalankan oleh account manager.",
+  "ref": "Manajemen Layanan TI, Bab 2, hlm. 16–17"
+ },
+ {
+  "id": "ML-012",
+  "topik": "Tujuan desain layanan",
+  "level": "C2",
+  "soal": "Tujuan desain layanan TI menurut modul adalah ...",
+  "opsi": {
+   "A": "merancang layanan TI baru sesuai kebutuhan bisnis tanpa mencakup perubahan layanan yang sudah ada",
+   "B": "merancang seluruh perubahan layanan yang diminta pengguna tanpa memandang besar kecilnya dampak",
+   "C": "merancang layanan baru dan perbaikan layanan yang tidak signifikan agar proses desain tetap ringan",
+   "D": "merancang layanan TI baru dan perbaikan layanan TI yang signifikan terhadap kebutuhan bisnis",
+   "E": "menguji layanan baru terhadap spesifikasi desain sebelum dirilis ke lingkungan produksi"
+  },
+  "kunci": "D",
+  "pembahasan": "Desain layanan tidak hanya merancang layanan baru, tetapi juga mengidentifikasi perubahan dan perbaikan layanan yang ada, yaitu hanya perubahan yang dianggap signifikan oleh organisasi.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 22"
+ },
+ {
+  "id": "ML-013",
+  "topik": "Desain layanan",
+  "level": "C3",
+  "soal": "Hal berikut perlu dipertimbangkan dalam fase desain layanan TI, kecuali ...",
+  "opsi": {
+   "A": "seluruh aspek terkait layanan yang dirancang",
+   "B": "penilaian dan manajemen risiko",
+   "C": "peran yang ada di setiap proses layanan",
+   "D": "metode pengukuran dan metrik",
+   "E": "pelaksanaan audit TI atas laporan keuangan"
+  },
+  "kunci": "E",
+  "pembahasan": "Desain layanan mempertimbangkan seluruh aspek layanan (5 aspek desain, termasuk metrik), penilaian dan manajemen risiko sebagai persyaratan utama, dokumentasi, dan peran yang jelas. Audit TI tidak termasuk; kunci soal latihan modul juga menyebut audit TI sebagai pengecualian.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 23–25, 43"
+ },
+ {
+  "id": "ML-014",
+  "topik": "Katalog layanan",
+  "level": "C3",
+  "soal": "Katalog yang berisi layanan TI beserta komponen dan konfigurasi pendukungnya dan hanya dapat diakses pihak tertentu disebut ...",
+  "opsi": {
+   "A": "katalog layanan bisnis",
+   "B": "katalog layanan teknis",
+   "C": "service pipeline",
+   "D": "configuration management database",
+   "E": "service level requirement"
+  },
+  "kunci": "B",
+  "pembahasan": "Katalog layanan memiliki dua aspek: katalog layanan bisnis, yang terlihat oleh pengguna dan dikaitkan dengan unit dan proses bisnis, serta katalog layanan teknis, yang berisi komponen dan konfigurasi pendukung dan hanya dapat diakses pihak tertentu.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 27"
+ },
+ {
+  "id": "ML-015",
+  "topik": "Katalog layanan – KPI",
+  "level": "C3",
+  "soal": "Indikator kinerja utama (KPI) yang tepat untuk menilai proses manajemen katalog layanan adalah ...",
+  "opsi": {
+   "A": "rata-rata waktu pemulihan layanan setelah gangguan (MTRS)",
+   "B": "persentase ketersediaan server aplikasi dalam satu bulan",
+   "C": "jumlah ketidaksesuaian isi katalog dengan kondisi nyata",
+   "D": "jumlah RFC yang diotorisasi oleh change advisory board",
+   "E": "jumlah insiden prioritas 1 yang tercatat di service desk"
+  },
+  "kunci": "C",
+  "pembahasan": "Dua KPI utama manajemen katalog layanan adalah jumlah layanan yang dikelola di dalam katalog dan jumlah ketidaksesuaian informasi katalog dengan keadaan sebenarnya yang terdeteksi.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 28"
+ },
+ {
+  "id": "ML-016",
+  "topik": "Jenis SLA",
+  "level": "C3",
+  "soal": "BPS menyusun satu SLA untuk layanan e-mail yang berlaku bagi seluruh pegawai di semua unit kerja. Jenis SLA yang digunakan adalah ...",
+  "opsi": {
+   "A": "service-based SLA",
+   "B": "customer-based SLA",
+   "C": "multi-level SLA tingkat corporate",
+   "D": "operational level agreement",
+   "E": "underpinning contract"
+  },
+  "kunci": "A",
+  "pembahasan": "Service-based SLA adalah satu SLA untuk satu layanan yang berlaku bagi seluruh pengguna. Customer-based SLA adalah satu SLA untuk satu kelompok pengguna yang mencakup semua layanannya.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 30–31"
+ },
+ {
+  "id": "ML-017",
+  "topik": "Jenis SLA",
+  "level": "C3",
+  "soal": "Unit TI menyepakati satu dokumen SLA dengan Direktorat Statistik Distribusi yang mencakup seluruh layanan yang mereka gunakan: e-mail, aplikasi pengolahan, dan VPN. Jenis SLA tersebut adalah ...",
+  "opsi": {
+   "A": "service-based SLA",
+   "B": "multi-level SLA tingkat service",
+   "C": "customer-based SLA",
+   "D": "OLA",
+   "E": "SLR"
+  },
+  "kunci": "C",
+  "pembahasan": "Customer-based SLA adalah satu SLA untuk satu kelompok pengguna yang mencakup seluruh layanan untuk kelompok tersebut.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 31"
+ },
+ {
+  "id": "ML-018",
+  "topik": "SLM – OLA",
+  "level": "C3",
+  "soal": "Agar target SLA layanan aplikasi kepada pengguna dapat dipenuhi, unit pengembang aplikasi menyepakati target dukungan dengan tim infrastruktur internal di unit TI yang sama. Kesepakatan internal tersebut disebut ...",
+  "opsi": {
+   "A": "Service Level Requirement",
+   "B": "Underpinning contract",
+   "C": "Customer-based SLA",
+   "D": "Operational Level Agreement",
+   "E": "Business case"
+  },
+  "kunci": "D",
+  "pembahasan": "SLM memastikan semua target yang disepakati dalam SLA didukung oleh Operational Level Agreement (OLA) dengan unit internal, atau kontrak dengan penyedia dari luar organisasi.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 29–30"
+ },
+ {
+  "id": "ML-019",
+  "topik": "Isi SLA",
+  "level": "C2",
+  "soal": "Hal berikut perlu dicakup dalam sebuah SLA, kecuali ...",
+  "opsi": {
+   "A": "deskripsi layanan",
+   "B": "glosarium",
+   "C": "dukungan pengguna",
+   "D": "lembar amandemen",
+   "E": "kontrak penyedia"
+  },
+  "kunci": "E",
+  "pembahasan": "SLA memuat antara lain deskripsi layanan, cakupan, waktu layanan, ketersediaan, dukungan pengguna, kontak dan eskalasi, tanggung jawab, biaya, pelaporan, glosarium, dan lembar amandemen. Kontrak penyedia adalah dokumen manajemen penyedia, bukan isi SLA.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 31–33"
+ },
+ {
+  "id": "ML-020",
+  "topik": "Manajemen kapasitas",
+  "level": "C3",
+  "soal": "Dari tren pemanfaatan, tim memperkirakan storage server pengolahan sensus akan penuh dalam 4 bulan, sehingga pengadaan disk dijadwalkan pada bulan ketiga, tidak lebih awal agar kapasitas tidak berlebih, dan dimasukkan ke anggaran. Pernyataan yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Ini adalah aktivitas reaktif manajemen ketersediaan karena bertujuan mencegah layanan tidak tersedia",
+   "B": "Ini adalah aktivitas proaktif manajemen kapasitas yang menentukan apa, kapan, dan berapa biaya peningkatan",
+   "C": "Ini adalah problem management karena tim mencari akar masalah penyebab storage cepat penuh",
+   "D": "Ini adalah event management karena berawal dari warning event penggunaan storage yang tinggi",
+   "E": "Ini adalah manajemen penyedia karena keputusan utamanya menyangkut pengadaan disk dari vendor"
+  },
+  "kunci": "B",
+  "pembahasan": "Manajemen kapasitas membantu menentukan komponen apa yang perlu ditingkatkan, kapan peningkatan dilakukan (tidak terlalu cepat dan tidak terlalu lambat), dan berapa biayanya. Memakai tren pemanfaatan untuk memperkirakan kebutuhan adalah aktivitas proaktif.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 33–35"
+ },
+ {
+  "id": "ML-021",
+  "topik": "Ketersediaan – rumus",
+  "level": "C3",
+  "soal": "Sebuah layanan memiliki Agreed Service Time (AST) 200 jam dalam sebulan dan mengalami downtime total 4 jam. Ketersediaan layanan tersebut adalah ...",
+  "opsi": {
+   "A": "96%",
+   "B": "97%",
+   "C": "98%",
+   "D": "99%",
+   "E": "99,5%"
+  },
+  "kunci": "C",
+  "pembahasan": "Availability = (AST − downtime) / AST × 100% = (200 − 4) / 200 × 100% = 98%.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 39"
+ },
+ {
+  "id": "ML-022",
+  "topik": "Ketersediaan – rumus",
+  "level": "C4",
+  "soal": "Selama 120 jam waktu tersedia, sebuah layanan mengalami 3 kali gangguan dengan total downtime 6 jam. Nilai MTRS (maintainability) dan MTBF (reliability) menurut rumus pada modul berturut-turut adalah ...",
+  "opsi": {
+   "A": "2 jam dan 38 jam",
+   "B": "2 jam dan 40 jam",
+   "C": "3 jam dan 38 jam",
+   "D": "6 jam dan 40 jam",
+   "E": "2 jam dan 114 jam"
+  },
+  "kunci": "A",
+  "pembahasan": "MTRS = total downtime / jumlah gangguan = 6/3 = 2 jam. MTBF = (waktu tersedia − total downtime) / jumlah gangguan = (120 − 6)/3 = 38 jam. Angka 40 jam adalah MTBSI = 120/3.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 39"
+ },
+ {
+  "id": "ML-023",
+  "topik": "Ketersediaan – BCM",
+  "level": "C2",
+  "soal": "Pernyataan yang benar mengenai manajemen ketersediaan layanan TI adalah ...",
+  "opsi": {
+   "A": "mencakup Business Continuity Management secara penuh, termasuk rencana kontinuitas seluruh bisnis",
+   "B": "hanya dilakukan pada fase operasional layanan, setelah layanan dirilis ke lingkungan produksi",
+   "C": "hanya bersifat reaktif, yaitu menyelidiki dan memulihkan layanan setelah terjadi gangguan",
+   "D": "tidak mencakup BCM, karena dukungan terhadap BCM terdapat pada manajemen kontinuitas layanan TI",
+   "E": "bertujuan menekan biaya serendah mungkin walaupun target ketersediaan pada SLA tidak tercapai"
+  },
+  "kunci": "D",
+  "pembahasan": "Modul menegaskan bahwa manajemen ketersediaan tidak mencakup BCM; dukungan terhadap BCM ada pada IT Service Continuity Management. Manajemen ketersediaan dilakukan di setiap fase siklus hidup layanan, proaktif dan reaktif.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 37"
+ },
+ {
+  "id": "ML-024",
+  "topik": "VBF",
+  "level": "C3",
+  "soal": "Sistem pengolahan data ekspor-impor dirancang agar tetap beroperasi meskipun salah satu power supply dan satu disk pada server gagal. Karakteristik desain ketersediaan yang dimaksud adalah ...",
+  "opsi": {
+   "A": "continuous availability",
+   "B": "maintainability",
+   "C": "fault tolerance",
+   "D": "serviceability",
+   "E": "capacity planning"
+  },
+  "kunci": "C",
+  "pembahasan": "Fault tolerance adalah kemampuan layanan, komponen, atau CI untuk terus beroperasi setelah terjadi kegagalan komponennya. Continuous availability berarti layanan sama sekali tidak memiliki downtime.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 39–40"
+ },
+ {
+  "id": "ML-025",
+  "topik": "Manajemen penyedia",
+  "level": "C3",
+  "soal": "Dokumen kontrak dengan penyedia layanan TI minimal harus memuat hal-hal berikut, kecuali ...",
+  "opsi": {
+   "A": "syarat dan ketentuan dasar",
+   "B": "definisi dan cakupan layanan",
+   "C": "standar layanan",
+   "D": "rentang beban kerja",
+   "E": "daftar known error"
+  },
+  "kunci": "E",
+  "pembahasan": "Isi minimal kontrak penyedia: syarat dan ketentuan dasar, definisi dan cakupan layanan, standar layanan, rentang beban kerja, manajemen informasi, serta tanggung jawab dan ketergantungan. Daftar known error dikelola di KEDB oleh problem management.",
+  "ref": "Manajemen Layanan TI, Bab 3, hlm. 42"
+ },
+ {
+  "id": "ML-026",
+  "topik": "7R",
+  "level": "C3",
+  "soal": "Dalam menilai permintaan perubahan, tim menanyakan \"Apakah perubahan modul login ini berkaitan dengan rencana migrasi SSO yang sedang berjalan?\". Pertanyaan tersebut merupakan unsur 7R yaitu ...",
+  "opsi": {
+   "A": "Raised",
+   "B": "Reason",
+   "C": "Return",
+   "D": "Relationship",
+   "E": "Responsible"
+  },
+  "kunci": "D",
+  "pembahasan": "7R: Raised (siapa yang mengajukan), Reason (alasan), Return (outcome), Resources (sumber daya), Responsible (penanggung jawab build/test/implementasi), Relationship (keterkaitan dengan perubahan lain), Risks (risiko).",
+  "ref": "Manajemen Layanan TI, Bab 4, hlm. 47–48"
+ },
+ {
+  "id": "ML-027",
+  "topik": "Manajemen perubahan",
+  "level": "C3",
+  "soal": "Permintaan perubahan yang berdampak besar bagi organisasi dan berimplikasi finansial sebaiknya ...",
+  "opsi": {
+   "A": "langsung dieksekusi oleh tim teknis agar perubahan segera dirasakan manfaatnya oleh pengguna bisnis",
+   "B": "cukup diotorisasi oleh service desk karena service desk merupakan titik kontak utama pengguna",
+   "C": "dicatat sebagai insiden prioritas 1 agar mendapat penanganan tercepat dari seluruh tim pendukung",
+   "D": "cukup disetujui middle management agar proses otorisasi tidak memperlambat jadwal implementasi",
+   "E": "dilengkapi change proposal (dampak bisnis & finansial) yang disetujui top level management"
+  },
+  "kunci": "E",
+  "pembahasan": "Jika permintaan berdampak besar atau berimplikasi finansial, perlu dibuat proposal perubahan berisi deskripsi lengkap, dampak bisnis, dan dampak finansial yang harus disetujui top level management. Perubahan berdampak kecil dapat diotorisasi middle management.",
+  "ref": "Manajemen Layanan TI, Bab 4, hlm. 49–50"
+ },
+ {
+  "id": "ML-028",
+  "topik": "Manajemen perubahan",
+  "level": "C2",
+  "soal": "Yang tidak termasuk aktivitas pada proses manajemen perubahan adalah ...",
+  "opsi": {
+   "A": "Create and record the RFC",
+   "B": "Review RFC",
+   "C": "Escalate RFC",
+   "D": "Plan updates",
+   "E": "Review and close change"
+  },
+  "kunci": "C",
+  "pembahasan": "Aktivitas manajemen perubahan: create and record RFC, review RFC, assess and evaluate, authorize, plan updates, coordinate implementation, review and close. Escalate RFC tidak termasuk (sesuai kunci soal latihan modul).",
+  "ref": "Manajemen Layanan TI, Bab 4, hlm. 49–51, 60"
+ },
+ {
+  "id": "ML-029",
+  "topik": "SACM",
+  "level": "C3",
+  "soal": "Tim memeriksa apakah daftar server, versi sistem operasi, dan lokasi yang tercatat di CMS sesuai dengan kondisi aktual di ruang server sebelum sebuah rilis dilakukan. Aktivitas SACM yang dilakukan adalah ...",
+  "opsi": {
+   "A": "identifikasi konfigurasi",
+   "B": "verifikasi dan audit",
+   "C": "pengendalian konfigurasi",
+   "D": "status accounting and reporting",
+   "E": "management and planning"
+  },
+  "kunci": "B",
+  "pembahasan": "Verifikasi dan audit memastikan kesesuaian antara baseline terdokumentasi dan lingkungan aktual, serta memeriksa keberadaan rilis dan dokumentasi konfigurasi sebelum rilis dilakukan.",
+  "ref": "Manajemen Layanan TI, Bab 4, hlm. 53–54"
+ },
+ {
+  "id": "ML-030",
+  "topik": "Configuration item",
+  "level": "C2",
+  "soal": "Berikut ini yang tidak termasuk Configuration Item (CI) adalah ...",
+  "opsi": {
+   "A": "piranti lunak",
+   "B": "perangkat keras",
+   "C": "RFC (Request for Change)",
+   "D": "dokumen formal layanan",
+   "E": "komponen jaringan"
+  },
+  "kunci": "C",
+  "pembahasan": "Aset atau CI dapat berupa dokumen formal, perangkat keras, maupun piranti lunak. RFC adalah permintaan perubahan atas CI, bukan CI itu sendiri (sesuai kunci soal latihan modul).",
+  "ref": "Manajemen Layanan TI, Bab 4, hlm. 53, 59"
+ },
+ {
+  "id": "ML-031",
+  "topik": "Rilis & penerapan",
+  "level": "C3",
+  "soal": "Prinsip utama manajemen rilis dan penerapan dalam menjaga integritas lingkungan produksi adalah ...",
+  "opsi": {
+   "A": "merilis secepat mungkin agar pengguna segera mendapat fitur baru",
+   "B": "hanya komponen yang telah lulus tahap pengujian yang dirilis",
+   "C": "rilis dilakukan langsung oleh pengguna",
+   "D": "pengujian dilakukan setelah rilis ke produksi",
+   "E": "rilis tidak memerlukan dukungan setelah diterapkan"
+  },
+  "kunci": "B",
+  "pembahasan": "Manajemen rilis dan penerapan memastikan hanya komponen yang sudah lulus pengujian yang dirilis, demi menjaga integritas lingkungan produksi. Setelah penerapan ada early life support sebelum layanan diserahkan ke operasional.",
+  "ref": "Manajemen Layanan TI, Bab 4, hlm. 54–56"
+ },
+ {
+  "id": "ML-032",
+  "topik": "Event management",
+  "level": "C3",
+  "soal": "Monitoring server pengolahan mengirim notifikasi bahwa penggunaan memori telah mencapai 90% dan aplikasi berjalan lebih lambat dari biasanya, meskipun belum ada layanan yang gagal. Event ini termasuk kategori ...",
+  "opsi": {
+   "A": "exception event",
+   "B": "incident event",
+   "C": "error event",
+   "D": "informational event",
+   "E": "warning event"
+  },
+  "kunci": "E",
+  "pembahasan": "Warning event memberi peringatan bahwa sesuatu akan tidak berfungsi semestinya jika tidak segera diatasi (contoh modul: memori 90%, aplikasi lebih lambat dari normal). Exception event menandakan error, misalnya server tidak terjangkau.",
+  "ref": "Manajemen Layanan TI, Bab 5, hlm. 62"
+ },
+ {
+  "id": "ML-033",
+  "topik": "Prioritas insiden",
+  "level": "C4",
+  "soal": "Pada akhir bulan, aplikasi keuangan tidak dapat diakses sehingga pemrosesan gaji seluruh pegawai terhenti. Menggunakan matriks prioritas 3×3 (Prioritas = Dampak × Urgensi; 1 = tertinggi), insiden ini diberi prioritas ...",
+  "opsi": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4",
+   "E": "5"
+  },
+  "kunci": "A",
+  "pembahasan": "Modul mencontohkan aplikasi keuangan yang tidak dapat diakses pada akhir bulan sebagai insiden berdampak besar dan sangat mendesak. Dampak High dan urgensi High pada matriks 3×3 menghasilkan prioritas 1.",
+  "ref": "Manajemen Layanan TI, Bab 5, hlm. 67–69"
+ },
+ {
+  "id": "ML-034",
+  "topik": "Incident closure",
+  "level": "C3",
+  "soal": "Tim teknis jaringan telah memulihkan koneksi di sebuah ruangan. Langkah yang benar sesuai praktik pengelolaan insiden adalah ...",
+  "opsi": {
+   "A": "Tim teknis langsung menutup tiket setelah koneksi pulih, karena merekalah yang paling tahu insiden sudah teratasi",
+   "B": "Tiket dihapus dari sistem ITSM setelah koneksi pulih agar antrean tiket tidak menumpuk dan laporan lebih ringkas",
+   "C": "Tiket diubah menjadi problem record supaya akar masalah gangguan jaringan dapat diinvestigasi lebih lanjut",
+   "D": "Tiket dikembalikan ke service desk untuk dikonfirmasi ke pengguna sebelum ditutup, atau ditutup otomatis bila tak ada respons",
+   "E": "Pengguna diminta membuat tiket baru berstatus permintaan layanan sebagai bukti konfirmasi bahwa koneksi sudah normal"
+  },
+  "kunci": "D",
+  "pembahasan": "Pada incident closure, konfirmasi kepada pengguna biasanya dilakukan oleh service desk, bukan tim teknis. Dalam praktik, tiket dibiarkan berstatus Resolved 2–3 hari dengan notifikasi e-mail; tanpa respons, tiket ditutup otomatis dan pengguna dapat membukanya kembali.",
+  "ref": "Manajemen Layanan TI, Bab 5, hlm. 70"
+ },
+ {
+  "id": "ML-035",
+  "topik": "Problem management",
+  "level": "C4",
+  "soal": "Aplikasi pelaporan sering hang setiap awal bulan. Tim menemukan akar masalahnya (query tanpa indeks), tetapi perbaikan permanen baru dapat dilakukan pada rilis berikutnya; sementara itu layanan di-restart terjadwal. Pernyataan yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Ini known error; restart terjadwal adalah workaround yang dicatat di KEDB hingga solusi permanen diterapkan",
+   "B": "Kondisi ini adalah informational event yang cukup direkam untuk kebutuhan audit tanpa tindak lanjut",
+   "C": "Kondisi ini adalah request management karena restart terjadwal diminta sebagai bagian layanan normal",
+   "D": "Restart terjadwal adalah permanent solution, sehingga problem record dapat langsung ditutup oleh tim",
+   "E": "Problem tidak perlu dicatat karena setiap insiden hang sudah teratasi melalui restart layanan aplikasi"
+  },
+  "kunci": "A",
+  "pembahasan": "Masalah yang akar penyebabnya sudah diketahui tetapi belum memiliki solusi permanen disebut known error. Workaround (restart) mengurangi dampak sementara. Known error dan workaround disimpan di KEDB dan dihapus setelah solusi permanen diimplementasikan.",
+  "ref": "Manajemen Layanan TI, Bab 5, hlm. 71–72, 74–75"
+ },
+ {
+  "id": "ML-036",
+  "topik": "Strategi vs taktik",
+  "level": "C2",
+  "soal": "Dalam konteks strategi layanan TI, perbedaan strategi dan taktik menurut modul adalah ...",
+  "opsi": {
+   "A": "Strategi menjelaskan cara teknis pelaksanaan, sedangkan taktik menjelaskan tujuan jangka panjang",
+   "B": "Strategi disusun staf pelaksana, taktik disusun pimpinan",
+   "C": "Strategi hanya untuk swasta, taktik untuk pemerintah",
+   "D": "Keduanya identik dan dapat dipertukarkan",
+   "E": "Strategi = rencana jangka panjang (apa & mengapa); taktik = cara spesifik menerapkannya"
+  },
+  "kunci": "E",
+  "pembahasan": "Strategi = perencanaan tingkat tinggi/jangka panjang yang menjelaskan apa dan mengapa; taktik = cara spesifik menerapkan strategi.",
+  "ref": "Modul Manajemen Layanan TI hlm. 4–6"
+ },
+ {
+  "id": "ML-037",
+  "topik": "Service strategy – 4P",
+  "level": "C2",
+  "soal": "Unsur 4P dalam strategi layanan TI yang berisi visi dan misi layanan TI beserta tujuan dan sasarannya adalah ...",
+  "opsi": {
+   "A": "Position",
+   "B": "Perspective",
+   "C": "Plans",
+   "D": "Patterns",
+   "E": "Proposition"
+  },
+  "kunci": "B",
+  "pembahasan": "Perspective = visi & misi layanan TI, tujuan & sasaran. Position = diferensiasi & target market.",
+  "ref": "Modul Manajemen Layanan TI hlm. 5–7"
+ },
+ {
+  "id": "ML-038",
+  "topik": "Service strategy – manfaat",
+  "level": "C2",
+  "soal": "Berikut adalah manfaat penerapan strategi layanan TI menurut modul, kecuali ...",
+  "opsi": {
+   "A": "TI menjadi aset strategis",
+   "B": "Departemen TI berpikir sistematis dan strategis",
+   "C": "Aktivitas TI terhubung dengan luaran pelanggan",
+   "D": "Unit TI tidak perlu lagi memahami kebutuhan pelanggan",
+   "E": "Organisasi cepat merespons perubahan"
+  },
+  "kunci": "D",
+  "pembahasan": "Manfaat strategi layanan antara lain TI sebagai aset strategis, berpikir strategis, terhubung dengan luaran pelanggan, pelanggan puas, dan cepat merespons perubahan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 6–7"
+ },
+ {
+  "id": "ML-039",
+  "topik": "Service portfolio",
+  "level": "C2",
+  "soal": "Service portfolio beserta informasi komitmen, status, dan layanan pihak ketiga disimpan dalam ...",
+  "opsi": {
+   "A": "CMDB",
+   "B": "KEDB",
+   "C": "SKMS (Service Knowledge Management System)",
+   "D": "CMIS (Capacity Management Information System)",
+   "E": "SLA"
+  },
+  "kunci": "C",
+  "pembahasan": "Service portfolio disimpan di SKMS.",
+  "ref": "Modul Manajemen Layanan TI hlm. 7–9"
+ },
+ {
+  "id": "ML-040",
+  "topik": "Service portfolio",
+  "level": "C3",
+  "soal": "Layanan aplikasi survei versi lama telah dihentikan, tetapi tetap dicatat dalam service portfolio. Alasan pencatatan layanan yang sudah dihentikan ini menurut modul adalah ...",
+  "opsi": {
+   "A": "Untuk mengantisipasi bila layanan tersebut dibutuhkan kembali",
+   "B": "Agar tetap terlihat oleh pelanggan di katalog",
+   "C": "Karena layanan yang sudah dihentikan tetap ditagihkan kepada pengguna",
+   "D": "Agar vendor tetap mendapat kontrak",
+   "E": "Karena aturan melarang penghapusan layanan"
+  },
+  "kunci": "A",
+  "pembahasan": "Retired services dicatat untuk antisipasi jika layanan dipakai kembali; layanan ini tidak terlihat oleh pelanggan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 7–9"
+ },
+ {
+  "id": "ML-041",
+  "topik": "Strategy management",
+  "level": "C3",
+  "soal": "Pada proses strategy management for IT services, unit TI menganalisis kekuatan, kelemahan, peluang, dan ancaman dari lingkungan internal dan eksternal sebelum menetapkan target pasar layanan. Aktivitas ini disebut ...",
+  "opsi": {
+   "A": "Merumuskan strategi",
+   "B": "Charter",
+   "C": "Analysis strategy",
+   "D": "Demand forecasting",
+   "E": "Service validation"
+  },
+  "kunci": "C",
+  "pembahasan": "Strategy management terdiri atas analysis strategy (SWOT, tujuan strategis, target pasar) dan perumusan strategi (4P).",
+  "ref": "Modul Manajemen Layanan TI hlm. 9–11"
+ },
+ {
+  "id": "ML-042",
+  "topik": "Demand management",
+  "level": "C2",
+  "soal": "Dalam demand management, User Profile (UP) berisi ...",
+  "opsi": {
+   "A": "Patterns of Business Activity (PBA)",
+   "B": "Daftar password dan hak akses setiap pengguna",
+   "C": "Kontrak penyedia layanan",
+   "D": "Daftar insiden pengguna",
+   "E": "Data gaji pengguna"
+  },
+  "kunci": "A",
+  "pembahasan": "User Profiles (UP) berisi Patterns of Business Activity (PBA).",
+  "ref": "Modul Manajemen Layanan TI hlm. 11–14"
+ },
+ {
+  "id": "ML-043",
+  "topik": "Demand management",
+  "level": "C3",
+  "soal": "Unit TI sebuah perguruan tinggi memakai kalender akademik untuk memperkirakan lonjakan akses sistem informasi akademik. Dalam demand management, kalender akademik berperan sebagai ...",
+  "opsi": {
+   "A": "Service level agreement antarunit kerja",
+   "B": "Configuration item",
+   "C": "Business case",
+   "D": "Known error",
+   "E": "Dokumen referensi prediksi permintaan"
+  },
+  "kunci": "E",
+  "pembahasan": "Aktivitas pertama demand management: identifikasi dokumen referensi prediksi, misalnya rencana bisnis dan kalender akademik.",
+  "ref": "Modul Manajemen Layanan TI hlm. 11–14"
+ },
+ {
+  "id": "ML-044",
+  "topik": "Demand management",
+  "level": "C3",
+  "soal": "Penyedia layanan cloud memberi tarif lebih murah bagi pengguna yang menjalankan pemrosesan data di luar jam kantor. Dalam demand management, kebijakan ini termasuk ...",
+  "opsi": {
+   "A": "Charging wajib",
+   "B": "Penghapusan layanan dari katalog karena tidak lagi sesuai dengan pola bisnis",
+   "C": "Analisis risiko residual",
+   "D": "Taktik memengaruhi permintaan pada manajemen permintaan operasional",
+   "E": "Penyusunan OLA"
+  },
+  "kunci": "D",
+  "pembahasan": "Manajemen permintaan operasional memakai taktik memengaruhi permintaan, misalnya diskon di luar jam kantor atau jadwal berbeda per kelompok.",
+  "ref": "Modul Manajemen Layanan TI hlm. 13–14"
+ },
+ {
+  "id": "ML-045",
+  "topik": "Financial management",
+  "level": "C3",
+  "soal": "Biaya layanan helpdesk yang dipakai bersama oleh layanan e-mail, aplikasi kepegawaian, dan jaringan termasuk jenis biaya ...",
+  "opsi": {
+   "A": "Direct cost",
+   "B": "Indirect cost",
+   "C": "Capital cost khusus",
+   "D": "Charging cost",
+   "E": "Retired cost"
+  },
+  "kunci": "B",
+  "pembahasan": "Indirect cost dipakai bersama oleh beberapa layanan, misalnya helpdesk. Direct cost khusus untuk satu layanan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 14–17"
+ },
+ {
+  "id": "ML-046",
+  "topik": "Financial management",
+  "level": "C3",
+  "soal": "Tagihan listrik data center, gaji teknisi, dan biaya pemeliharaan bulanan termasuk kategori biaya ...",
+  "opsi": {
+   "A": "Capital cost",
+   "B": "Direct cost investasi",
+   "C": "Biaya pengadaan aset",
+   "D": "Biaya charging",
+   "E": "Operational cost"
+  },
+  "kunci": "E",
+  "pembahasan": "Operational cost adalah biaya harian seperti gaji, listrik, dan pemeliharaan. Capital cost bersifat jangka panjang dan dibayar di muka.",
+  "ref": "Modul Manajemen Layanan TI hlm. 14–17"
+ },
+ {
+  "id": "ML-047",
+  "topik": "Request management",
+  "level": "C3",
+  "soal": "Seorang pegawai meminta pemasangan perangkat lunak statistik yang sudah tercantum di katalog layanan TI. Tiket ini sebaiknya ditangani sebagai ...",
+  "opsi": {
+   "A": "Insiden prioritas tinggi",
+   "B": "Problem",
+   "C": "Perubahan darurat (emergency change)",
+   "D": "Permintaan layanan (service request)",
+   "E": "Known error"
+  },
+  "kunci": "D",
+  "pembahasan": "Permintaan layanan adalah permintaan aksi yang sudah disepakati sebagai bagian normal layanan dan didefinisikan di katalog, bukan komplain kegagalan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 73–76"
+ },
+ {
+  "id": "ML-048",
+  "topik": "Business case",
+  "level": "C3",
+  "soal": "Seorang Pranata Komputer menyusun business case layanan baru, tetapi isinya didominasi spesifikasi server, diagram jaringan, dan versi perangkat lunak. Kritik yang tepat terhadap dokumen tersebut adalah ...",
+  "opsi": {
+   "A": "Business case harus disusun dan ditandatangani oleh vendor yang akan membangun",
+   "B": "Business case tidak boleh memuat rekomendasi",
+   "C": "Business case adalah analisis keuangan (cost-benefit), bukan proposal teknis",
+   "D": "Business case hanya berisi daftar risiko",
+   "E": "Business case harus menyertakan kontrak penyedia"
+  },
+  "kunci": "C",
+  "pembahasan": "Business case adalah dokumen justifikasi alasan dan biaya dengan inti cost-benefit analysis (Introduction, Methods & assumptions, Business impacts, Recommendations), bukan proposal teknis.",
+  "ref": "Modul Manajemen Layanan TI hlm. 16–18"
+ },
+ {
+  "id": "ML-049",
+  "topik": "Service portfolio management",
+  "level": "C3",
+  "soal": "Pada service portfolio management, tim menilai value proposition setiap usulan layanan lalu menyusun prioritasnya. Tahap ini disebut ...",
+  "opsi": {
+   "A": "Analyse",
+   "B": "Define",
+   "C": "Approve",
+   "D": "Charter",
+   "E": "Retire"
+  },
+  "kunci": "A",
+  "pembahasan": "Alur SPM: Define (inventories, business case) → Analyse (value proposition, prioritization) → Approve (authorization) → Charter (communication, resource allocation).",
+  "ref": "Modul Manajemen Layanan TI hlm. 18–20"
+ },
+ {
+  "id": "ML-050",
+  "topik": "Service portfolio management",
+  "level": "C2",
+  "soal": "Keputusan service portfolio management tentang layanan apa yang akan disediakan didasarkan pada masukan ...",
+  "opsi": {
+   "A": "Jumlah insiden dan problem yang tercatat pada service desk tahun lalu",
+   "B": "Investasi (financial mgmt) dan tujuan bisnis (strategy mgmt)",
+   "C": "Data CMDB dan KEDB",
+   "D": "Jadwal rilis dan hasil pengujian",
+   "E": "Kontrak penyedia dan OLA"
+  },
+  "kunci": "B",
+  "pembahasan": "SPM memutuskan layanan berdasarkan investasi (financial management) dan tujuan bisnis (strategy management).",
+  "ref": "Modul Manajemen Layanan TI hlm. 18–20"
+ },
+ {
+  "id": "ML-051",
+  "topik": "BRM",
+  "level": "C2",
+  "soal": "Dalam Business Relationship Management, penyedia layanan berupaya memahami kebutuhan pelanggan dari sisi ...",
+  "opsi": {
+   "A": "Utility dan warranty",
+   "B": "Hardware dan software",
+   "C": "CAPEX dan OPEX",
+   "D": "Incident dan problem",
+   "E": "RTO dan RPO"
+  },
+  "kunci": "A",
+  "pembahasan": "BRM memahami kebutuhan utility (fungsi) dan warranty (jaminan) layanan, dijalankan oleh Account Manager.",
+  "ref": "Modul Manajemen Layanan TI hlm. 20–21"
+ },
+ {
+  "id": "ML-052",
+  "topik": "Desain layanan",
+  "level": "C2",
+  "soal": "Menurut modul, desain layanan TI sebaiknya dilakukan secara terstruktur, iteratif, dan bertahap dengan tujuan agar layanan bersifat ...",
+  "opsi": {
+   "A": "Reaktif",
+   "B": "Statis",
+   "C": "Adaptif, bukan reaktif",
+   "D": "Tertutup",
+   "E": "Sepenuhnya dialihdayakan"
+  },
+  "kunci": "C",
+  "pembahasan": "Desain dilakukan iteratif dan bertahap agar layanan adaptif, bukan reaktif.",
+  "ref": "Modul Manajemen Layanan TI hlm. 22–24"
+ },
+ {
+  "id": "ML-053",
+  "topik": "Desain layanan",
+  "level": "C2",
+  "soal": "Persyaratan utama yang harus ada di semua aktivitas desain layanan TI menurut modul adalah ...",
+  "opsi": {
+   "A": "Penggunaan cloud publik",
+   "B": "Penilaian dan manajemen risiko",
+   "C": "Sertifikasi ISO 9001",
+   "D": "Pengadaan melalui lelang",
+   "E": "Penggunaan bahasa pemrograman tertentu"
+  },
+  "kunci": "B",
+  "pembahasan": "Penilaian & manajemen risiko adalah persyaratan utama di semua aktivitas desain, ditambah dokumentasi dan peran yang jelas.",
+  "ref": "Modul Manajemen Layanan TI hlm. 23–25"
+ },
+ {
+  "id": "ML-054",
+  "topik": "Katalog layanan",
+  "level": "C3",
+  "soal": "Portal layanan TI BPS menampilkan daftar layanan, misalnya \"Permintaan akun e-mail\" dan \"Peminjaman laptop\", yang dikaitkan dengan unit dan proses bisnis pengguna. Katalog ini termasuk ...",
+  "opsi": {
+   "A": "Katalog layanan teknis",
+   "B": "Service pipeline",
+   "C": "KEDB",
+   "D": "Katalog layanan bisnis",
+   "E": "CMDB"
+  },
+  "kunci": "D",
+  "pembahasan": "Katalog layanan bisnis terlihat oleh pengguna dan mengaitkan layanan dengan unit/proses bisnis; katalog teknis hanya diakses pihak tertentu.",
+  "ref": "Modul Manajemen Layanan TI hlm. 25–27"
+ },
+ {
+  "id": "ML-055",
+  "topik": "Katalog layanan – CSF",
+  "level": "C2",
+  "soal": "Berikut adalah Critical Success Factor (CSF) manajemen katalog layanan menurut modul, kecuali ...",
+  "opsi": {
+   "A": "Katalog layanan akurat",
+   "B": "Kesadaran pengguna bisnis terhadap layanan",
+   "C": "Kesadaran staf TI terhadap teknologi pendukung layanan",
+   "D": "Ketersediaan satu sumber informasi layanan",
+   "E": "Jumlah tiket insiden yang ditutup dalam sehari"
+  },
+  "kunci": "E",
+  "pembahasan": "CSF katalog: katalog akurat, kesadaran pengguna bisnis, dan kesadaran TI terhadap teknologi pendukung. Jumlah tiket insiden bukan CSF katalog.",
+  "ref": "Modul Manajemen Layanan TI hlm. 26–27"
+ },
+ {
+  "id": "ML-056",
+  "topik": "SLM",
+  "level": "C2",
+  "soal": "Dokumen yang berisi kebutuhan tingkat layanan dari pelanggan dan disusun sebelum SLA disepakati disebut ...",
+  "opsi": {
+   "A": "OLA (Operational Level Agreement)",
+   "B": "SLR (Service Level Requirement)",
+   "C": "Underpinning contract",
+   "D": "RFC",
+   "E": "KEDB"
+  },
+  "kunci": "B",
+  "pembahasan": "SLM menyetujui dan mendokumentasikan target dalam SLA dan SLR. SLR memuat kebutuhan pelanggan yang menjadi dasar SLA.",
+  "ref": "Modul Manajemen Layanan TI hlm. 27–30"
+ },
+ {
+  "id": "ML-057",
+  "topik": "Jenis SLA",
+  "level": "C3",
+  "soal": "Dalam SLA multi-level, tingkat yang berisi ketentuan umum yang berlaku bagi seluruh pengguna di organisasi dan jarang diperbarui adalah tingkat ...",
+  "opsi": {
+   "A": "Service",
+   "B": "Customer",
+   "C": "Operational",
+   "D": "Corporate",
+   "E": "Technical"
+  },
+  "kunci": "D",
+  "pembahasan": "SLA multi-level: Corporate (umum, jarang diperbarui) → Customer → Service.",
+  "ref": "Modul Manajemen Layanan TI hlm. 28–30"
+ },
+ {
+  "id": "ML-058",
+  "topik": "Target SLA",
+  "level": "C3",
+  "soal": "Sebuah layanan hanya digunakan oleh 4 pengguna. SLA menetapkan target \"95% permintaan diselesaikan dalam 1 hari\". Menurut modul, kelemahan target ini adalah ...",
+  "opsi": {
+   "A": "Target terlalu tinggi untuk layanan apa pun di sektor publik",
+   "B": "SLA tidak boleh memuat waktu penyelesaian",
+   "C": "Persentase kurang bermakna bila penggunanya sedikit",
+   "D": "Target harus selalu 100%",
+   "E": "SLA hanya boleh memuat biaya"
+  },
+  "kunci": "C",
+  "pembahasan": "Modul mengingatkan agar tidak hanya memakai persentase sebagai ukuran, terutama bila pengguna sedikit.",
+  "ref": "Modul Manajemen Layanan TI hlm. 29–31"
+ },
+ {
+  "id": "ML-059",
+  "topik": "Manajemen kapasitas",
+  "level": "C3",
+  "soal": "Kepala unit TI membeli tambahan storage dua tahun sebelum diperkirakan dibutuhkan sehingga sebagian besar kapasitasnya menganggur. Prinsip manajemen kapasitas yang dilanggar adalah ...",
+  "opsi": {
+   "A": "Kapasitas harus ditambah tepat waktu, tidak terlalu cepat atau lambat",
+   "B": "Kapasitas harus selalu dua kali kebutuhan",
+   "C": "Kapasitas hanya boleh ditambah setelah terjadi insiden performa yang dilaporkan pengguna",
+   "D": "Kapasitas dikelola oleh service desk",
+   "E": "Kapasitas tidak perlu mempertimbangkan biaya"
+  },
+  "kunci": "A",
+  "pembahasan": "Manajemen kapasitas menjawab apa, kapan (tidak terlalu cepat/lambat), dan berapa biaya; kapasitas harus tepat waktu dan efektif biaya.",
+  "ref": "Modul Manajemen Layanan TI hlm. 31–33"
+ },
+ {
+  "id": "ML-060",
+  "topik": "Manajemen kapasitas",
+  "level": "C2",
+  "soal": "Siklus iteratif dalam manajemen kapasitas yang didukung oleh CMIS (Capacity Management Information System) adalah ...",
+  "opsi": {
+   "A": "Plan → Do → Check → Act",
+   "B": "Identify → log → categorize → close",
+   "C": "Define → analyse → approve → charter",
+   "D": "Build → test → deploy → early life support → close",
+   "E": "Monitoring → analysis → tuning → implementation"
+  },
+  "kunci": "E",
+  "pembahasan": "Siklus kapasitas: monitoring → analysis → tuning → implementation, dengan CMIS.",
+  "ref": "Modul Manajemen Layanan TI hlm. 32–34"
+ },
+ {
+  "id": "ML-061",
+  "topik": "Manajemen kapasitas",
+  "level": "C3",
+  "soal": "Aplikasi pengolahan tiba-tiba lambat dan tim langsung melakukan tuning query serta menambah memori untuk mengatasinya. Aktivitas manajemen kapasitas ini bersifat ...",
+  "opsi": {
+   "A": "Proaktif",
+   "B": "Strategis",
+   "C": "Reaktif",
+   "D": "Preventif berbasis tren",
+   "E": "Charging"
+  },
+  "kunci": "C",
+  "pembahasan": "Aktivitas reaktif memperbaiki masalah performa yang sudah terjadi; aktivitas proaktif memakai tren pemanfaatan untuk prediksi.",
+  "ref": "Modul Manajemen Layanan TI hlm. 32–34"
+ },
+ {
+  "id": "ML-062",
+  "topik": "Ketersediaan – rumus",
+  "level": "C3",
+  "soal": "Dalam satu bulan, sebuah layanan mengalami 3 kali gangguan dengan total downtime 9 jam. Nilai MTRS (Mean Time to Restore Service) layanan tersebut adalah ...",
+  "opsi": {
+   "A": "3 jam",
+   "B": "1 jam",
+   "C": "6 jam",
+   "D": "9 jam",
+   "E": "27 jam"
+  },
+  "kunci": "A",
+  "pembahasan": "MTRS = total downtime / jumlah gangguan = 9 / 3 = 3 jam.",
+  "ref": "Modul Manajemen Layanan TI hlm. 35–38"
+ },
+ {
+  "id": "ML-063",
+  "topik": "Ketersediaan – rumus",
+  "level": "C3",
+  "soal": "Layanan memiliki waktu tersedia 300 jam dan mengalami 5 kali gangguan. Nilai MTBSI (Mean Time Between Service Incidents) adalah ...",
+  "opsi": {
+   "A": "15 jam",
+   "B": "60 jam",
+   "C": "50 jam",
+   "D": "295 jam",
+   "E": "1.500 jam"
+  },
+  "kunci": "B",
+  "pembahasan": "MTBSI = waktu tersedia / jumlah gangguan = 300 / 5 = 60 jam.",
+  "ref": "Modul Manajemen Layanan TI hlm. 35–38"
+ },
+ {
+  "id": "ML-064",
+  "topik": "Ketersediaan – rumus",
+  "level": "C3",
+  "soal": "Agreed Service Time (AST) layanan portal adalah 500 jam per bulan. Bulan ini terjadi downtime 10 jam. Availability layanan tersebut adalah ...",
+  "opsi": {
+   "A": "95%",
+   "B": "97%",
+   "C": "99%",
+   "D": "98%",
+   "E": "99,5%"
+  },
+  "kunci": "D",
+  "pembahasan": "Availability = (AST − downtime)/AST × 100% = (500 − 10)/500 × 100% = 98%.",
+  "ref": "Modul Manajemen Layanan TI hlm. 35–38"
+ },
+ {
+  "id": "ML-065",
+  "topik": "VBF",
+  "level": "C3",
+  "soal": "Sebuah sistem dirancang sedemikian rupa sehingga ketika salah satu komponennya gagal, pengguna tidak menyadari adanya kegagalan karena layanan dialihkan dengan cepat. Komponen desain ketersediaan untuk VBF ini disebut ...",
+  "opsi": {
+   "A": "Continuous availability",
+   "B": "Charging",
+   "C": "Capacity tuning",
+   "D": "Early life support",
+   "E": "High availability"
+  },
+  "kunci": "E",
+  "pembahasan": "High availability menutupi (menyamarkan) kegagalan dari pengguna. Fault tolerance = tetap beroperasi setelah komponen gagal; continuous availability = tanpa downtime sama sekali.",
+  "ref": "Modul Manajemen Layanan TI hlm. 37–39"
+ },
+ {
+  "id": "ML-066",
+  "topik": "VBF",
+  "level": "C2",
+  "soal": "Desain layanan yang ditujukan agar tidak ada downtime sama sekali, baik terencana maupun tidak terencana, disebut ...",
+  "opsi": {
+   "A": "High availability",
+   "B": "Fault tolerance",
+   "C": "Continuous availability",
+   "D": "Continuous operation",
+   "E": "Reliability engineering"
+  },
+  "kunci": "C",
+  "pembahasan": "Continuous availability = tanpa downtime. Continuous operation menghilangkan downtime terencana.",
+  "ref": "Modul Manajemen Layanan TI hlm. 37–39"
+ },
+ {
+  "id": "ML-067",
+  "topik": "Manajemen penyedia",
+  "level": "C2",
+  "soal": "Prinsip manajemen penyedia menurut modul terkait penanggung jawab adalah ...",
+  "opsi": {
+   "A": "Setiap penyedia ditangani bergantian oleh semua staf",
+   "B": "Penyedia menunjuk sendiri pengawasnya dari internal organisasi",
+   "C": "Penanggung jawab penyedia selalu Inspektorat",
+   "D": "Penyedia tidak memerlukan penanggung jawab",
+   "E": "Setiap penyedia memiliki satu penanggung jawab di organisasi"
+  },
+  "kunci": "E",
+  "pembahasan": "Setiap penyedia memiliki satu penanggung jawab di organisasi.",
+  "ref": "Modul Manajemen Layanan TI hlm. 39–42"
+ },
+ {
+  "id": "ML-068",
+  "topik": "Manajemen penyedia",
+  "level": "C3",
+  "soal": "Urutan siklus kontrak penyedia yang benar menurut modul adalah ...",
+  "opsi": {
+   "A": "Evaluasi & pengadaan → kebutuhan & business case → menetapkan → mengategorikan → mengelola performa → berakhir",
+   "B": "Menetapkan → kebutuhan → evaluasi → berakhir → mengategorikan → mengelola performa",
+   "C": "Mengategorikan → menetapkan → kebutuhan → evaluasi → mengelola performa → berakhir",
+   "D": "Kebutuhan & business case → evaluasi & pengadaan → menetapkan → mengategorikan → mengelola performa → berakhir",
+   "E": "Kebutuhan → menetapkan → evaluasi → mengategorikan → berakhir → mengelola performa"
+  },
+  "kunci": "D",
+  "pembahasan": "Siklus kontrak: kebutuhan & business case → evaluasi & pengadaan → menetapkan → mengategorikan → mengelola performa → berakhir.",
+  "ref": "Modul Manajemen Layanan TI hlm. 40–43"
+ },
+ {
+  "id": "ML-069",
+  "topik": "7R",
+  "level": "C3",
+  "soal": "Dalam menilai sebuah RFC, tim bertanya \"Manfaat atau outcome apa yang diharapkan dari perubahan ini?\". Pertanyaan ini termasuk unsur 7R ...",
+  "opsi": {
+   "A": "Reason",
+   "B": "Return",
+   "C": "Resources",
+   "D": "Relationship",
+   "E": "Raised"
+  },
+  "kunci": "B",
+  "pembahasan": "Return = outcome yang diharapkan. Reason = alasan perubahan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 45–48"
+ },
+ {
+  "id": "ML-070",
+  "topik": "Perencanaan transisi",
+  "level": "C3",
+  "soal": "Dalam menyusun strategi transisi layanan, tim menetapkan syarat yang harus dipenuhi sebelum transisi dimulai dan syarat yang menandakan transisi selesai. Unsur strategi transisi ini disebut ...",
+  "opsi": {
+   "A": "Entry dan exit criteria",
+   "B": "RACI",
+   "C": "Baseline konfigurasi as-is",
+   "D": "Service pipeline",
+   "E": "Early life support"
+  },
+  "kunci": "A",
+  "pembahasan": "Strategi transisi memuat tujuan, cakupan, kebijakan, framework, entry & exit criteria, serta RACI.",
+  "ref": "Modul Manajemen Layanan TI hlm. 46–48"
+ },
+ {
+  "id": "ML-071",
+  "topik": "Manajemen perubahan",
+  "level": "C3",
+  "soal": "Sebuah RFC telah diotorisasi oleh pihak berwenang. Langkah berikutnya dalam alur manajemen perubahan adalah ...",
+  "opsi": {
+   "A": "Plan updates",
+   "B": "Review RFC",
+   "C": "Review & close",
+   "D": "Create & record RFC",
+   "E": "Assess & evaluate"
+  },
+  "kunci": "A",
+  "pembahasan": "Alur: Create & record → Review → Assess & evaluate → Authorize → Plan updates → Coordinate implementation → Review & close.",
+  "ref": "Modul Manajemen Layanan TI hlm. 48–50"
+ },
+ {
+  "id": "ML-072",
+  "topik": "Manajemen perubahan",
+  "level": "C3",
+  "soal": "Permintaan perubahan warna tombol pada halaman internal aplikasi dengan dampak kecil dan tanpa implikasi biaya cukup diotorisasi oleh ...",
+  "opsi": {
+   "A": "Top management",
+   "B": "Middle management",
+   "C": "Kepala BPS",
+   "D": "Komite audit internal",
+   "E": "Vendor"
+  },
+  "kunci": "B",
+  "pembahasan": "Perubahan berdampak kecil cukup diotorisasi middle management; perubahan besar/berimplikasi finansial memerlukan change proposal yang disetujui top management.",
+  "ref": "Modul Manajemen Layanan TI hlm. 48–50"
+ },
+ {
+  "id": "ML-073",
+  "topik": "SACM",
+  "level": "C3",
+  "soal": "Tim SACM menetapkan kriteria perangkat apa saja yang akan dicatat sebagai Configuration Item dan memilih CI yang akan dikelola. Aktivitas ini disebut ...",
+  "opsi": {
+   "A": "Management & planning",
+   "B": "Pengendalian konfigurasi",
+   "C": "Status accounting & reporting",
+   "D": "Verifikasi & audit",
+   "E": "Identifikasi konfigurasi"
+  },
+  "kunci": "E",
+  "pembahasan": "Identifikasi konfigurasi = kriteria dan pemilihan CI.",
+  "ref": "Modul Manajemen Layanan TI hlm. 50–53"
+ },
+ {
+  "id": "ML-074",
+  "topik": "SACM",
+  "level": "C3",
+  "soal": "Laporan SACM menampilkan status setiap CI (dalam pengadaan, aktif, dalam perbaikan, dihapus) beserta riwayat perubahannya. Aktivitas SACM yang menghasilkan laporan ini adalah ...",
+  "opsi": {
+   "A": "Identifikasi konfigurasi",
+   "B": "Pengendalian konfigurasi",
+   "C": "Verifikasi & audit konfigurasi",
+   "D": "Status accounting & reporting",
+   "E": "Management & planning"
+  },
+  "kunci": "D",
+  "pembahasan": "Status accounting & reporting mencatat status CI dan perubahannya.",
+  "ref": "Modul Manajemen Layanan TI hlm. 50–53"
+ },
+ {
+  "id": "ML-075",
+  "topik": "Rilis & penerapan",
+  "level": "C3",
+  "soal": "Setelah aplikasi baru diterapkan ke produksi, tim pengembang tetap mendampingi pengguna dan service desk selama beberapa minggu untuk menangani masalah awal. Tahap ini disebut ...",
+  "opsi": {
+   "A": "Piloting & pengujian akhir",
+   "B": "Build & test",
+   "C": "Early life support",
+   "D": "Review & close",
+   "E": "Rencana rilis"
+  },
+  "kunci": "C",
+  "pembahasan": "Alur rilis: rencana → persiapan → build & test → pengujian & piloting → rencana penerapan → penerapan → early life support → review & close.",
+  "ref": "Modul Manajemen Layanan TI hlm. 53–55"
+ },
+ {
+  "id": "ML-076",
+  "topik": "Validasi & pengujian",
+  "level": "C2",
+  "soal": "Pada tahap evaluasi dalam proses validasi, pengujian, dan evaluasi layanan, yang dibandingkan adalah ...",
+  "opsi": {
+   "A": "Harga penawaran vendor A dengan harga penawaran vendor B",
+   "B": "Kinerja aktual dengan kinerja yang diprediksi",
+   "C": "Jumlah insiden dengan jumlah problem",
+   "D": "SLA dengan OLA",
+   "E": "Kapasitas dengan anggaran"
+  },
+  "kunci": "B",
+  "pembahasan": "Evaluasi membandingkan kinerja aktual dengan prediksi; validasi membuktikan layanan sesuai spesifikasi desain dan kebutuhan bisnis, termasuk SLA.",
+  "ref": "Modul Manajemen Layanan TI hlm. 55–58"
+ },
+ {
+  "id": "ML-077",
+  "topik": "Manajemen pengetahuan",
+  "level": "C2",
+  "soal": "Manfaat utama manajemen pengetahuan dalam transisi layanan menurut modul adalah ...",
+  "opsi": {
+   "A": "Mengurangi kebutuhan mencari ulang pengetahuan",
+   "B": "Menghapus kebutuhan dokumentasi karena pengetahuan sudah di kepala staf",
+   "C": "Menggantikan service desk",
+   "D": "Menaikkan biaya pelatihan",
+   "E": "Menghilangkan kebutuhan pengujian"
+  },
+  "kunci": "A",
+  "pembahasan": "Manajemen pengetahuan berbagi informasi pada waktu dan tempat yang tepat sehingga mengurangi kebutuhan mencari ulang pengetahuan.",
+  "ref": "Modul Manajemen Layanan TI hlm. 58–60"
+ },
+ {
+  "id": "ML-078",
+  "topik": "Event management",
+  "level": "C3",
+  "soal": "Sistem monitoring mencatat bahwa seorang teknisi masuk ke ruang data center pukul 21.00 menggunakan kartu akses. Catatan ini disimpan untuk keperluan audit. Jenis event tersebut adalah ...",
+  "opsi": {
+   "A": "Exception",
+   "B": "Warning",
+   "C": "Informational",
+   "D": "Insiden keamanan",
+   "E": "Problem"
+  },
+  "kunci": "C",
+  "pembahasan": "Event informational adalah perubahan status yang disimpan untuk audit, misalnya user login atau teknisi masuk DC.",
+  "ref": "Modul Manajemen Layanan TI hlm. 61–63"
+ },
+ {
+  "id": "ML-079",
+  "topik": "Event management",
+  "level": "C3",
+  "soal": "Antivirus mendeteksi malware di salah satu komputer pengolahan dan mengirim notifikasi ke sistem monitoring. Menurut modul, event ini termasuk kategori ...",
+  "opsi": {
+   "A": "Informational",
+   "B": "Warning",
+   "C": "Change",
+   "D": "Request",
+   "E": "Exception"
+  },
+  "kunci": "E",
+  "pembahasan": "Exception adalah error yang perlu segera ditangani, misalnya server tak terjangkau, password salah, atau malware terdeteksi.",
+  "ref": "Modul Manajemen Layanan TI hlm. 61–63"
+ },
+ {
+  "id": "ML-080",
+  "topik": "Incident management",
+  "level": "C2",
+  "soal": "Pada langkah logging dalam incident management, catatan yang tidak boleh diubah setelah tiket dibuat adalah ...",
+  "opsi": {
+   "A": "Kategori insiden",
+   "B": "Prioritas insiden",
+   "C": "Nama teknisi yang ditugaskan",
+   "D": "Waktu pencatatan insiden",
+   "E": "Status tiket"
+  },
+  "kunci": "D",
+  "pembahasan": "Pada tahap logging, waktu pencatatan tidak dapat diubah.",
+  "ref": "Modul Manajemen Layanan TI hlm. 63–66"
+ },
+ {
+  "id": "ML-081",
+  "topik": "Incident management",
+  "level": "C2",
+  "soal": "Langkah kategorisasi dalam incident management terutama berguna untuk ...",
+  "opsi": {
+   "A": "Menghitung biaya layanan",
+   "B": "Menentukan tim teknis yang akan menangani",
+   "C": "Menutup tiket secara otomatis",
+   "D": "Menentukan sanksi bagi pengguna yang melaporkan",
+   "E": "Membuat RFC"
+  },
+  "kunci": "B",
+  "pembahasan": "Categorization menentukan tim teknis yang menangani insiden.",
+  "ref": "Modul Manajemen Layanan TI hlm. 63–66"
+ },
+ {
+  "id": "ML-082",
+  "topik": "Prioritas insiden",
+  "level": "C4",
+  "soal": "Aplikasi keuangan tidak dapat diakses pada pertengahan bulan. Dampaknya besar bagi organisasi, tetapi tidak terlalu mendesak karena tidak ada proses penggajian. Berdasarkan matriks prioritas pada modul (dampak high, urgensi mid), prioritas insiden ini adalah ...",
+  "opsi": {
+   "A": "1",
+   "B": "3",
+   "C": "4",
+   "D": "5",
+   "E": "2"
+  },
+  "kunci": "E",
+  "pembahasan": "Pada matriks modul, urgensi Mid × dampak High = prioritas 2.",
+  "ref": "Modul Manajemen Layanan TI hlm. 66–68"
+ },
+ {
+  "id": "ML-083",
+  "topik": "Prioritas insiden",
+  "level": "C4",
+  "soal": "E-mail seorang pejabat VIP tidak dapat mengirim pesan. Dampaknya rendah bagi organisasi, tetapi sangat mendesak. Berdasarkan matriks prioritas pada modul, prioritas insiden ini adalah ...",
+  "opsi": {
+   "A": "1",
+   "B": "2",
+   "C": "4",
+   "D": "3",
+   "E": "5"
+  },
+  "kunci": "D",
+  "pembahasan": "Urgensi High × dampak Low = prioritas 3.",
+  "ref": "Modul Manajemen Layanan TI hlm. 66–68"
+ },
+ {
+  "id": "ML-084",
+  "topik": "Problem management",
+  "level": "C2",
+  "soal": "Kondisi ketika akar penyebab suatu problem sudah diketahui tetapi solusi permanennya belum tersedia disebut ...",
+  "opsi": {
+   "A": "Known error",
+   "B": "Workaround",
+   "C": "Root cause analysis",
+   "D": "Major incident",
+   "E": "Permanent solution"
+  },
+  "kunci": "A",
+  "pembahasan": "Known error = akar masalah diketahui, solusi permanen belum ada; dicatat di KEDB bersama workaround.",
+  "ref": "Modul Manajemen Layanan TI hlm. 68–72"
+ },
+ {
+  "id": "ML-085",
+  "topik": "Problem management",
+  "level": "C3",
+  "soal": "Tim menganalisis penyebab gangguan server berulang dengan diagram tulang ikan yang mengelompokkan penyebab ke dalam Material, Method, Machine, Mother nature, Measurement, dan Man. Teknik ini digunakan pada fase ...",
+  "opsi": {
+   "A": "Problem identification",
+   "B": "Error control",
+   "C": "Problem control",
+   "D": "Incident closure",
+   "E": "Change authorization"
+  },
+  "kunci": "C",
+  "pembahasan": "Problem control mencari akar masalah dengan teknik seperti brainstorming, 5-Why, dan Ishikawa/fishbone (6M).",
+  "ref": "Modul Manajemen Layanan TI hlm. 70–73"
+ }
+]

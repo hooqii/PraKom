@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "PD-001",
+  "topik": "Manajemen data",
+  "level": "C2",
+  "soal": "Ide inti di balik manajemen data menurut modul adalah ...",
+  "opsi": {
+   "A": "menyimpan data sebanyak-banyaknya karena data yang lebih banyak selalu lebih bernilai",
+   "B": "memperlakukan data sebagai aset berharga yang dapat digunakan untuk membuat keputusan",
+   "C": "menghapus data lama secara berkala agar penyimpanan tetap efisien dan murah",
+   "D": "mengamankan seluruh data dengan enkripsi agar terlindung dari akses tidak sah",
+   "E": "mempercepat pengolahan data dengan perangkat keras berkinerja tinggi"
+  },
+  "kunci": "B",
+  "pembahasan": "Manajemen data adalah seperangkat praktik untuk menangani data yang dikumpulkan atau dibuat organisasi agar dapat digunakan untuk keputusan bisnis. Ide intinya adalah memperlakukan data sebagai aset berharga.",
+  "ref": "Pengelolaan Data, Bab II, hlm. 6"
+ },
+ {
+  "id": "PD-002",
+  "topik": "Area DAMA",
+  "level": "C3",
+  "soal": "Seorang pegawai bertugas menggabungkan data dari aplikasi kepegawaian, keuangan, dan presensi menjadi satu tampilan dengan membangun pipeline Extract-Transform-Load. Area pengetahuan DAMA yang dijalankannya adalah ...",
+  "opsi": {
+   "A": "administrasi database untuk menjaga ketersediaan data",
+   "B": "manajemen kualitas data untuk menjaga mutu data",
+   "C": "pemodelan data untuk menciptakan entitas data",
+   "D": "integrasi dan interoperabilitas data",
+   "E": "tata kelola data untuk konsistensi penggunaan"
+  },
+  "kunci": "D",
+  "pembahasan": "Integrasi dan interoperabilitas data bertujuan menggabungkan data menjadi satu tampilan dan dapat dilakukan oleh arsitek data, perekayasa data, dan pengembang ETL.",
+  "ref": "Pengelolaan Data, Bab II, hlm. 8"
+ },
+ {
+  "id": "PD-003",
+  "topik": "Area DAMA",
+  "level": "C2",
+  "soal": "Dalam area pengetahuan manajemen data DAMA, administrasi database berfokus pada ...",
+  "opsi": {
+   "A": "menjaga ketersediaan data",
+   "B": "menarik wawasan dari data",
+   "C": "menciptakan entitas data yang bermakna",
+   "D": "menyelaraskan teknologi dengan tujuan bisnis",
+   "E": "memastikan penggunaan informasi yang konsisten"
+  },
+  "kunci": "A",
+  "pembahasan": "Administrasi database berfokus pada menjaga ketersediaan data dan biasa dilakukan oleh administrator database. Menarik wawasan termasuk analisis data dan BI, entitas bermakna termasuk pemodelan data, dan menyelaraskan teknologi dengan bisnis termasuk arsitektur data.",
+  "ref": "Pengelolaan Data, Bab II, hlm. 8"
+ },
+ {
+  "id": "PD-004",
+  "topik": "Hasil perencanaan strategis",
+  "level": "C3",
+  "soal": "Dokumen hasil perencanaan strategis manajemen data yang memuat visi keseluruhan, kasus bisnis, prinsip panduan, ukuran keberhasilan, faktor penentu keberhasilan, risiko, dan model operasi adalah ...",
+  "opsi": {
+   "A": "pernyataan lingkup manajemen data",
+   "B": "peta jalan implementasi manajemen data",
+   "C": "kerangka kerja manajemen data",
+   "D": "katalog layanan data",
+   "E": "kebijakan keamanan data"
+  },
+  "kunci": "C",
+  "pembahasan": "Hasil perencanaan strategis manajemen data ada tiga: kerangka kerja manajemen data (visi, kasus bisnis, prinsip, ukuran dan faktor keberhasilan, risiko, model operasi), pernyataan lingkup (sasaran periode tertentu, biasanya 3 tahun), dan peta jalan implementasi (program, proyek, pencapaian).",
+  "ref": "Pengelolaan Data, Bab II, hlm. 9–10"
+ },
+ {
+  "id": "PD-005",
+  "topik": "Kebijakan vs standar vs prosedur",
+  "level": "C3",
+  "soal": "Hubungan yang tepat antara kebijakan data, standar data, dan prosedur pengelolaan data adalah ...",
+  "opsi": {
+   "A": "kebijakan berisi langkah teknis rinci untuk setiap aktivitas, standar berisi prinsip umum, dan prosedur berisi kesepakatan format data",
+   "B": "ketiganya merupakan dokumen yang identik isinya sehingga dapat saling menggantikan sesuai kebutuhan unit pengelola data",
+   "C": "prosedur menjadi dasar penyusunan kebijakan, lalu standar disusun untuk merangkum kebijakan yang telah dijalankan petugas",
+   "D": "standar disusun setelah prosedur diimplementasikan, sedangkan kebijakan hanya diperlukan apabila terjadi pelanggaran data",
+   "E": "kebijakan memandu apa yang boleh/tidak boleh, standar mengatur rinci bagaimana melakukannya, dan prosedur memuat langkah aktivitas beserta input-output"
+  },
+  "kunci": "E",
+  "pembahasan": "Kebijakan data memandu apa yang harus dan tidak boleh dilakukan; standar data adalah aturan yang lebih rinci tentang bagaimana melakukannya (misalnya standar penamaan); prosedur menunjukkan aktivitas yang dilakukan peran-peran beserta masukan dan keluarannya.",
+  "ref": "Pengelolaan Data, Bab III, hlm. 14–16"
+ },
+ {
+  "id": "PD-006",
+  "topik": "RACI",
+  "level": "C3",
+  "soal": "Dalam menyusun kebijakan tata kelola data, tim perlu memetakan siapa yang bertanggung jawab, siapa yang melakukan aksi, siapa yang dikonsultasikan, dan siapa yang cukup diberi informasi tentang perubahan. Alat bantu yang tepat adalah ...",
+  "opsi": {
+   "A": "diagram Ishikawa",
+   "B": "bagan RACI",
+   "C": "matriks risiko 5×5",
+   "D": "ERD",
+   "E": "SWOT"
+  },
+  "kunci": "B",
+  "pembahasan": "Bagan RACI membantu memetakan siapa yang bertanggung jawab, siapa yang melakukan aksi, siapa yang dikonsultasikan, dan siapa yang terus diberi informasi.",
+  "ref": "Pengelolaan Data, Bab III, hlm. 12–13"
+ },
+ {
+  "id": "PD-007",
+  "topik": "Metadata",
+  "level": "C3",
+  "soal": "BPS menyimpan ribuan file rekaman wawancara dan foto lapangan. Petugas kesulitan mencari file tertentu karena tidak ada keterangan pembuat, tanggal, lokasi, dan kata kunci. Solusi paling tepat sesuai modul adalah ...",
+  "opsi": {
+   "A": "menambah kapasitas storage agar seluruh file tersimpan rapi",
+   "B": "mengonversi semua rekaman dan foto ke dokumen teks",
+   "C": "melakukan purging file lama agar jumlah file berkurang",
+   "D": "menetapkan dan mengisi metadata dengan standar/skema metadata",
+   "E": "mengenkripsi seluruh file agar aman dari akses tidak sah"
+  },
+  "kunci": "D",
+  "pembahasan": "Metadata adalah ringkasan dan deskripsi tentang data untuk mengklasifikasikan, mengatur, melabeli, dan memahami data sehingga pencarian lebih mudah. Modul mencontohkan bahwa arsip audio, gambar, dan video sulit dicari kecuali metadatanya tersedia. Standar metadata memastikan metadata dapat dipakai ulang dan dibagipakaikan.",
+  "ref": "Pengelolaan Data, Bab III, hlm. 15–16"
+ },
+ {
+  "id": "PD-008",
+  "topik": "Siklus hidup data",
+  "level": "C2",
+  "soal": "Menurut DAMA-DMBOK 2nd edition, fase terakhir dalam siklus hidup data adalah ...",
+  "opsi": {
+   "A": "Enhance",
+   "B": "Use",
+   "C": "Store/Maintain",
+   "D": "Monitor",
+   "E": "Dispose of"
+  },
+  "kunci": "E",
+  "pembahasan": "Tujuh fase siklus hidup data DAMA-DMBOK: Plan, Design & Enable, Create/Obtain, Store/Maintain, Use, Enhance, Dispose of (pemusnahan).",
+  "ref": "Pengelolaan Data, Bab IV, hlm. 19–20"
+ },
+ {
+  "id": "PD-009",
+  "topik": "Analisis kebutuhan informasi",
+  "level": "C3",
+  "soal": "Setelah mengidentifikasi daftar kebutuhan informasi untuk penyusunan EA, tim memeriksa apakah informasi tersebut sudah tersedia di instansi. Aktivitas analisis kebutuhan informasi berikutnya adalah ...",
+  "opsi": {
+   "A": "inventarisasi kandidat sumber informasi",
+   "B": "melakukan purging",
+   "C": "menyusun prosedur pengujian validasi",
+   "D": "klasifikasi aset informasi",
+   "E": "melaksanakan pengumpulan informasi"
+  },
+  "kunci": "A",
+  "pembahasan": "Empat aktivitas analisis kebutuhan informasi: identifikasi kebutuhan → pengecekan ketersediaan informasi → inventarisasi kandidat sumber informasi → mengusulkan kegiatan yang dapat memenuhi kebutuhan informasi.",
+  "ref": "Pengelolaan Data, Bab IV, hlm. 21–22"
+ },
+ {
+  "id": "PD-010",
+  "topik": "Validasi kebutuhan informasi",
+  "level": "C3",
+  "soal": "Urutan aktivitas pengecekan validitas kebutuhan informasi yang benar adalah ...",
+  "opsi": {
+   "A": "validasi kebutuhan informasi – susun prosedur pengujian – evaluasi hasil pengujian prosedur",
+   "B": "evaluasi hasil pengujian prosedur – validasi kebutuhan informasi – susun prosedur pengujian",
+   "C": "susun prosedur pengujian validasi – evaluasi hasil pengujian prosedur – lakukan validasi kebutuhan informasi",
+   "D": "susun prosedur pengujian validasi – lakukan validasi kebutuhan – evaluasi hasil pengujian prosedur",
+   "E": "identifikasi kebutuhan – inventarisasi kandidat sumber – usulan kegiatan pemenuhan kebutuhan"
+  },
+  "kunci": "C",
+  "pembahasan": "Tiga aktivitas utama: (1) menyusun prosedur pengujian validasi kebutuhan informasi, (2) melakukan evaluasi hasil pengujian prosedur validasi, (3) melakukan validasi kebutuhan informasi. Rangkuman modul menyebut prosedur dan evaluasinya disusun sebelum validasi.",
+  "ref": "Pengelolaan Data, Bab IV, hlm. 23–26, 29"
+ },
+ {
+  "id": "PD-011",
+  "topik": "Klasifikasi aset informasi",
+  "level": "C3",
+  "soal": "Menggunakan contoh klasifikasi aset informasi pada modul, data gaji dan penilaian kinerja pegawai serta password komputer sebaiknya diklasifikasikan sebagai ...",
+  "opsi": {
+   "A": "Publik",
+   "B": "Terbatas",
+   "C": "Rahasia",
+   "D": "Penggunaan internal",
+   "E": "Terbuka"
+  },
+  "kunci": "C",
+  "pembahasan": "Pada contoh kasus Bab IV, kelas Rahasia mencakup IP address, password komputer, materi pelatihan, rencana anggaran/pengadaan, data gaji dan penilaian kinerja pegawai, serta data kesehatan pribadi. Pihak ketiga yang mengaksesnya wajib menandatangani NDA.",
+  "ref": "Pengelolaan Data, Bab IV, hlm. 30–31"
+ },
+ {
+  "id": "PD-012",
+  "topik": "Arsitektur data",
+  "level": "C3",
+  "soal": "Pernyataan yang tepat terkait arsitektur data adalah ...",
+  "opsi": {
+   "A": "arsitektur data merupakan salah satu arsitektur utama/domain dalam Enterprise Architecture",
+   "B": "arsitektur data hanya menggambarkan aliran data dari pengumpulan hingga penyimpanan",
+   "C": "arsitektur data wajib memuat semua jenis data di luar organisasi",
+   "D": "arsitektur data dapat dirancang tanpa melihat arsitektur bisnis",
+   "E": "arsitektur data sama dengan rancangan fisik database"
+  },
+  "kunci": "A",
+  "pembahasan": "Berdasarkan EA terdapat empat arsitektur utama: bisnis, data, aplikasi, teknologi. Arsitektur data mencakup aliran pengumpulan, penyimpanan, integrasi, perpindahan, dan distribusi (bukan hanya sampai penyimpanan), serta perlu mengkaji domain bisnis, aplikasi, dan teknologi.",
+  "ref": "Pengelolaan Data, Bab V, hlm. 32–33, 39"
+ },
+ {
+  "id": "PD-013",
+  "topik": "Integrasi data",
+  "level": "C3",
+  "soal": "Pernyataan yang benar tentang integrasi data menurut modul adalah ...",
+  "opsi": {
+   "A": "hanya dapat dilakukan antar data dengan tipe yang sama, sehingga data berbeda tipe harus disimpan terpisah",
+   "B": "hanya mencakup repositori data internal organisasi, karena data eksternal tidak dapat dijamin kualitasnya",
+   "C": "hanya untuk data dengan struktur yang sama, sehingga transformasi format tidak diperlukan dalam prosesnya",
+   "D": "dapat mencakup data internal dan eksternal organisasi, dengan ETL tool untuk mengonversi format yang beragam ke format standar",
+   "E": "tidak memerlukan asesmen kualitas sumber data, karena kualitas akan diperbaiki setelah data digabungkan"
+  },
+  "kunci": "D",
+  "pembahasan": "Integrasi data adalah perpindahan atau konsolidasi data di dalam dan antar repositori, aplikasi, dan organisasi, sehingga mencakup internal dan/atau eksternal. Sumber data dengan format beragam dikonversi dengan ETL tool. Identifikasi sumber potensial mencakup asesmen kualitas.",
+  "ref": "Pengelolaan Data, Bab V, hlm. 34–35, 40"
+ },
+ {
+  "id": "PD-014",
+  "topik": "Data profiling",
+  "level": "C3",
+  "soal": "Dalam merancang integrasi data Susenas dan Sakernas, tim memeriksa nilai null, blank, dan default, menemukan nilai tidak valid, serta mengecek pola dan aturan kardinalitas antar field. Langkah yang dilakukan adalah ...",
+  "opsi": {
+   "A": "requirement gathering terkait kebutuhan dan aturan penggunaan data",
+   "B": "perancangan business rule untuk keperluan matching dan merging data",
+   "C": "identifikasi keterkaitan antar sumber data dan frekuensi perubahannya",
+   "D": "perancangan solusi integrasi beserta orkestrasi dan frekuensi aliran data",
+   "E": "data profiling untuk mengetahui konten dan struktur sumber data"
+  },
+  "kunci": "E",
+  "pembahasan": "Data profiling mencakup format data, validasi nilai null/blank/default, pengecekan invalid value, pola dan hubungan dalam dataset (field berelasi, aturan kardinalitas), serta hubungan antar dataset.",
+  "ref": "Pengelolaan Data, Bab V, hlm. 35"
+ },
+ {
+  "id": "PD-015",
+  "topik": "Arsitektur teknologi data",
+  "level": "C3",
+  "soal": "Rancangan yang menggambarkan lingkungan deployment aplikasi data, misalnya konfigurasi high availability RDBMS dengan server utama dan sekunder serta kebutuhan concurrent user, termasuk dalam ...",
+  "opsi": {
+   "A": "arsitektur teknologi data",
+   "B": "arsitektur bisnis",
+   "C": "model data conceptual",
+   "D": "arsitektur integrasi data",
+   "E": "kebijakan data"
+  },
+  "kunci": "A",
+  "pembahasan": "Arsitektur teknologi data berkaitan dengan hubungan komponen aplikasi dan komponen teknologi (HW/SW) serta menggambarkan lingkungan deployment, termasuk kebutuhan nonteknis seperti concurrent user, reliability, availability, hardware dan network sizing.",
+  "ref": "Pengelolaan Data, Bab V, hlm. 37–39"
+ },
+ {
+  "id": "PD-016",
+  "topik": "Implementasi pengelolaan data",
+  "level": "C3",
+  "soal": "Agar daftar solusi atas berbagai permasalahan layanan pengelolaan data dapat diakses saat dibutuhkan dan mengurangi pengulangan pembentukan pengetahuan yang sama, daftar tersebut sebaiknya dikelola dalam ...",
+  "opsi": {
+   "A": "katalog layanan pengelolaan data",
+   "B": "dokumen SLA layanan pengelolaan data",
+   "C": "knowledge management",
+   "D": "data warehouse organisasi",
+   "E": "log file transaksi pada DBMS"
+  },
+  "kunci": "C",
+  "pembahasan": "Daftar solusi permasalahan pengelolaan data sebaiknya dikelola ke dalam pengelolaan pengetahuan (knowledge management) agar tersedia saat dibutuhkan dan meningkatkan efisiensi dengan mengurangi pengulangan pembentukan pengetahuan yang sama.",
+  "ref": "Pengelolaan Data, Bab VI, hlm. 42, 47"
+ },
+ {
+  "id": "PD-017",
+  "topik": "Supervisi",
+  "level": "C2",
+  "soal": "Supervisi pengelolaan data menurut modul adalah kegiatan ...",
+  "opsi": {
+   "A": "menyusun kebijakan data baru berdasarkan kebutuhan pemangku kepentingan",
+   "B": "menyebarluaskan pengetahuan pengelolaan data kepada instansi lain dan masyarakat",
+   "C": "menilai kinerja pengelolaan data instansi dalam satu periode waktu tertentu",
+   "D": "memeriksa kesesuaian pelaksanaan prosedur (SOP) pengelolaan data dengan yang dilakukan petugas",
+   "E": "memulihkan database ke kondisi konsisten setelah terjadi kegagalan sistem"
+  },
+  "kunci": "D",
+  "pembahasan": "Supervisi pengelolaan data adalah pemeriksaan kesesuaian pelaksanaan prosedur pengelolaan data yang ditetapkan dengan pelaksanaan oleh petugas, sesuai surat tugas. Menilai kinerja dalam periode tertentu adalah evaluasi; menyebarluaskan pengetahuan adalah sosialisasi.",
+  "ref": "Pengelolaan Data, Bab VI, hlm. 44–45"
+ },
+ {
+  "id": "PD-018",
+  "topik": "Kategori entitas",
+  "level": "C3",
+  "soal": "Dalam pemodelan data, entitas Order, Return, dan Complaint, yaitu kejadian atau transaksi yang menjadi fokus organisasi, termasuk kategori ...",
+  "opsi": {
+   "A": "Who",
+   "B": "What",
+   "C": "Why",
+   "D": "How",
+   "E": "Measure"
+  },
+  "kunci": "C",
+  "pembahasan": "Tabel 10: Who (orang/organisasi), What (produk/layanan), When (waktu), Where (lokasi), Why (kejadian/transaksi: Order, Return, Complaint), How (dokumentasi kejadian: Contract, Invoice, Purchase Order), Measure (agregasi: Sales, Balance).",
+  "ref": "Pengelolaan Data, Bab VII, hlm. 49–50"
+ },
+ {
+  "id": "PD-019",
+  "topik": "Level model data",
+  "level": "C3",
+  "soal": "Tim pengembang aplikasi kepegawaian menambahkan atribut pada setiap entitas dan menerapkan normalisasi agar model siap mendukung kebutuhan aplikasi, tetapi belum menyesuaikan ke DBMS tertentu. Level model data yang sedang disusun adalah ...",
+  "opsi": {
+   "A": "conceptual",
+   "B": "logical",
+   "C": "physical",
+   "D": "dimensional",
+   "E": "ontologi"
+  },
+  "kunci": "B",
+  "pembahasan": "Model data logical adalah representasi rinci kebutuhan data untuk kebutuhan spesifik (misalnya aplikasi), dibuat dengan menambahkan atribut dan menerapkan normalisasi. Physical adalah solusi teknis siap diimplementasikan di RDBMS dan dapat didenormalisasi demi performa.",
+  "ref": "Pengelolaan Data, Bab VII, hlm. 52–53"
+ },
+ {
+  "id": "PD-020",
+  "topik": "Model dimensional",
+  "level": "C3",
+  "soal": "Dalam model data dimensional untuk dashboard ekspor, tabel yang berisi nilai ekspor (USD) dan volume (ton), yaitu data numerik hasil pengukuran, disebut ...",
+  "opsi": {
+   "A": "dimension table",
+   "B": "lookup table",
+   "C": "fact table",
+   "D": "junction table",
+   "E": "metadata table"
+  },
+  "kunci": "C",
+  "pembahasan": "Model dimensional memiliki fact table, yang barisnya berhubungan dengan pengukuran tertentu bertipe numerik (jumlah, persentase), dan dimension table, yang merepresentasikan objek bisnis penting dan sebagian besar bertipe teks (misalnya negara tujuan, komoditas).",
+  "ref": "Pengelolaan Data, Bab VII, hlm. 52"
+ },
+ {
+  "id": "PD-021",
+  "topik": "Data mining",
+  "level": "C3",
+  "soal": "BPS ingin mendeteksi isian kuesioner yang polanya sangat menyimpang dari umumnya untuk menemukan indikasi pemalsuan data oleh petugas. Fungsi data mining yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "association",
+   "B": "cluster analysis",
+   "C": "trend and evolution analysis",
+   "D": "characterization",
+   "E": "outlier analysis"
+  },
+  "kunci": "E",
+  "pembahasan": "Outlier analysis mendeteksi objek yang tidak sesuai pola umum data dan berguna untuk mendeteksi penipuan serta menganalisis kejadian langka.",
+  "ref": "Pengelolaan Data, Bab VII, hlm. 55"
+ },
+ {
+  "id": "PD-022",
+  "topik": "Data mining – metode",
+  "level": "C3",
+  "soal": "Algoritma yang termasuk metode clustering menurut modul adalah ...",
+  "opsi": {
+   "A": "Decision Tree, Naive Bayes, dan k-Nearest Neighbor",
+   "B": "FP-Growth, Apriori, dan Coefficient of Correlation",
+   "C": "K-Means, Fuzzy C-Means, dan K-Medoids",
+   "D": "Linear Regression, Neural Network, dan Support Vector Machine",
+   "E": "Logistic Regression, Linear Discriminant Analysis, dan k-NN"
+  },
+  "kunci": "C",
+  "pembahasan": "Metode clustering: K-Means, Fuzzy C-Means, K-Medoids. Classification: Decision Tree, Naive Bayes, k-NN, LDA, Logistic Regression. Association: FP-Growth, Apriori. Estimation/forecasting: regresi, neural network, SVM, GLM.",
+  "ref": "Pengelolaan Data, Bab VII, hlm. 55"
+ },
+ {
+  "id": "PD-023",
+  "topik": "Business Intelligence",
+  "level": "C3",
+  "soal": "Pimpinan BPS Provinsi meminta dashboard yang menampilkan progres pencapaian sasaran strategis dibandingkan antar triwulan. Jenis dashboard yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "strategic dashboard",
+   "B": "operational dashboard",
+   "C": "tactical dashboard",
+   "D": "technical dashboard",
+   "E": "monitoring dashboard real time"
+  },
+  "kunci": "A",
+  "pembahasan": "Strategic dashboard digunakan pemilik bisnis/C-level untuk melihat progres pencapaian sasaran per periode. Operational dashboard menyajikan data real time untuk tindakan segera, sedangkan tactical dashboard menyajikan analisis mendalam dari data historis.",
+  "ref": "Pengelolaan Data, Bab VII, hlm. 56"
+ },
+ {
+  "id": "PD-024",
+  "topik": "Teknologi data – evaluasi",
+  "level": "C2",
+  "soal": "Aspek yang dievaluasi dalam evaluasi hasil pemanfaatan teknologi data menurut modul adalah ...",
+  "opsi": {
+   "A": "fungsi, performa, keamanan, dan availability",
+   "B": "biaya, merek, vendor, dan garansi",
+   "C": "visi, misi, tujuan, dan sasaran",
+   "D": "confidentiality, integrity, dan nonrepudiation",
+   "E": "akurasi, kehandalan, dan kegunaan"
+  },
+  "kunci": "A",
+  "pembahasan": "Evaluasi pemanfaatan teknologi data dilakukan dari aspek fungsi (fitur sesuai kebutuhan), performa (kecepatan read/write/update), keamanan (otoritas akses, enkripsi), dan availability (layanan tetap berjalan saat terjadi kegagalan). Akurasi, kehandalan, dan kegunaan adalah kriteria evaluasi model data mining.",
+  "ref": "Pengelolaan Data, Bab VIII, hlm. 63"
+ },
+ {
+  "id": "PD-025",
+  "topik": "CIA triad",
+  "level": "C3",
+  "soal": "Server diseminasi BPS lumpuh akibat serangan DDoS sehingga tabel statistik tidak dapat diakses publik selama dua hari, meskipun tidak ada data yang bocor atau berubah. Aspek CIA triad yang terganggu adalah ...",
+  "opsi": {
+   "A": "confidentiality",
+   "B": "availability",
+   "C": "integrity",
+   "D": "authenticity",
+   "E": "nonrepudiation"
+  },
+  "kunci": "B",
+  "pembahasan": "Availability (ketersediaan data) memastikan data tersedia ketika dibutuhkan. Confidentiality terganggu bila data diakses pihak yang tidak berhak; integrity terganggu bila data diubah secara ilegal.",
+  "ref": "Pengelolaan Data, Bab IX, hlm. 65"
+ },
+ {
+  "id": "PD-026",
+  "topik": "Kebijakan keamanan",
+  "level": "C3",
+  "soal": "Draf kebijakan keamanan data menyatakan \"Pegawai yang lupa mengunci layar langsung dipecat tanpa peringatan.\" Kriteria kebijakan keamanan data yang baik yang dilanggar oleh pernyataan tersebut adalah ...",
+  "opsi": {
+   "A": "mudah dimengerti oleh seluruh pegawai",
+   "B": "dapat diterapkan tanpa menghambat tujuan instansi",
+   "C": "bertahap dan ditinjau ulang secara berkala",
+   "D": "diplomatis dan bijaksana",
+   "E": "bersifat tegas dan tidak memberi celah pelanggaran"
+  },
+  "kunci": "D",
+  "pembahasan": "Kriteria diplomatis dan bijaksana: ketika terjadi pelanggaran, hindari menyatakan hukuman yang kaku, misalnya sanksi pemecatan tanpa peringatan. Kriteria lainnya: mudah dimengerti, dapat diterapkan, tegas, proaktif, bertahap.",
+  "ref": "Pengelolaan Data, Bab IX, hlm. 67–68"
+ },
+ {
+  "id": "PD-027",
+  "topik": "Kebijakan/standar/prosedur keamanan",
+  "level": "C3",
+  "soal": "Pernyataan \"password minimal 8 karakter dengan kombinasi huruf besar, huruf kecil, angka, dan karakter khusus\" paling tepat dikategorikan sebagai ...",
+  "opsi": {
+   "A": "kebijakan keamanan data",
+   "B": "prosedur keamanan data",
+   "C": "standar keamanan data",
+   "D": "pedoman umum tanpa sifat wajib",
+   "E": "metadata"
+  },
+  "kunci": "C",
+  "pembahasan": "Standar merupakan persyaratan wajib yang mendukung kebijakan, dan contoh standar pengaturan password di modul memuat kriteria minimal 8 karakter dengan kombinasi tersebut. Kebijakan menguraikan persyaratan high-level; prosedur berisi langkah demi langkah.",
+  "ref": "Pengelolaan Data, Bab IX, hlm. 66, 68, 74"
+ },
+ {
+  "id": "PD-028",
+  "topik": "Pengelolaan hak akses",
+  "level": "C4",
+  "soal": "Sistem mendeteksi akun seorang pegawai yang biasanya mengunduh sekitar 10 MB data per hari tiba-tiba mengunduh 8 GB data mikro dalam satu jam. Tindakan yang paling tepat sesuai modul adalah ...",
+  "opsi": {
+   "A": "mengabaikan aktivitas tersebut karena pegawai sudah memiliki hak akses resmi ke repositori data mikro",
+   "B": "menghapus seluruh data mikro dari repositori untuk mencegah kebocoran lebih lanjut ke pihak luar",
+   "C": "menaikkan kuota unduhan pegawai tersebut karena kebutuhan kerjanya terbukti semakin meningkat",
+   "D": "menganggapnya anomali perilaku akses dan mengeskalasi: memperingatkan pengguna serta memberi tahu penanggung jawab data",
+   "E": "mencatat kejadian tersebut dan menunggu hasil audit tahunan untuk menentukan tindak lanjut yang tepat"
+  },
+  "kunci": "D",
+  "pembahasan": "Analisis perilaku akses pengguna mendeteksi anomali atau penyimpangan dari pola normal. Contoh di modul persis kasus 10 MB ke ukuran GB; sistem harus mendeteksi dan segera melakukan eskalasi seperti memperingatkan pengguna dan menginformasikan penanggung jawab data.",
+  "ref": "Pengelolaan Data, Bab IX, hlm. 69–70"
+ },
+ {
+  "id": "PD-029",
+  "topik": "File-based vs database",
+  "level": "C3",
+  "soal": "Di sebuah instansi, perubahan struktur file data pegawai milik bagian kepegawaian membuat aplikasi keuangan yang juga membaca file tersebut harus ikut diperbarui. Kelemahan pendekatan file-based yang tergambar adalah ...",
+  "opsi": {
+   "A": "duplikasi data",
+   "B": "format file tidak kompatibel",
+   "C": "keamanan data rentan",
+   "D": "data terisolasi",
+   "E": "ketergantungan (dependensi) data"
+  },
+  "kunci": "E",
+  "pembahasan": "Dependensi data: perubahan struktur sebuah file menyebabkan aplikasi lain yang menggunakan file tersebut perlu diperbarui. Kelemahan lain file-based: data terisolasi, duplikasi, format tidak kompatibel, serta kontrol dan keamanan lemah.",
+  "ref": "Pengelolaan Data, Bab X, hlm. 77–78"
+ },
+ {
+  "id": "PD-030",
+  "topik": "Tahapan desain database",
+  "level": "C3",
+  "soal": "Pada tahap physical design database, kegiatan yang utama dilakukan adalah ...",
+  "opsi": {
+   "A": "membuat ERD yang menggambarkan entitas, atribut, dan relasi dari kebutuhan organisasi",
+   "B": "menentukan tabel dasar, organisasi file, dan penataan indeks untuk DBMS tertentu demi efisiensi akses dan keamanan",
+   "C": "melakukan normalisasi dan validasi transaksi untuk menghasilkan model relasional yang efisien",
+   "D": "mengidentifikasi dan mengemukakan kebutuhan pengguna serta stakeholder sistem",
+   "E": "menyusun strategi manajemen data instansi yang selaras dengan strategi TI"
+  },
+  "kunci": "B",
+  "pembahasan": "Tahapan desain: conceptual (ERD, tidak bergantung HW/SW) → logical (normalisasi dan validasi transaksi menjadi model relasional) → physical (tabel dasar, organisasi file, indeks untuk DBMS tertentu).",
+  "ref": "Pengelolaan Data, Bab X, hlm. 79–80"
+ },
+ {
+  "id": "PD-031",
+  "topik": "DDL vs DML",
+  "level": "C3",
+  "soal": "Perintah SQL untuk membuat tabel baru, menambah kolom, dan mendefinisikan view termasuk ..., sedangkan perintah untuk menambah, membaca, mengubah, dan menghapus baris data termasuk ...",
+  "opsi": {
+   "A": "DML; DDL",
+   "B": "DCL; TCL",
+   "C": "DDL; DML",
+   "D": "DDL; DCL",
+   "E": "TCL; DML"
+  },
+  "kunci": "C",
+  "pembahasan": "DDL (Data Definition Language) mendefinisikan tabel, atribut, relasi, domain, integritas, view, dan tingkat akses. DML (Data Manipulation Language) mendukung operasi CRUD (Create, Read, Update, Delete).",
+  "ref": "Pengelolaan Data, Bab X, hlm. 81"
+ },
+ {
+  "id": "PD-032",
+  "topik": "Taksonomi & ontologi",
+  "level": "C4",
+  "soal": "Pernyataan yang tepat tentang perbedaan taksonomi dan ontologi menurut modul adalah ...",
+  "opsi": {
+   "A": "taksonomi dapat menyimpulkan relasi baru yang tidak didefinisikan, sedangkan ontologi hanya memuat yang didefinisikan",
+   "B": "taksonomi dan model data memakai asumsi dunia tertutup, sedangkan ontologi dapat menyimpulkan hubungan yang tidak dinyatakan secara eksplisit",
+   "C": "ontologi hanya berupa daftar datar tanpa hubungan antar kategori, misalnya daftar negara atau daftar kota",
+   "D": "taksonomi dan ontologi sama-sama tidak menggunakan controlled vocabulary dalam mengindeks konten",
+   "E": "taksonomi hanya dapat diterapkan pada data relasional, sedangkan ontologi khusus untuk data tidak terstruktur"
+  },
+  "kunci": "B",
+  "pembahasan": "Dalam taksonomi atau model data, apa yang didefinisikan adalah apa yang diketahui dan tidak ada yang lain (asumsi dunia tertutup). Dalam ontologi, kemungkinan hubungan disimpulkan berdasarkan sifat hubungan yang ada, sehingga sesuatu yang tidak dinyatakan eksplisit bisa benar.",
+  "ref": "Pengelolaan Data, Bab X, hlm. 82–84"
+ },
+ {
+  "id": "PD-033",
+  "topik": "Pemeliharaan database",
+  "level": "C3",
+  "soal": "Data transaksi sensus tahun 2010 dipindahkan dari storage utama ke media penyimpanan sekunder yang tidak diakses langsung, tetapi masih dapat dikembalikan bila diperlukan. Aktivitas ini disebut ...",
+  "opsi": {
+   "A": "purging",
+   "B": "change data capture",
+   "C": "pengarsipan",
+   "D": "replikasi",
+   "E": "retensi"
+  },
+  "kunci": "C",
+  "pembahasan": "Pengarsipan adalah pemindahan data dari media penyimpanan utama ke media yang tidak langsung diakses, dan dapat dikembalikan untuk penggunaan jangka pendek. Purging adalah penghapusan total yang tidak dapat dikembalikan.",
+  "ref": "Pengelolaan Data, Bab XI, hlm. 87–88"
+ },
+ {
+  "id": "PD-034",
+  "topik": "Recovery database",
+  "level": "C4",
+  "soal": "Pada protokol recovery deferred update, apabila transaksi gagal sebelum mencapai titik commit, maka ...",
+  "opsi": {
+   "A": "database utama tidak berubah sehingga tidak diperlukan undo",
+   "B": "semua perubahan harus di-undo dari database utama",
+   "C": "tabel halaman bayangan diganti dengan tabel halaman berjalan",
+   "D": "database harus dipulihkan dari backup penuh",
+   "E": "log file dihapus seluruhnya"
+  },
+  "kunci": "A",
+  "pembahasan": "Pada deferred update, pembaruan tidak ditulis ke database sampai transaksi mencapai titik commit. Jika gagal sebelumnya, database tidak berubah dan tidak perlu pembatalan (undo); yang mungkin diperlukan adalah redo untuk transaksi yang sudah commit. Immediate update memerlukan undo dan redo.",
+  "ref": "Pengelolaan Data, Bab XI, hlm. 91–92"
+ },
+ {
+  "id": "PD-035",
+  "topik": "Replikasi",
+  "level": "C4",
+  "soal": "Anggaran BPS hanya cukup untuk satu teknik replikasi berbiaya tinggi. Sistem A memiliki transaksi sangat tinggi, sedangkan sistem B jarang diakses. Keputusan yang paling tepat sesuai contoh kasus modul adalah ...",
+  "opsi": {
+   "A": "log shipping untuk sistem A yang bertransaksi tinggi dan mirroring untuk sistem B",
+   "B": "tidak melakukan replikasi pada kedua sistem dan cukup mengandalkan backup penuh mingguan",
+   "C": "mirroring untuk kedua sistem dengan menunda pengadaan lain agar anggaran mencukupi",
+   "D": "melakukan purging seluruh data sistem B agar biaya replikasi sistem A menjadi lebih murah",
+   "E": "mirroring untuk sistem A yang bertransaksi tinggi dan log shipping untuk sistem B"
+  },
+  "kunci": "E",
+  "pembahasan": "Contoh kasus modul: mirroring mereplikasi langsung ke database sekunder melalui two-phase commit dan berbiaya tinggi, sehingga dipakai untuk sistem dengan akses transaksi tinggi. Log shipping menerapkan salinan log transaksi secara berkala dan lebih murah, cocok untuk sistem kedua.",
+  "ref": "Pengelolaan Data, Bab XI, hlm. 93–95"
+ },
+ {
+  "id": "PD-036",
+  "topik": "Manajemen data",
+  "level": "C3",
+  "soal": "Sebelum ada manajemen data, tiga direktorat di sebuah instansi masing-masing membeli dan memelihara salinan data wilayah yang sama. Manfaat manajemen data yang paling langsung mengatasi kondisi ini adalah ...",
+  "opsi": {
+   "A": "Peningkatan jumlah server di setiap direktorat",
+   "B": "Penambahan jumlah aplikasi",
+   "C": "Penghapusan seluruh data lama",
+   "D": "Pengalihan data ke vendor",
+   "E": "Menghindari duplikasi sehingga biaya hemat"
+  },
+  "kunci": "E",
+  "pembahasan": "Manfaat manajemen data: produktivitas, penghematan biaya (menghindari duplikasi), respons cepat, dan akurasi keputusan.",
+  "ref": "Modul Pengelolaan Data hlm. 6–8"
+ },
+ {
+  "id": "PD-037",
+  "topik": "Strategi data",
+  "level": "C2",
+  "soal": "Menurut modul, strategi pengelolaan data harus selaras dengan ...",
+  "opsi": {
+   "A": "Rencana pengadaan perangkat keras saja",
+   "B": "Preferensi pribadi administrator database",
+   "C": "Strategi TI dan strategi bisnis",
+   "D": "Standar vendor perangkat lunak",
+   "E": "Jadwal backup harian"
+  },
+  "kunci": "C",
+  "pembahasan": "Strategi data menjawab data apa, bagaimana didapat, dikelola, dan digunakan, serta harus selaras dengan strategi TI dan strategi bisnis.",
+  "ref": "Modul Pengelolaan Data hlm. 6–8"
+ },
+ {
+  "id": "PD-038",
+  "topik": "Area DAMA",
+  "level": "C3",
+  "soal": "Seorang pegawai bertugas memantau kelengkapan, konsistensi, dan akurasi data hasil pencacahan serta merancang aturan pemeriksaan otomatis. Dalam area pengetahuan DAMA, peran ini paling sesuai dengan ...",
+  "opsi": {
+   "A": "Perekayasa kualitas data pada manajemen kualitas data",
+   "B": "Arsitek data pada arsitektur data",
+   "C": "DBA pada administrasi database",
+   "D": "Pengembang ETL pada area integrasi dan interoperabilitas data",
+   "E": "Analis BI pada analisis data"
+  },
+  "kunci": "A",
+  "pembahasan": "Manajemen kualitas data menjaga kualitas data dengan aktor perekayasa kualitas data.",
+  "ref": "Modul Pengelolaan Data hlm. 8–10"
+ },
+ {
+  "id": "PD-039",
+  "topik": "Langkah pengelolaan data",
+  "level": "C2",
+  "soal": "Langkah pengelolaan data menurut modul adalah menyelaraskan dengan sasaran bisnis, menentukan peran, memastikan aksesibilitas berdasarkan izin per peran, dan ...",
+  "opsi": {
+   "A": "Menghapus data yang jarang dipakai",
+   "B": "Mendokumentasikan setiap kegiatan",
+   "C": "Mengalihdayakan seluruh pengelolaan",
+   "D": "Membeli DBMS terbaru",
+   "E": "Membuka semua data untuk publik"
+  },
+  "kunci": "B",
+  "pembahasan": "Langkah terakhir pengelolaan data adalah mendokumentasikan setiap kegiatan.",
+  "ref": "Modul Pengelolaan Data hlm. 9–11"
+ },
+ {
+  "id": "PD-040",
+  "topik": "Hasil perencanaan strategis",
+  "level": "C2",
+  "soal": "Dokumen hasil perencanaan strategis manajemen data yang memuat sasaran untuk periode tertentu (biasanya 3 tahun) beserta aktor yang terlibat disebut ...",
+  "opsi": {
+   "A": "Kerangka kerja manajemen data",
+   "B": "Peta jalan implementasi",
+   "C": "Katalog layanan",
+   "D": "Pernyataan lingkup",
+   "E": "Kebijakan data"
+  },
+  "kunci": "D",
+  "pembahasan": "Hasil perencanaan strategis: kerangka kerja, pernyataan lingkup (sasaran periode tertentu, biasanya 3 tahun, beserta aktornya), dan peta jalan implementasi.",
+  "ref": "Modul Pengelolaan Data hlm. 10–11"
+ },
+ {
+  "id": "PD-041",
+  "topik": "Standar data",
+  "level": "C3",
+  "soal": "Tim menetapkan bahwa semua nama kolom kode wilayah harus ditulis \"kd_prov\", \"kd_kab\", dan \"kd_kec\" dengan tipe karakter 2 digit. Ketentuan ini termasuk ...",
+  "opsi": {
+   "A": "Kebijakan data",
+   "B": "Standar data",
+   "C": "Prosedur",
+   "D": "Selera risiko",
+   "E": "SLA"
+  },
+  "kunci": "B",
+  "pembahasan": "Standar data adalah kesepakatan terdokumentasi tentang representasi, format, definisi, dan penamaan data, yaitu aturan rinci bagaimana melakukannya.",
+  "ref": "Modul Pengelolaan Data hlm. 12–15"
+ },
+ {
+  "id": "PD-042",
+  "topik": "Standar data",
+  "level": "C2",
+  "soal": "Manfaat utama standar data menurut modul adalah ...",
+  "opsi": {
+   "A": "Elemen data & metadata dapat dipakai ulang sehingga redundansi turun",
+   "B": "Menghilangkan kebutuhan keamanan data",
+   "C": "Menggantikan kebijakan data sehingga instansi tidak perlu menyusun kebijakan lagi",
+   "D": "Mempercepat pengadaan server",
+   "E": "Menghapus kebutuhan metadata"
+  },
+  "kunci": "A",
+  "pembahasan": "Standar data memungkinkan penggunaan ulang elemen data & metadata, mengurangi redundansi, meningkatkan keandalan, dan menurunkan biaya.",
+  "ref": "Modul Pengelolaan Data hlm. 13–15"
+ },
+ {
+  "id": "PD-043",
+  "topik": "Metadata",
+  "level": "C3",
+  "soal": "Dalam menyusun standar metadata, setelah mengkaji best practice dan mendokumentasikan rekomendasi, tim memutuskan apakah standar internasional dipakai apa adanya atau disesuaikan dengan kebutuhan instansi. Langkah ini disebut ...",
+  "opsi": {
+   "A": "Data profiling",
+   "B": "Purging",
+   "C": "Change authorization",
+   "D": "Validasi transaksi",
+   "E": "Analisis adapt/adopt"
+  },
+  "kunci": "E",
+  "pembahasan": "Langkah standar metadata: kaji best practice → dokumentasikan rekomendasi → analisis adapt/adopt → standar baku.",
+  "ref": "Modul Pengelolaan Data hlm. 15–17"
+ },
+ {
+  "id": "PD-044",
+  "topik": "Metadata",
+  "level": "C3",
+  "soal": "Sistem pelatihan yang baru akan diintegrasikan dengan sistem kepegawaian yang sudah lama berjalan, tetapi struktur datanya berbeda. Solusi yang disarankan modul adalah ...",
+  "opsi": {
+   "A": "Membangun ulang sistem kepegawaian agar mengikuti struktur sistem pelatihan baru",
+   "B": "Menghapus data kepegawaian lama",
+   "C": "Menginput ulang data secara manual setiap bulan",
+   "D": "Ikuti standar data sistem kepegawaian, atau pakai metadata sebagai jembatan",
+   "E": "Membiarkan kedua sistem terpisah"
+  },
+  "kunci": "D",
+  "pembahasan": "Pada kasus modul, sistem baru mengikuti standar data yang sudah dimiliki sistem kepegawaian, atau metadata disiapkan sebagai jembatan.",
+  "ref": "Modul Pengelolaan Data hlm. 16–18"
+ },
+ {
+  "id": "PD-045",
+  "topik": "Kebijakan data",
+  "level": "C3",
+  "soal": "Dalam menyusun kebijakan data survei, tim menetapkan aturan khusus untuk melindungi nama, alamat, dan nomor telepon responden. Faktor kebijakan data yang sedang ditangani adalah ...",
+  "opsi": {
+   "A": "Manajemen konten",
+   "B": "Inventarisasi data",
+   "C": "Keamanan, termasuk informasi pengenal sumber data",
+   "D": "Manajemen catatan (buat–pelihara–hapus) data survei",
+   "E": "Kualitas data"
+  },
+  "kunci": "C",
+  "pembahasan": "Faktor keamanan dalam kebijakan data mencakup penilaian risiko dan informasi pengenal sumber data, misalnya nama responden.",
+  "ref": "Modul Pengelolaan Data hlm. 13–15"
+ },
+ {
+  "id": "PD-046",
+  "topik": "Siklus hidup data",
+  "level": "C2",
+  "soal": "Dalam siklus hidup data DAMA-DMBOK, fase yang berada tepat setelah Use adalah ...",
+  "opsi": {
+   "A": "Store/Maintain",
+   "B": "Dispose of",
+   "C": "Create/Obtain",
+   "D": "Enhance",
+   "E": "Design & Enable"
+  },
+  "kunci": "D",
+  "pembahasan": "Siklus: Plan → Design & Enable → Create/Obtain → Store/Maintain → Use → Enhance → Dispose of.",
+  "ref": "Modul Pengelolaan Data hlm. 19–21"
+ },
+ {
+  "id": "PD-047",
+  "topik": "Analisis kebutuhan informasi",
+  "level": "C3",
+  "soal": "Setelah mengidentifikasi kebutuhan, mengecek ketersediaan, dan menginventarisasi kandidat sumber data, aktivitas terakhir analisis kebutuhan informasi adalah ...",
+  "opsi": {
+   "A": "Menghapus data yang tidak tersedia di repositori",
+   "B": "Membuat dashboard",
+   "C": "Menyusun SLA",
+   "D": "Melakukan purging",
+   "E": "Mengusulkan kegiatan pemenuhan kebutuhan"
+  },
+  "kunci": "E",
+  "pembahasan": "Empat aktivitas: identifikasi kebutuhan → cek ketersediaan → inventarisasi kandidat sumber → usulkan kegiatan pemenuhan.",
+  "ref": "Modul Pengelolaan Data hlm. 21–24"
+ },
+ {
+  "id": "PD-048",
+  "topik": "Pengumpulan informasi",
+  "level": "C2",
+  "soal": "Menurut modul, metode pengumpulan informasi sebaiknya disesuaikan dengan ...",
+  "opsi": {
+   "A": "Merek perangkat",
+   "B": "Preferensi vendor",
+   "C": "Skala kebutuhan",
+   "D": "Jumlah pegawai TI",
+   "E": "Warna antarmuka aplikasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Pengumpulan informasi disesuaikan dengan skala kebutuhan.",
+  "ref": "Modul Pengelolaan Data hlm. 25–27"
+ },
+ {
+  "id": "PD-049",
+  "topik": "Klasifikasi aset informasi",
+  "level": "C3",
+  "soal": "Menggunakan contoh klasifikasi pada modul, daftar alamat IP server dan password akun administrator termasuk kelas ...",
+  "opsi": {
+   "A": "Publik",
+   "B": "Rahasia",
+   "C": "Terbatas",
+   "D": "Terbuka",
+   "E": "Internal umum"
+  },
+  "kunci": "B",
+  "pembahasan": "Contoh kelas rahasia: IP address, password, rencana anggaran, data gaji & kinerja, data kesehatan pegawai. Pihak ketiga wajib NDA.",
+  "ref": "Modul Pengelolaan Data hlm. 27–30"
+ },
+ {
+  "id": "PD-050",
+  "topik": "Klasifikasi aset informasi",
+  "level": "C3",
+  "soal": "Kebocoran suatu kelas informasi dapat menimbulkan konsekuensi hukum dan hilangnya kepercayaan publik terhadap instansi. Menurut contoh modul, kelas informasi tersebut adalah ...",
+  "opsi": {
+   "A": "Sangat rahasia",
+   "B": "Publik",
+   "C": "Terbatas",
+   "D": "Rahasia terbatas",
+   "E": "Terbuka"
+  },
+  "kunci": "A",
+  "pembahasan": "Kebocoran informasi sangat rahasia berdampak konsekuensi hukum dan hilangnya kepercayaan publik.",
+  "ref": "Modul Pengelolaan Data hlm. 27–30"
+ },
+ {
+  "id": "PD-051",
+  "topik": "Pemetaan data",
+  "level": "C2",
+  "soal": "Kegiatan yang dilakukan setelah klasifikasi aset informasi menurut modul adalah ...",
+  "opsi": {
+   "A": "Penghapusan seluruh data publik dari server internal",
+   "B": "Pemetaan data pada infrastruktur jaringan",
+   "C": "Penyusunan business case",
+   "D": "Pembuatan dashboard strategis",
+   "E": "Penetapan selera risiko"
+  },
+  "kunci": "B",
+  "pembahasan": "Setelah klasifikasi dilakukan pemetaan data pada infrastruktur jaringan: lokasi data, metode pemilahan, pemilahan data, dan laporan.",
+  "ref": "Modul Pengelolaan Data hlm. 29–31"
+ },
+ {
+  "id": "PD-052",
+  "topik": "Arsitektur data",
+  "level": "C3",
+  "soal": "Seorang arsitek data merancang aliran data tanpa mempelajari proses bisnis instansi terlebih dahulu. Menurut modul, pendekatan ini keliru karena ...",
+  "opsi": {
+   "A": "Arsitektur data hanya disusun oleh vendor",
+   "B": "Arsitektur bisnis baru disusun setelah seluruh aplikasi selesai dibangun",
+   "C": "Arsitektur data tidak memerlukan dokumentasi",
+   "D": "Proses bisnis bukan bagian dari EA",
+   "E": "Arsitektur data tidak dapat dirancang tanpa melihat arsitektur bisnis"
+  },
+  "kunci": "E",
+  "pembahasan": "Arsitektur data menjembatani strategi bisnis dengan teknologi dan tidak bisa dirancang tanpa melihat arsitektur bisnis.",
+  "ref": "Modul Pengelolaan Data hlm. 32–34"
+ },
+ {
+  "id": "PD-053",
+  "topik": "Integrasi data",
+  "level": "C2",
+  "soal": "Konsolidasi data secara fisik maupun virtual ke satu tempat untuk mendukung BI dan analitik dalam integrasi data dikenal sebagai ...",
+  "opsi": {
+   "A": "Data purging",
+   "B": "Shadow paging",
+   "C": "Data hubs",
+   "D": "Data mart lokal",
+   "E": "Log shipping"
+  },
+  "kunci": "C",
+  "pembahasan": "Tujuan integrasi data antara lain konsolidasi fisik/virtual (data hubs) untuk mendukung BI, analitik, dan master data.",
+  "ref": "Modul Pengelolaan Data hlm. 34–36"
+ },
+ {
+  "id": "PD-054",
+  "topik": "Integrasi data",
+  "level": "C3",
+  "soal": "Dalam menggabungkan data usaha dari dua sumber, tim menetapkan bahwa satu record dianggap sama bila NIB dan kode wilayahnya identik, lalu menentukan nilai mana yang dipakai bila terjadi perbedaan. Langkah ini disebut ...",
+  "opsi": {
+   "A": "Business rule untuk matching dan merging",
+   "B": "Data profiling",
+   "C": "Requirement gathering",
+   "D": "Asesmen kualitas sumber data (metadata dan cakupan)",
+   "E": "Desain orkestrasi"
+  },
+  "kunci": "A",
+  "pembahasan": "Business rule untuk matching & merging menetapkan key (satu atau lebih kolom) dan aturan penggabungan.",
+  "ref": "Modul Pengelolaan Data hlm. 36–38"
+ },
+ {
+  "id": "PD-055",
+  "topik": "Arsitektur teknologi data",
+  "level": "C3",
+  "soal": "Dalam memilih teknologi database untuk sistem diseminasi, tim mempertimbangkan bahwa operasi baca jauh lebih banyak daripada operasi tulis. Faktor pemilihan teknologi yang dimaksud adalah ...",
+  "opsi": {
+   "A": "Retensi data",
+   "B": "Taksonomi",
+   "C": "Klasifikasi aset",
+   "D": "Read/write ratio",
+   "E": "Selera risiko"
+  },
+  "kunci": "D",
+  "pembahasan": "Pemilihan teknologi mempertimbangkan ukuran data, query workload, response time, komputasi, tipe data, read/write ratio, dan ingest rate.",
+  "ref": "Modul Pengelolaan Data hlm. 38–41"
+ },
+ {
+  "id": "PD-056",
+  "topik": "Arsitektur teknologi data",
+  "level": "C3",
+  "soal": "Hasil kajian menunjukkan RDBMS yang ada masih mampu memenuhi kebutuhan bila konfigurasinya dioptimalkan. Sikap yang sesuai dengan modul adalah ...",
+  "opsi": {
+   "A": "Optimalkan yang ada; teknologi baru tidak selalu diperlukan",
+   "B": "Tetap mengganti dengan teknologi terbaru agar tidak tertinggal",
+   "C": "Menghentikan layanan sampai anggaran tersedia",
+   "D": "Memindahkan semua data ke spreadsheet",
+   "E": "Menyerahkan keputusan kepada vendor"
+  },
+  "kunci": "A",
+  "pembahasan": "Modul menegaskan pemilihan teknologi tidak harus selalu teknologi baru; kadang cukup mengoptimalkan yang ada.",
+  "ref": "Modul Pengelolaan Data hlm. 39–41"
+ },
+ {
+  "id": "PD-057",
+  "topik": "Implementasi pengelolaan data",
+  "level": "C2",
+  "soal": "Rencana layanan pengelolaan data menurut modul pada dasarnya merupakan ...",
+  "opsi": {
+   "A": "Daftar password administrator",
+   "B": "Kontrak dengan vendor",
+   "C": "Studi kelayakan: kajian dan analisis kebutuhan waktu, tenaga, biaya",
+   "D": "Laporan insiden bulanan beserta analisis akar masalah dan solusinya",
+   "E": "Dokumen klasifikasi aset"
+  },
+  "kunci": "C",
+  "pembahasan": "Rencana layanan pengelolaan data = studi kelayakan: kajian lengkap dan analisis kebutuhan (waktu, tenaga, biaya).",
+  "ref": "Modul Pengelolaan Data hlm. 42–44"
+ },
+ {
+  "id": "PD-058",
+  "topik": "Alternatif solusi",
+  "level": "C2",
+  "soal": "Sumber inventarisasi permasalahan dalam menyusun alternatif solusi pengelolaan data menurut modul adalah ...",
+  "opsi": {
+   "A": "Iklan vendor dan brosur produk dari pameran teknologi",
+   "B": "Media sosial pesaing",
+   "C": "Laporan keuangan perusahaan swasta pada sektor yang sama",
+   "D": "Pengaduan pengguna, best practice, dan expert judgement",
+   "E": "Daftar harga perangkat"
+  },
+  "kunci": "D",
+  "pembahasan": "Masalah diinventarisasi dari pengaduan pengguna, best practice, dan expert judgement, lalu dirancang skenario solusinya.",
+  "ref": "Modul Pengelolaan Data hlm. 44–46"
+ },
+ {
+  "id": "PD-059",
+  "topik": "Evaluasi pengelolaan data",
+  "level": "C2",
+  "soal": "Struktur dokumen evaluasi pengelolaan data menurut modul adalah ...",
+  "opsi": {
+   "A": "Kontrak → invoice → berita acara",
+   "B": "Pendahuluan → pembahasan → penutup (rekomendasi)",
+   "C": "Abstrak → hipotesis → uji statistik → kesimpulan",
+   "D": "RFC → otorisasi → implementasi",
+   "E": "Identifikasi → logging → closure"
+  },
+  "kunci": "B",
+  "pembahasan": "Dokumen evaluasi: pendahuluan, pembahasan, dan penutup yang berisi rekomendasi.",
+  "ref": "Modul Pengelolaan Data hlm. 46–48"
+ },
+ {
+  "id": "PD-060",
+  "topik": "Kategori entitas",
+  "level": "C3",
+  "soal": "Dalam pemodelan data, entitas Contract, Invoice, dan Purchase Order yang mendokumentasikan suatu kejadian termasuk kategori ...",
+  "opsi": {
+   "A": "Who",
+   "B": "What",
+   "C": "Why",
+   "D": "Measure",
+   "E": "How"
+  },
+  "kunci": "E",
+  "pembahasan": "How = dokumentasi kejadian (Contract, Invoice, Purchase Order). Why = kejadian/transaksi (Order, Return, Complaint).",
+  "ref": "Modul Pengelolaan Data hlm. 49–51"
+ },
+ {
+  "id": "PD-061",
+  "topik": "Kategori entitas",
+  "level": "C2",
+  "soal": "Entitas seperti Item count, Sales, dan Balance dalam kategori entitas pemodelan data termasuk kategori ...",
+  "opsi": {
+   "A": "Who",
+   "B": "When",
+   "C": "Measure",
+   "D": "Where",
+   "E": "What"
+  },
+  "kunci": "C",
+  "pembahasan": "Measure berisi ukuran numerik seperti jumlah item, penjualan, dan saldo.",
+  "ref": "Modul Pengelolaan Data hlm. 49–51"
+ },
+ {
+  "id": "PD-062",
+  "topik": "Komponen model data",
+  "level": "C2",
+  "soal": "Komponen model data yang menunjukkan relasi atau ketergantungan antartabel, terutama pada level physical, adalah ...",
+  "opsi": {
+   "A": "Attribute",
+   "B": "Cardinality",
+   "C": "Domain",
+   "D": "Taksonomi",
+   "E": "Foreign key"
+  },
+  "kunci": "E",
+  "pembahasan": "Foreign key menunjukkan relasi/ketergantungan antartabel, terutama di level physical.",
+  "ref": "Modul Pengelolaan Data hlm. 49–51"
+ },
+ {
+  "id": "PD-063",
+  "topik": "Level model data",
+  "level": "C3",
+  "soal": "Demi mempercepat query laporan, DBA menggabungkan kembali dua tabel yang sebelumnya dipisah saat normalisasi. Kegiatan ini lazim dilakukan pada level model ...",
+  "opsi": {
+   "A": "Conceptual",
+   "B": "Physical",
+   "C": "Logical",
+   "D": "Enterprise",
+   "E": "Taksonomi"
+  },
+  "kunci": "B",
+  "pembahasan": "Model physical siap diimplementasikan di RDBMS dan dapat didenormalisasi demi performa query.",
+  "ref": "Modul Pengelolaan Data hlm. 51–53"
+ },
+ {
+  "id": "PD-064",
+  "topik": "Level model data",
+  "level": "C2",
+  "soal": "Level model data yang menggambarkan dunia nyata secara high level tanpa bergantung pada teknologi tertentu adalah ...",
+  "opsi": {
+   "A": "Conceptual",
+   "B": "Logical",
+   "C": "Physical",
+   "D": "Dimensional",
+   "E": "Fact-based"
+  },
+  "kunci": "A",
+  "pembahasan": "Conceptual menggambarkan dunia nyata secara high level; logical menambah atribut dan normalisasi; physical siap di RDBMS.",
+  "ref": "Modul Pengelolaan Data hlm. 51–53"
+ },
+ {
+  "id": "PD-065",
+  "topik": "Data mining – metode",
+  "level": "C3",
+  "soal": "BPS ingin mengetahui kombinasi komoditas yang sering dibeli bersamaan oleh rumah tangga dari data transaksi. Metode dan algoritma data mining yang tepat adalah ...",
+  "opsi": {
+   "A": "Clustering dengan K-Means",
+   "B": "Estimation dengan regresi linier",
+   "C": "Classification dengan naive Bayes",
+   "D": "Association dengan Apriori",
+   "E": "Outlier analysis dengan SVM"
+  },
+  "kunci": "D",
+  "pembahasan": "Association (mis. Apriori, FP-Growth) menemukan item yang sering muncul bersamaan.",
+  "ref": "Modul Pengelolaan Data hlm. 53–55"
+ },
+ {
+  "id": "PD-066",
+  "topik": "Data mining – metode",
+  "level": "C3",
+  "soal": "Tim membangun model untuk memprediksi apakah sebuah rumah tangga termasuk kategori miskin atau tidak berdasarkan karakteristiknya. Algoritma yang sesuai dengan metode ini adalah ...",
+  "opsi": {
+   "A": "K-Means",
+   "B": "Decision tree",
+   "C": "Fuzzy C-Means",
+   "D": "FP-Growth",
+   "E": "K-Medoids"
+  },
+  "kunci": "B",
+  "pembahasan": "Prediksi kelas (miskin/tidak) adalah classification, misalnya decision tree, naive Bayes, k-NN, atau regresi logistik.",
+  "ref": "Modul Pengelolaan Data hlm. 53–55"
+ },
+ {
+  "id": "PD-067",
+  "topik": "Evaluasi model",
+  "level": "C2",
+  "soal": "Kriteria evaluasi model data mining yang menilai apakah pola yang sama tetap muncul ketika model diterapkan pada dataset berbeda adalah ...",
+  "opsi": {
+   "A": "Akurasi",
+   "B": "Kegunaan",
+   "C": "Kehandalan",
+   "D": "Kompleksitas",
+   "E": "Kecepatan"
+  },
+  "kunci": "C",
+  "pembahasan": "Kriteria evaluasi: akurasi, kehandalan (pola sama pada dataset berbeda), dan kegunaan.",
+  "ref": "Modul Pengelolaan Data hlm. 55–56"
+ },
+ {
+  "id": "PD-068",
+  "topik": "Business Intelligence",
+  "level": "C2",
+  "soal": "Dalam langkah pengembangan BI, tahap yang biasanya membutuhkan waktu paling lama dibandingkan pembuatan visualisasi adalah ...",
+  "opsi": {
+   "A": "Pemilihan warna dashboard",
+   "B": "Pemilihan nama dashboard",
+   "C": "Penentuan filter",
+   "D": "Data preparation",
+   "E": "Pembuatan logo"
+  },
+  "kunci": "D",
+  "pembahasan": "Data preparation adalah tahap yang paling lama dibandingkan visualisasi.",
+  "ref": "Modul Pengelolaan Data hlm. 55–57"
+ },
+ {
+  "id": "PD-069",
+  "topik": "Business Intelligence",
+  "level": "C3",
+  "soal": "Petugas pengawas lapangan membutuhkan dashboard yang menampilkan jumlah dokumen masuk per kecamatan secara real time agar dapat segera menindaklanjuti wilayah yang tertinggal. Jenis dashboard yang tepat adalah ...",
+  "opsi": {
+   "A": "Strategic",
+   "B": "Tactical",
+   "C": "Analytical historis",
+   "D": "Executive tahunan",
+   "E": "Operational"
+  },
+  "kunci": "E",
+  "pembahasan": "Dashboard operational bersifat real time untuk tindakan segera.",
+  "ref": "Modul Pengelolaan Data hlm. 56–57"
+ },
+ {
+  "id": "PD-070",
+  "topik": "Business Intelligence",
+  "level": "C3",
+  "soal": "Analis membutuhkan dashboard untuk menganalisis data inflasi lima tahun terakhir secara mendalam guna menemukan pola musiman. Jenis dashboard yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "Tactical",
+   "B": "Operational",
+   "C": "Strategic",
+   "D": "Real time monitoring",
+   "E": "Event dashboard"
+  },
+  "kunci": "A",
+  "pembahasan": "Dashboard tactical untuk analisis mendalam dengan data historis dan pola/pemodelan.",
+  "ref": "Modul Pengelolaan Data hlm. 56–57"
+ },
+ {
+  "id": "PD-071",
+  "topik": "Teknologi data",
+  "level": "C3",
+  "soal": "Dalam menelaah kebutuhan teknologi data, tim menemukan bahwa aplikasi baru harus dapat memakai akun jaringan kantor yang sudah ada untuk login. Kebutuhan yang dimaksud adalah integrasi dengan ...",
+  "opsi": {
+   "A": "ETL tool",
+   "B": "Data warehouse terpusat",
+   "C": "BI tool",
+   "D": "LDAP/Active Directory",
+   "E": "Shadow paging"
+  },
+  "kunci": "D",
+  "pembahasan": "Telaah kebutuhan teknologi data mencakup antara lain data tak terstruktur, performa concurrent, dan integrasi LDAP/AD.",
+  "ref": "Modul Pengelolaan Data hlm. 59–61"
+ },
+ {
+  "id": "PD-072",
+  "topik": "Teknologi data",
+  "level": "C2",
+  "soal": "Sumber identifikasi masalah teknologi data menurut modul adalah ...",
+  "opsi": {
+   "A": "Brosur vendor dan pameran teknologi",
+   "B": "Media sosial, berita daring, dan forum diskusi pengembang perangkat lunak",
+   "C": "Keluhan pengguna, top management, audit, dan indikator kinerja",
+   "D": "Hanya laporan audit eksternal",
+   "E": "Hanya laporan keuangan"
+  },
+  "kunci": "C",
+  "pembahasan": "Sumber masalah teknologi data: keluhan pengguna, top management, audit, dan indikator kinerja.",
+  "ref": "Modul Pengelolaan Data hlm. 61–63"
+ },
+ {
+  "id": "PD-073",
+  "topik": "CIA triad",
+  "level": "C3",
+  "soal": "Seorang pegawai tanpa wewenang mengubah angka hasil survei di database sebelum dirilis. Aspek keamanan data yang dilanggar adalah ...",
+  "opsi": {
+   "A": "Confidentiality",
+   "B": "Availability",
+   "C": "Non-repudiation saja",
+   "D": "Scalability",
+   "E": "Integrity"
+  },
+  "kunci": "E",
+  "pembahasan": "Integrity berarti data utuh dan tidak diubah secara ilegal.",
+  "ref": "Modul Pengelolaan Data hlm. 65–67"
+ },
+ {
+  "id": "PD-074",
+  "topik": "Regulasi keamanan",
+  "level": "C2",
+  "soal": "Menurut modul, UU No. 11 Tahun 2008 tentang ITE mewajibkan penyelenggara pelayanan publik menyediakan sistem elektronik yang andal dan aman dengan mengacu pada ...",
+  "opsi": {
+   "A": "SNI ISO/IEC 27001",
+   "B": "ITIL v3",
+   "C": "TOGAF 9.2",
+   "D": "COBIT 5",
+   "E": "ISO 9001 (manajemen mutu)"
+  },
+  "kunci": "A",
+  "pembahasan": "Modul menyebut acuan SNI ISO/IEC 27001:2009.",
+  "ref": "Modul Pengelolaan Data hlm. 66–68"
+ },
+ {
+  "id": "PD-075",
+  "topik": "Standar keamanan",
+  "level": "C2",
+  "soal": "Standar ISO/IEC yang menjadi acuan manajemen risiko keamanan informasi menurut modul adalah ...",
+  "opsi": {
+   "A": "ISO/IEC 27001",
+   "B": "ISO/IEC 27005",
+   "C": "ISO/IEC 27002",
+   "D": "ISO/IEC 20000",
+   "E": "ISO/IEC 15504"
+  },
+  "kunci": "B",
+  "pembahasan": "27001 = persyaratan ISMS; 27002 = code of practice; 27005 = manajemen risiko.",
+  "ref": "Modul Pengelolaan Data hlm. 67–69"
+ },
+ {
+  "id": "PD-076",
+  "topik": "Kebijakan keamanan",
+  "level": "C3",
+  "soal": "Draf kebijakan keamanan hanya berisi daftar larangan tanpa arahan apa yang seharusnya dilakukan pegawai. Kriteria kebijakan keamanan yang baik yang belum dipenuhi adalah ...",
+  "opsi": {
+   "A": "Bertahap",
+   "B": "Proaktif",
+   "C": "Tegas",
+   "D": "Mudah dimengerti",
+   "E": "Dapat diterapkan"
+  },
+  "kunci": "B",
+  "pembahasan": "Kebijakan yang proaktif memberi arahan, bukan hanya larangan.",
+  "ref": "Modul Pengelolaan Data hlm. 68–70"
+ },
+ {
+  "id": "PD-077",
+  "topik": "Pengelolaan hak akses",
+  "level": "C3",
+  "soal": "Hak akses aplikasi pengolahan diberikan berdasarkan jabatan: operator hanya dapat menginput, supervisor dapat memvalidasi, dan administrator dapat mengelola akun. Pendekatan ini disebut ...",
+  "opsi": {
+   "A": "Discretionary Access Control (DAC)",
+   "B": "Single sign-on",
+   "C": "Shadow access",
+   "D": "RBAC (Role-Based Access Control)",
+   "E": "Purging akses"
+  },
+  "kunci": "D",
+  "pembahasan": "Pengelolaan hak akses mencakup segmentasi pengguna dan RBAC.",
+  "ref": "Modul Pengelolaan Data hlm. 70–72"
+ },
+ {
+  "id": "PD-078",
+  "topik": "Keamanan repositori",
+  "level": "C3",
+  "soal": "Agar server basis data hanya dapat diakses pegawai dari luar kantor melalui saluran terenkripsi, unit TI mewajibkan penggunaan VPN. Dalam empat domain keamanan repositori data pada modul, langkah ini termasuk ...",
+  "opsi": {
+   "A": "Isolasi jaringan",
+   "B": "Otentikasi & otorisasi",
+   "C": "Perlindungan data",
+   "D": "Audit",
+   "E": "Klasifikasi aset"
+  },
+  "kunci": "A",
+  "pembahasan": "Empat domain: otentikasi & otorisasi, isolasi jaringan (mis. VPN), perlindungan data (enkripsi, backup), dan audit.",
+  "ref": "Modul Pengelolaan Data hlm. 72–74"
+ },
+ {
+  "id": "PD-079",
+  "topik": "Keamanan repositori",
+  "level": "C3",
+  "soal": "Enkripsi data saat disimpan (at rest) dan saat dikirim (in transit), backup, serta penghapusan aman media penyimpanan termasuk domain keamanan repositori ...",
+  "opsi": {
+   "A": "Isolasi jaringan",
+   "B": "Audit",
+   "C": "Perlindungan data",
+   "D": "Otentikasi",
+   "E": "Klasifikasi aset informasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Domain perlindungan data mencakup enkripsi at rest & in transit, backup, dan penghapusan aman media.",
+  "ref": "Modul Pengelolaan Data hlm. 72–74"
+ },
+ {
+  "id": "PD-080",
+  "topik": "Prosedur otorisasi",
+  "level": "C3",
+  "soal": "Berdasarkan contoh prosedur otorisasi pada modul, akses sistem milik pegawai yang dimutasi ke unit lain harus dinonaktifkan paling lambat ...",
+  "opsi": {
+   "A": "1 hari",
+   "B": "14 hari",
+   "C": "30 hari",
+   "D": "90 hari",
+   "E": "7 hari"
+  },
+  "kunci": "E",
+  "pembahasan": "Contoh modul: akses pegawai mutasi dinonaktifkan maksimal 7 hari; review hak akses tiap 1 bulan.",
+  "ref": "Modul Pengelolaan Data hlm. 74–76"
+ },
+ {
+  "id": "PD-081",
+  "topik": "Prosedur otorisasi",
+  "level": "C3",
+  "soal": "Seorang pegawai baru dengan pengalaman TI satu tahun meminta hak akses root pada server database. Berdasarkan contoh prosedur otorisasi pada modul, permintaan ini ...",
+  "opsi": {
+   "A": "Disetujui karena sudah pegawai tetap",
+   "B": "Disetujui bila atasan langsung menyetujui melalui formulir permintaan akses tertulis",
+   "C": "Ditolak karena hak root hanya untuk yang kompeten, berpengalaman TI ≥ 3 tahun, dan disetujui minimal Eselon 2",
+   "D": "Disetujui sementara selama 30 hari",
+   "E": "Ditolak karena root hanya untuk vendor"
+  },
+  "kunci": "C",
+  "pembahasan": "Contoh prosedur: root/admin hanya untuk yang kompeten, berpengalaman TI ≥ 3 tahun, disetujui minimal Eselon 2, dengan prinsip least privilege.",
+  "ref": "Modul Pengelolaan Data hlm. 74–76"
+ },
+ {
+  "id": "PD-082",
+  "topik": "File-based vs database",
+  "level": "C2",
+  "soal": "Kelemahan file-based system menurut modul meliputi hal berikut, kecuali ...",
+  "opsi": {
+   "A": "Data terpisah dan terisolasi",
+   "B": "Duplikasi data",
+   "C": "Ketergantungan data terhadap program aplikasi",
+   "D": "Data dapat diakses bersama secara terkontrol",
+   "E": "Format file tidak kompatibel"
+  },
+  "kunci": "D",
+  "pembahasan": "Akses bersama yang terkontrol justru keunggulan pendekatan database dengan DBMS.",
+  "ref": "Modul Pengelolaan Data hlm. 77–79"
+ },
+ {
+  "id": "PD-083",
+  "topik": "Efisiensi database",
+  "level": "C2",
+  "soal": "Tiga ukuran efisiensi database menurut modul adalah ...",
+  "opsi": {
+   "A": "Throughput, waktu respons, dan disk storage",
+   "B": "Jumlah tabel, jumlah kolom, dan jumlah view",
+   "C": "Warna, font, dan tata letak",
+   "D": "Jumlah pengguna, jumlah admin, dan jumlah vendor",
+   "E": "RPO, RTO, dan MTBF"
+  },
+  "kunci": "A",
+  "pembahasan": "Efisiensi database: throughput, waktu respons, dan disk storage.",
+  "ref": "Modul Pengelolaan Data hlm. 82–84"
+ },
+ {
+  "id": "PD-084",
+  "topik": "Taksonomi",
+  "level": "C3",
+  "soal": "Dalam sebuah taksonomi, kategori \"Statistik Upah\" ditempatkan sekaligus di bawah \"Ketenagakerjaan\" dan di bawah \"Harga & Pendapatan\". Jenis taksonomi ini adalah ...",
+  "opsi": {
+   "A": "Flat (daftar)",
+   "B": "Hierarchical",
+   "C": "Facet",
+   "D": "Network",
+   "E": "Polyhierarchy"
+  },
+  "kunci": "E",
+  "pembahasan": "Polyhierarchy: child dapat memiliki lebih dari satu parent.",
+  "ref": "Modul Pengelolaan Data hlm. 84–86"
+ },
+ {
+  "id": "PD-085",
+  "topik": "Pemeliharaan database",
+  "level": "C3",
+  "soal": "Agar replikasi ke server cadangan efisien, sistem hanya mengirim baris data yang berubah sejak sinkronisasi terakhir. Teknik pemeliharaan ini disebut ...",
+  "opsi": {
+   "A": "Purging",
+   "B": "CDC (Change Data Capture)",
+   "C": "Pengarsipan",
+   "D": "Retensi",
+   "E": "Replikasi penuh terjadwal"
+  },
+  "kunci": "B",
+  "pembahasan": "CDC mendeteksi perubahan sehingga replikasi cukup mengirim data yang berubah.",
+  "ref": "Modul Pengelolaan Data hlm. 87–89"
+ }
+]

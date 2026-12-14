@@ -1,0 +1,1107 @@
+[
+ {
+  "id": "INF-001",
+  "topik": "Infrastruktur – Model OSI",
+  "level": "C2",
+  "soal": "Pada model OSI, lapisan yang menangani format data, enkripsi, dan kompresi agar data dapat dipahami aplikasi penerima adalah ...",
+  "opsi": {
+   "A": "Session",
+   "B": "Presentation",
+   "C": "Transport",
+   "D": "Data link",
+   "E": "Network"
+  },
+  "kunci": "B",
+  "pembahasan": "Presentation layer (lapisan 6) menangani format, enkripsi, dan kompresi data.",
+  "ref": "Suplemen: model referensi OSI (ISO/IEC 7498-1)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-002",
+  "topik": "Infrastruktur – TCP/IP",
+  "level": "C2",
+  "soal": "Urutan three-way handshake saat membuka koneksi TCP adalah ...",
+  "opsi": {
+   "A": "ACK → SYN → SYN-ACK",
+   "B": "SYN → ACK → FIN",
+   "C": "FIN → ACK → SYN",
+   "D": "SYN → SYN-ACK → ACK",
+   "E": "SYN-ACK → SYN → ACK"
+  },
+  "kunci": "D",
+  "pembahasan": "Klien mengirim SYN, server membalas SYN-ACK, lalu klien mengirim ACK.",
+  "ref": "Suplemen: RFC 9293 (TCP)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-003",
+  "topik": "Infrastruktur – Subnetting",
+  "level": "C3",
+  "soal": "Jumlah alamat host yang dapat dipakai pada jaringan dengan prefix /27 adalah ...",
+  "opsi": {
+   "A": "14",
+   "B": "32",
+   "C": "62",
+   "D": "126",
+   "E": "30"
+  },
+  "kunci": "E",
+  "pembahasan": "/27 menyisakan 5 bit host: 2^5 − 2 = 30 host (dikurangi alamat network dan broadcast).",
+  "ref": "Suplemen: pengalamatan IPv4 & CIDR",
+  "suplemen": true
+ },
+ {
+  "id": "INF-004",
+  "topik": "Infrastruktur – Subnetting",
+  "level": "C3",
+  "soal": "Subnet mask desimal untuk prefix /28 adalah ...",
+  "opsi": {
+   "A": "255.255.255.240",
+   "B": "255.255.255.192",
+   "C": "255.255.255.224",
+   "D": "255.255.255.248",
+   "E": "255.255.255.252"
+  },
+  "kunci": "A",
+  "pembahasan": "/28 = 28 bit bernilai 1, sehingga oktet terakhir 11110000 = 240.",
+  "ref": "Suplemen: pengalamatan IPv4 & CIDR",
+  "suplemen": true
+ },
+ {
+  "id": "INF-005",
+  "topik": "Infrastruktur – Subnetting",
+  "level": "C4",
+  "soal": "Alamat broadcast untuk subnet 192.168.1.64/26 adalah ...",
+  "opsi": {
+   "A": "192.168.1.63",
+   "B": "192.168.1.64",
+   "C": "192.168.1.127",
+   "D": "192.168.1.126",
+   "E": "192.168.1.255"
+  },
+  "kunci": "C",
+  "pembahasan": "/26 berukuran blok 64: subnet 64–127, sehingga broadcast-nya 192.168.1.127.",
+  "ref": "Suplemen: pengalamatan IPv4 & CIDR",
+  "suplemen": true
+ },
+ {
+  "id": "INF-006",
+  "topik": "Infrastruktur – IP privat",
+  "level": "C2",
+  "soal": "Alamat berikut termasuk rentang alamat IPv4 privat (RFC 1918), kecuali ...",
+  "opsi": {
+   "A": "8.8.8.8",
+   "B": "10.20.30.40",
+   "C": "172.16.5.1",
+   "D": "192.168.100.10",
+   "E": "172.31.255.254"
+  },
+  "kunci": "A",
+  "pembahasan": "Rentang privat: 10.0.0.0/8, 172.16.0.0/12 (172.16–172.31), 192.168.0.0/16. 8.8.8.8 adalah alamat publik.",
+  "ref": "Suplemen: RFC 1918",
+  "suplemen": true
+ },
+ {
+  "id": "INF-007",
+  "topik": "Infrastruktur – NAT",
+  "level": "C2",
+  "soal": "Teknik yang memungkinkan banyak komputer beralamat IP privat di kantor mengakses internet melalui satu alamat IP publik disebut ...",
+  "opsi": {
+   "A": "DHCP",
+   "B": "ARP",
+   "C": "NAT/PAT",
+   "D": "VLAN trunking",
+   "E": "DNS"
+  },
+  "kunci": "C",
+  "pembahasan": "NAT (khususnya PAT/overload) menerjemahkan banyak alamat privat ke satu alamat publik dengan membedakan nomor port.",
+  "ref": "Suplemen: RFC 3022 (NAT)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-008",
+  "topik": "Infrastruktur – DNS",
+  "level": "C3",
+  "soal": "Agar e-mail untuk domain instansi dikirim ke server surat yang benar, administrator perlu mengatur record DNS jenis ...",
+  "opsi": {
+   "A": "A",
+   "B": "AAAA",
+   "C": "CNAME",
+   "D": "PTR",
+   "E": "MX"
+  },
+  "kunci": "E",
+  "pembahasan": "Record MX menunjuk server penerima e-mail untuk suatu domain. A/AAAA memetakan nama ke IPv4/IPv6; CNAME adalah alias.",
+  "ref": "Suplemen: DNS (RFC 1035)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-009",
+  "topik": "Infrastruktur – Port standar",
+  "level": "C2",
+  "soal": "Port standar untuk layanan DNS dan Remote Desktop Protocol (RDP) berturut-turut adalah ...",
+  "opsi": {
+   "A": "25 dan 3306",
+   "B": "80 dan 22",
+   "C": "110 dan 443",
+   "D": "53 dan 3389",
+   "E": "21 dan 8080"
+  },
+  "kunci": "D",
+  "pembahasan": "DNS memakai port 53; RDP memakai port 3389. Port 3306 = MySQL, 25 = SMTP.",
+  "ref": "Suplemen: IANA service name & port registry",
+  "suplemen": true
+ },
+ {
+  "id": "INF-010",
+  "topik": "Infrastruktur – VLAN",
+  "level": "C3",
+  "soal": "Kantor ingin memisahkan lalu lintas jaringan unit keuangan, unit IPDS, dan Wi-Fi tamu secara logis meskipun memakai switch fisik yang sama. Teknologi yang tepat adalah ...",
+  "opsi": {
+   "A": "Hub",
+   "B": "VLAN",
+   "C": "Repeater",
+   "D": "NAT",
+   "E": "RAID"
+  },
+  "kunci": "B",
+  "pembahasan": "VLAN membagi satu switch fisik menjadi beberapa domain broadcast logis sehingga segmen dapat diisolasi.",
+  "ref": "Suplemen: IEEE 802.1Q",
+  "suplemen": true
+ },
+ {
+  "id": "INF-011",
+  "topik": "Infrastruktur – Perangkat",
+  "level": "C2",
+  "soal": "Perangkat yang menghubungkan dua jaringan berbeda dan meneruskan paket berdasarkan alamat IP adalah ...",
+  "opsi": {
+   "A": "Hub",
+   "B": "Switch layer 2",
+   "C": "Router",
+   "D": "Access point",
+   "E": "Repeater"
+  },
+  "kunci": "C",
+  "pembahasan": "Router bekerja di lapisan network dan meneruskan paket antarjaringan berdasarkan alamat IP.",
+  "ref": "Suplemen: dasar jaringan komputer",
+  "suplemen": true
+ },
+ {
+  "id": "INF-012",
+  "topik": "Infrastruktur – ARP",
+  "level": "C2",
+  "soal": "Protokol yang digunakan untuk mengetahui alamat MAC dari suatu alamat IP di jaringan lokal adalah ...",
+  "opsi": {
+   "A": "DNS",
+   "B": "ARP",
+   "C": "DHCP",
+   "D": "ICMP",
+   "E": "SNMP"
+  },
+  "kunci": "B",
+  "pembahasan": "ARP (Address Resolution Protocol) memetakan alamat IPv4 ke alamat MAC dalam satu LAN.",
+  "ref": "Suplemen: RFC 826 (ARP)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-013",
+  "topik": "Infrastruktur – ICMP",
+  "level": "C3",
+  "soal": "Administrator ingin mengetahui di router mana paket menuju server pusat mengalami keterlambatan. Perintah yang paling tepat digunakan adalah ...",
+  "opsi": {
+   "A": "ping",
+   "B": "ipconfig /displaydns",
+   "C": "nslookup",
+   "D": "traceroute/tracert",
+   "E": "netstat"
+  },
+  "kunci": "D",
+  "pembahasan": "traceroute/tracert menampilkan setiap hop (router) beserta waktu tempuhnya, sehingga titik lambat dapat diketahui.",
+  "ref": "Suplemen: ICMP & utilitas diagnosis jaringan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-014",
+  "topik": "Infrastruktur – Routing",
+  "level": "C2",
+  "soal": "Protokol routing yang digunakan untuk pertukaran rute antar-Autonomous System di internet adalah ...",
+  "opsi": {
+   "A": "BGP",
+   "B": "OSPF",
+   "C": "RIP",
+   "D": "EIGRP",
+   "E": "STP"
+  },
+  "kunci": "A",
+  "pembahasan": "BGP adalah protokol exterior gateway antar-AS. OSPF dan RIP adalah protokol interior.",
+  "ref": "Suplemen: RFC 4271 (BGP-4)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-015",
+  "topik": "Infrastruktur – Routing",
+  "level": "C3",
+  "soal": "Jaringan BPS Provinsi memiliki banyak router dan topologinya sering berubah. Dibandingkan routing statis, keunggulan routing dinamis adalah ...",
+  "opsi": {
+   "A": "Tidak memerlukan router",
+   "B": "Selalu lebih aman dari serangan karena rute tidak dapat dipalsukan",
+   "C": "Tidak membutuhkan CPU dan memori",
+   "D": "Hanya bekerja di jaringan kecil",
+   "E": "Tabel routing diperbarui otomatis ketika topologi berubah"
+  },
+  "kunci": "E",
+  "pembahasan": "Routing dinamis (mis. OSPF) memperbarui rute secara otomatis; routing statis harus diubah manual.",
+  "ref": "Suplemen: dasar routing IP",
+  "suplemen": true
+ },
+ {
+  "id": "INF-016",
+  "topik": "Infrastruktur – Topologi",
+  "level": "C3",
+  "soal": "Seluruh komputer di sebuah ruangan terputus dari jaringan karena satu switch pusat rusak, sedangkan kabel ke tiap komputer normal. Topologi yang digunakan dan kelemahannya adalah ...",
+  "opsi": {
+   "A": "Bus – kabel utama menjadi titik kegagalan",
+   "B": "Star – perangkat pusat menjadi single point of failure",
+   "C": "Ring – satu node yang putus akan memutus seluruh cincin jaringan",
+   "D": "Mesh – terlalu banyak jalur",
+   "E": "Tree – tidak dapat diperluas"
+  },
+  "kunci": "B",
+  "pembahasan": "Pada topologi star, semua node terhubung ke perangkat pusat; bila perangkat pusat gagal, seluruh node terputus.",
+  "ref": "Suplemen: topologi jaringan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-017",
+  "topik": "Infrastruktur – Media transmisi",
+  "level": "C2",
+  "soal": "Keunggulan kabel serat optik dibandingkan kabel UTP untuk backbone antargedung adalah ...",
+  "opsi": {
+   "A": "Lebih murah, ringan, dan mudah disambung tanpa alat khusus di lapangan",
+   "B": "Dapat sekaligus dialiri listrik untuk menyalakan perangkat jaringan (PoE)",
+   "C": "Kebal interferensi elektromagnetik, jangkauan jauh, bandwidth besar",
+   "D": "Tidak memerlukan konektor",
+   "E": "Hanya bekerja untuk telepon"
+  },
+  "kunci": "C",
+  "pembahasan": "Serat optik mentransmisikan cahaya sehingga kebal EMI, cocok untuk jarak jauh dan bandwidth tinggi.",
+  "ref": "Suplemen: media transmisi jaringan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-018",
+  "topik": "Infrastruktur – Wi-Fi",
+  "level": "C2",
+  "soal": "Protokol keamanan Wi-Fi yang sudah dianggap tidak aman dan tidak boleh digunakan lagi adalah ...",
+  "opsi": {
+   "A": "WPA3",
+   "B": "WPA2-Enterprise",
+   "C": "WPA2-AES",
+   "D": "WEP",
+   "E": "802.1X"
+  },
+  "kunci": "D",
+  "pembahasan": "WEP memiliki kelemahan kriptografis serius dan dapat dibobol dalam hitungan menit; gunakan WPA2/WPA3.",
+  "ref": "Suplemen: keamanan jaringan nirkabel IEEE 802.11",
+  "suplemen": true
+ },
+ {
+  "id": "INF-019",
+  "topik": "Infrastruktur – Bandwidth",
+  "level": "C3",
+  "soal": "File hasil pengolahan berukuran 100 MB dikirim melalui koneksi dengan throughput efektif 8 Mbps. Perkiraan waktu pengirimannya adalah ...",
+  "opsi": {
+   "A": "12,5 detik",
+   "B": "80 detik",
+   "C": "800 detik",
+   "D": "1.000 detik",
+   "E": "100 detik"
+  },
+  "kunci": "E",
+  "pembahasan": "100 MB × 8 = 800 megabit; 800 Mb ÷ 8 Mbps = 100 detik.",
+  "ref": "Suplemen: perhitungan bandwidth (byte vs bit)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-020",
+  "topik": "Infrastruktur – QoS",
+  "level": "C3",
+  "soal": "Panggilan video konferensi sering putus-putus saat banyak pegawai mengunduh file besar. Solusi jaringan yang paling tepat tanpa menambah bandwidth adalah ...",
+  "opsi": {
+   "A": "Menerapkan QoS untuk memprioritaskan lalu lintas suara/video",
+   "B": "Mengganti semua kabel UTP menjadi kabel koaksial agar lebih stabil",
+   "C": "Mematikan DHCP",
+   "D": "Menambah jumlah VLAN tanpa aturan",
+   "E": "Menonaktifkan firewall"
+  },
+  "kunci": "A",
+  "pembahasan": "QoS memberi prioritas pada lalu lintas sensitif latensi seperti VoIP dan video.",
+  "ref": "Suplemen: Quality of Service",
+  "suplemen": true
+ },
+ {
+  "id": "INF-021",
+  "topik": "Infrastruktur – RAID",
+  "level": "C3",
+  "soal": "Server memakai 2 disk masing-masing 4 TB dengan konfigurasi RAID 1. Kapasitas yang dapat digunakan dan sifatnya adalah ...",
+  "opsi": {
+   "A": "4 TB, data dicerminkan (mirroring)",
+   "B": "8 TB, tanpa redundansi (striping)",
+   "C": "2 TB, parity ganda",
+   "D": "6 TB, striping dengan parity terdistribusi",
+   "E": "8 TB, mirroring"
+  },
+  "kunci": "A",
+  "pembahasan": "RAID 1 mencerminkan data ke dua disk sehingga kapasitas efektif sama dengan satu disk (4 TB).",
+  "ref": "Suplemen: konfigurasi RAID",
+  "suplemen": true
+ },
+ {
+  "id": "INF-022",
+  "topik": "Infrastruktur – RAID",
+  "level": "C4",
+  "soal": "Server memiliki 6 disk masing-masing 4 TB dengan konfigurasi RAID 6. Kapasitas efektif dan jumlah disk yang boleh gagal bersamaan adalah ...",
+  "opsi": {
+   "A": "24 TB; 0 disk",
+   "B": "20 TB; 1 disk",
+   "C": "16 TB; 2 disk",
+   "D": "12 TB; 3 disk",
+   "E": "8 TB; 4 disk"
+  },
+  "kunci": "C",
+  "pembahasan": "RAID 6 memakai dua disk untuk parity: (6 − 2) × 4 TB = 16 TB, tahan kegagalan 2 disk.",
+  "ref": "Suplemen: konfigurasi RAID",
+  "suplemen": true
+ },
+ {
+  "id": "INF-023",
+  "topik": "Infrastruktur – RAID",
+  "level": "C2",
+  "soal": "Konfigurasi RAID yang membagi data ke beberapa disk (striping) untuk kinerja tinggi tetapi tanpa redundansi sama sekali adalah ...",
+  "opsi": {
+   "A": "RAID 1",
+   "B": "RAID 5",
+   "C": "RAID 6",
+   "D": "RAID 0",
+   "E": "RAID 10"
+  },
+  "kunci": "D",
+  "pembahasan": "RAID 0 hanya striping: cepat, tetapi kegagalan satu disk menghilangkan seluruh data.",
+  "ref": "Suplemen: konfigurasi RAID",
+  "suplemen": true
+ },
+ {
+  "id": "INF-024",
+  "topik": "Infrastruktur – Storage",
+  "level": "C3",
+  "soal": "Perbedaan utama NAS dan SAN adalah ...",
+  "opsi": {
+   "A": "NAS hanya untuk backup, sedangkan SAN hanya untuk layanan e-mail",
+   "B": "NAS berbagi file lewat LAN; SAN menyajikan penyimpanan tingkat blok",
+   "C": "NAS selalu lebih cepat dari SAN",
+   "D": "SAN tidak memerlukan jaringan karena disk dipasang langsung di server",
+   "E": "Keduanya sama, hanya berbeda merek"
+  },
+  "kunci": "B",
+  "pembahasan": "NAS berbagi file (NFS/SMB) melalui LAN; SAN menyajikan block storage (iSCSI/Fibre Channel) ke server.",
+  "ref": "Suplemen: arsitektur penyimpanan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-025",
+  "topik": "Infrastruktur – Backup",
+  "level": "C3",
+  "soal": "Aturan backup 3-2-1 yang dianjurkan sebagai praktik terbaik adalah ...",
+  "opsi": {
+   "A": "3 server, 2 jaringan, 1 firewall",
+   "B": "Backup 3 kali sehari, 2 kali seminggu, 1 kali sebulan",
+   "C": "3 administrator, 2 password, 1 kunci",
+   "D": "3 hari retensi, 2 minggu arsip, 1 tahun purging",
+   "E": "3 salinan, 2 jenis media berbeda, 1 salinan di luar lokasi"
+  },
+  "kunci": "E",
+  "pembahasan": "3-2-1: tiga salinan, dua media berbeda, satu offsite, untuk ketahanan terhadap bencana dan ransomware.",
+  "ref": "Suplemen: praktik terbaik backup",
+  "suplemen": true
+ },
+ {
+  "id": "INF-026",
+  "topik": "Infrastruktur – Backup",
+  "level": "C4",
+  "soal": "Backup penuh dilakukan setiap Minggu dan backup incremental setiap hari Senin–Sabtu. Server rusak pada Kamis siang. Untuk memulihkan data sampai Rabu malam, yang perlu direstorasi adalah ...",
+  "opsi": {
+   "A": "Hanya backup penuh Minggu",
+   "B": "Full Minggu, lalu incremental Senin, Selasa, Rabu berurutan",
+   "C": "Backup penuh Minggu ditambah incremental Rabu sebagai salinan terakhir",
+   "D": "Hanya incremental Rabu",
+   "E": "Incremental Senin sampai Sabtu"
+  },
+  "kunci": "B",
+  "pembahasan": "Incremental hanya menyimpan perubahan sejak backup terakhir (apa pun jenisnya), sehingga restorasi butuh full + seluruh incremental berurutan.",
+  "ref": "Suplemen: strategi backup full/incremental/differential",
+  "suplemen": true
+ },
+ {
+  "id": "INF-027",
+  "topik": "Infrastruktur – RPO/RTO",
+  "level": "C2",
+  "soal": "Dalam rencana pemulihan bencana, batas waktu maksimum yang dapat diterima untuk memulihkan layanan setelah gangguan disebut ...",
+  "opsi": {
+   "A": "RTO",
+   "B": "RPO",
+   "C": "MTBF",
+   "D": "SLA",
+   "E": "MTBSI"
+  },
+  "kunci": "A",
+  "pembahasan": "RTO (Recovery Time Objective) = lama maksimum layanan boleh tidak tersedia. RPO = batas data yang boleh hilang.",
+  "ref": "Suplemen: ISO 22301 / perencanaan DRP",
+  "suplemen": true
+ },
+ {
+  "id": "INF-028",
+  "topik": "Infrastruktur – DR site",
+  "level": "C3",
+  "soal": "Lokasi pemulihan bencana yang sudah memiliki perangkat, data tersinkron, dan siap mengambil alih layanan dalam hitungan menit disebut ...",
+  "opsi": {
+   "A": "Cold site",
+   "B": "Warm site",
+   "C": "Hot site",
+   "D": "Mobile site",
+   "E": "Test site"
+  },
+  "kunci": "C",
+  "pembahasan": "Hot site siap pakai dengan data tersinkron; warm site memiliki sebagian perangkat; cold site hanya fasilitas dasar.",
+  "ref": "Suplemen: perencanaan DRP",
+  "suplemen": true
+ },
+ {
+  "id": "INF-029",
+  "topik": "Infrastruktur – Data center",
+  "level": "C3",
+  "soal": "Sebuah data center memiliki total konsumsi daya fasilitas 1.500 kW, dengan 1.000 kW di antaranya dipakai perangkat TI. Nilai PUE (Power Usage Effectiveness) data center tersebut adalah ...",
+  "opsi": {
+   "A": "0,67",
+   "B": "1,0",
+   "C": "2,5",
+   "D": "500",
+   "E": "1,5"
+  },
+  "kunci": "E",
+  "pembahasan": "PUE = total daya fasilitas ÷ daya perangkat TI = 1.500 ÷ 1.000 = 1,5. Makin mendekati 1, makin efisien.",
+  "ref": "Suplemen: metrik efisiensi data center (The Green Grid)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-030",
+  "topik": "Infrastruktur – Data center",
+  "level": "C3",
+  "soal": "Dalam klasifikasi tier data center, tier yang memungkinkan pemeliharaan komponen apa pun tanpa mematikan layanan (concurrently maintainable), tetapi belum sepenuhnya fault tolerant, adalah ...",
+  "opsi": {
+   "A": "Tier I",
+   "B": "Tier II",
+   "C": "Tier IV",
+   "D": "Tier III",
+   "E": "Tier 0"
+  },
+  "kunci": "D",
+  "pembahasan": "Tier III = concurrently maintainable; Tier IV = fault tolerant.",
+  "ref": "Suplemen: klasifikasi tier data center (Uptime Institute / TIA-942)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-031",
+  "topik": "Infrastruktur – Virtualisasi",
+  "level": "C2",
+  "soal": "Hypervisor yang dipasang langsung di atas perangkat keras tanpa sistem operasi host (bare metal) disebut hypervisor ...",
+  "opsi": {
+   "A": "Tipe 2",
+   "B": "Tipe 1",
+   "C": "Container",
+   "D": "Emulator",
+   "E": "Middleware"
+  },
+  "kunci": "B",
+  "pembahasan": "Hypervisor tipe 1 berjalan langsung di perangkat keras; tipe 2 berjalan di atas sistem operasi host.",
+  "ref": "Suplemen: virtualisasi server",
+  "suplemen": true
+ },
+ {
+  "id": "INF-032",
+  "topik": "Infrastruktur – Container",
+  "level": "C3",
+  "soal": "Dibandingkan mesin virtual, container (misalnya Docker) lebih ringan dan cepat dijalankan karena ...",
+  "opsi": {
+   "A": "Setiap container membawa kernel sistem operasi sendiri",
+   "B": "Container tidak memerlukan CPU",
+   "C": "Container berbagi kernel sistem operasi host",
+   "D": "Container hanya dapat berjalan di cloud",
+   "E": "Container tidak menyimpan aplikasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Container berbagi kernel host dan hanya mengemas aplikasi beserta dependensinya, sedangkan VM membawa OS lengkap.",
+  "ref": "Suplemen: virtualisasi & container",
+  "suplemen": true
+ },
+ {
+  "id": "INF-033",
+  "topik": "Infrastruktur – Cloud",
+  "level": "C3",
+  "soal": "Instansi berlangganan layanan e-mail dan dokumen kolaboratif berbasis web; penyedia mengelola seluruh infrastruktur, platform, dan aplikasinya. Model layanan cloud ini adalah ...",
+  "opsi": {
+   "A": "IaaS",
+   "B": "PaaS",
+   "C": "On-premise",
+   "D": "SaaS",
+   "E": "Colocation"
+  },
+  "kunci": "D",
+  "pembahasan": "SaaS menyediakan aplikasi siap pakai; pengguna tidak mengelola infrastruktur maupun platform.",
+  "ref": "Suplemen: NIST SP 800-145",
+  "suplemen": true
+ },
+ {
+  "id": "INF-034",
+  "topik": "Infrastruktur – Cloud",
+  "level": "C2",
+  "soal": "Model penerapan cloud yang menggabungkan infrastruktur on-premise milik instansi dengan layanan cloud publik dan saling terhubung disebut ...",
+  "opsi": {
+   "A": "Private cloud",
+   "B": "Public cloud",
+   "C": "Community cloud",
+   "D": "Edge cloud",
+   "E": "Hybrid cloud"
+  },
+  "kunci": "E",
+  "pembahasan": "Hybrid cloud menggabungkan dua atau lebih model penerapan (mis. private/on-premise dan publik) yang saling terhubung.",
+  "ref": "Suplemen: NIST SP 800-145",
+  "suplemen": true
+ },
+ {
+  "id": "INF-035",
+  "topik": "Infrastruktur – Cloud",
+  "level": "C2",
+  "soal": "Karakteristik cloud computing menurut NIST yang memungkinkan sumber daya ditambah atau dikurangi dengan cepat sesuai beban disebut ...",
+  "opsi": {
+   "A": "Rapid elasticity",
+   "B": "Resource pooling",
+   "C": "Measured service",
+   "D": "Broad network access",
+   "E": "Single tenancy"
+  },
+  "kunci": "A",
+  "pembahasan": "Lima karakteristik NIST: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.",
+  "ref": "Suplemen: NIST SP 800-145",
+  "suplemen": true
+ },
+ {
+  "id": "INF-036",
+  "topik": "Infrastruktur – Skalabilitas",
+  "level": "C3",
+  "soal": "Untuk menghadapi lonjakan akses saat rilis data sensus, tim menambah dua server web baru di belakang load balancer, bukan menambah RAM pada server lama. Pendekatan ini disebut ...",
+  "opsi": {
+   "A": "Vertical scaling (scale up)",
+   "B": "Downgrading",
+   "C": "Purging",
+   "D": "Horizontal scaling (scale out)",
+   "E": "Vertical partitioning database"
+  },
+  "kunci": "D",
+  "pembahasan": "Horizontal scaling menambah jumlah node; vertical scaling menambah kapasitas satu node.",
+  "ref": "Suplemen: skalabilitas sistem",
+  "suplemen": true
+ },
+ {
+  "id": "INF-037",
+  "topik": "Infrastruktur – Firewall",
+  "level": "C3",
+  "soal": "Untuk melindungi aplikasi web dari serangan SQL injection dan cross-site scripting di tingkat aplikasi (HTTP), perangkat yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Packet filtering firewall biasa",
+   "B": "Switch layer 2",
+   "C": "Web Application Firewall (WAF)",
+   "D": "DHCP server",
+   "E": "UPS"
+  },
+  "kunci": "C",
+  "pembahasan": "WAF menginspeksi lalu lintas HTTP/HTTPS dan memblokir pola serangan aplikasi web.",
+  "ref": "Suplemen: OWASP / keamanan aplikasi web",
+  "suplemen": true
+ },
+ {
+  "id": "INF-038",
+  "topik": "Infrastruktur – IDS/IPS",
+  "level": "C2",
+  "soal": "Perbedaan IDS dan IPS adalah ...",
+  "opsi": {
+   "A": "IDS hanya mendeteksi dan memberi peringatan; IPS dapat memblokir",
+   "B": "IDS memblokir serangan secara inline, sedangkan IPS hanya mencatat log",
+   "C": "IDS untuk Wi-Fi, IPS untuk kabel",
+   "D": "IPS hanya bekerja offline",
+   "E": "Keduanya identik"
+  },
+  "kunci": "A",
+  "pembahasan": "IDS (Intrusion Detection System) mendeteksi; IPS (Intrusion Prevention System) ditempatkan inline dan dapat memblokir.",
+  "ref": "Suplemen: NIST SP 800-94",
+  "suplemen": true
+ },
+ {
+  "id": "INF-039",
+  "topik": "Infrastruktur – Kriptografi",
+  "level": "C3",
+  "soal": "Algoritma enkripsi yang menggunakan satu kunci yang sama untuk enkripsi dan dekripsi, misalnya untuk mengenkripsi isi disk server, adalah ...",
+  "opsi": {
+   "A": "RSA",
+   "B": "AES",
+   "C": "SHA-256",
+   "D": "ECDSA",
+   "E": "Diffie-Hellman"
+  },
+  "kunci": "B",
+  "pembahasan": "AES adalah algoritma simetris. RSA/ECDSA asimetris, SHA-256 fungsi hash, Diffie-Hellman pertukaran kunci.",
+  "ref": "Suplemen: kriptografi dasar (FIPS 197)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-040",
+  "topik": "Infrastruktur – Kriptografi",
+  "level": "C3",
+  "soal": "Untuk memastikan file dataset yang diunduh pengguna tidak berubah, BPS menyediakan nilai SHA-256 dari file tersebut. Aspek keamanan yang dijamin adalah ...",
+  "opsi": {
+   "A": "Kerahasiaan",
+   "B": "Ketersediaan",
+   "C": "Anonimitas",
+   "D": "Skalabilitas",
+   "E": "Integritas"
+  },
+  "kunci": "E",
+  "pembahasan": "Fungsi hash menghasilkan sidik jari unik; perubahan sekecil apa pun mengubah nilai hash, sehingga integritas dapat diverifikasi.",
+  "ref": "Suplemen: fungsi hash kriptografis (FIPS 180-4)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-041",
+  "topik": "Infrastruktur – PKI",
+  "level": "C2",
+  "soal": "Pada HTTPS, pihak yang menerbitkan dan menandatangani sertifikat digital server sehingga browser dapat memercayainya adalah ...",
+  "opsi": {
+   "A": "Certificate Authority (CA)",
+   "B": "Registrar nama domain (DNS)",
+   "C": "DHCP server",
+   "D": "Internet service provider",
+   "E": "Load balancer"
+  },
+  "kunci": "A",
+  "pembahasan": "CA menerbitkan sertifikat yang mengikat kunci publik dengan identitas domain dalam kerangka PKI.",
+  "ref": "Suplemen: PKI & TLS",
+  "suplemen": true
+ },
+ {
+  "id": "INF-042",
+  "topik": "Infrastruktur – Autentikasi",
+  "level": "C3",
+  "soal": "Login aplikasi mewajibkan password dan kode OTP dari aplikasi autentikator di ponsel. Penerapan ini termasuk ...",
+  "opsi": {
+   "A": "Single sign-on lintas aplikasi",
+   "B": "Biometrik saja",
+   "C": "Role-based access control",
+   "D": "Captcha",
+   "E": "Multi-factor authentication"
+  },
+  "kunci": "E",
+  "pembahasan": "MFA menggabungkan faktor berbeda: yang diketahui (password) dan yang dimiliki (perangkat penghasil OTP).",
+  "ref": "Suplemen: NIST SP 800-63B",
+  "suplemen": true
+ },
+ {
+  "id": "INF-043",
+  "topik": "Infrastruktur – Rekayasa sosial",
+  "level": "C2",
+  "soal": "Pegawai menerima e-mail yang tampak berasal dari bagian TI dan meminta mengisi password melalui tautan. Serangan ini disebut ...",
+  "opsi": {
+   "A": "DDoS",
+   "B": "Brute force",
+   "C": "Phishing",
+   "D": "Man-in-the-middle",
+   "E": "SQL injection"
+  },
+  "kunci": "C",
+  "pembahasan": "Phishing adalah rekayasa sosial untuk mencuri kredensial melalui pesan palsu.",
+  "ref": "Suplemen: keamanan siber dasar",
+  "suplemen": true
+ },
+ {
+  "id": "INF-044",
+  "topik": "Infrastruktur – Ransomware",
+  "level": "C3",
+  "soal": "Langkah paling efektif agar data tetap dapat dipulihkan setelah serangan ransomware yang mengenkripsi seluruh server adalah ...",
+  "opsi": {
+   "A": "Membayar tebusan agar kunci dekripsi diberikan",
+   "B": "Mematikan monitor server",
+   "C": "Menambah RAM server",
+   "D": "Menyimpan backup offline/immutable terpisah",
+   "E": "Mengganti nama file"
+  },
+  "kunci": "D",
+  "pembahasan": "Backup offline/immutable tidak dapat dienkripsi penyerang sehingga data dapat dipulihkan tanpa membayar tebusan.",
+  "ref": "Suplemen: panduan mitigasi ransomware (BSSN/CISA)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-045",
+  "topik": "Infrastruktur – DDoS",
+  "level": "C3",
+  "soal": "Portal publikasi dibanjiri jutaan permintaan palsu dari ribuan alamat IP sehingga tidak dapat diakses. Mitigasi yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Menambah jumlah akun administrator",
+   "B": "Memakai layanan mitigasi DDoS/CDN dan rate limiting",
+   "C": "Mengubah password database dan seluruh akun administrator",
+   "D": "Menonaktifkan HTTPS",
+   "E": "Menghapus DNS"
+  },
+  "kunci": "B",
+  "pembahasan": "DDoS menyerang ketersediaan; mitigasinya antara lain scrubbing/CDN, rate limiting, dan penyaringan di upstream.",
+  "ref": "Suplemen: keamanan siber dasar",
+  "suplemen": true
+ },
+ {
+  "id": "INF-046",
+  "topik": "Infrastruktur – Prinsip keamanan",
+  "level": "C3",
+  "soal": "Unit TI menerapkan firewall perimeter, segmentasi jaringan, antivirus di endpoint, enkripsi data, dan pelatihan kesadaran pegawai sekaligus. Prinsip keamanan yang diterapkan adalah ...",
+  "opsi": {
+   "A": "Security through obscurity",
+   "B": "Single point of failure",
+   "C": "Fail open",
+   "D": "Open by default",
+   "E": "Defense in depth"
+  },
+  "kunci": "E",
+  "pembahasan": "Defense in depth menerapkan beberapa lapis kontrol sehingga kegagalan satu lapis tidak langsung membuka akses.",
+  "ref": "Suplemen: prinsip desain keamanan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-047",
+  "topik": "Infrastruktur – Kerentanan",
+  "level": "C3",
+  "soal": "Kegiatan menguji keamanan sistem dengan mensimulasikan serangan nyata secara terotorisasi untuk menemukan celah yang dapat dieksploitasi disebut ...",
+  "opsi": {
+   "A": "Vulnerability scanning otomatis",
+   "B": "Load testing",
+   "C": "Patching",
+   "D": "Penetration testing",
+   "E": "Backup testing"
+  },
+  "kunci": "D",
+  "pembahasan": "Penetration test mensimulasikan serangan terotorisasi; vulnerability scanning hanya mendeteksi kerentanan yang dikenal.",
+  "ref": "Suplemen: NIST SP 800-115",
+  "suplemen": true
+ },
+ {
+  "id": "INF-048",
+  "topik": "Infrastruktur – SIEM",
+  "level": "C2",
+  "soal": "Sistem yang mengumpulkan log dari firewall, server, dan aplikasi lalu mengorelasikannya untuk mendeteksi insiden keamanan disebut ...",
+  "opsi": {
+   "A": "CMDB",
+   "B": "DHCP",
+   "C": "SIEM",
+   "D": "CDN",
+   "E": "ERP"
+  },
+  "kunci": "C",
+  "pembahasan": "SIEM (Security Information and Event Management) mengagregasi dan mengorelasikan log keamanan.",
+  "ref": "Suplemen: operasi keamanan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-049",
+  "topik": "Infrastruktur – Zero trust",
+  "level": "C3",
+  "soal": "Prinsip arsitektur keamanan yang tidak otomatis memercayai pengguna atau perangkat meskipun berada di dalam jaringan kantor, sehingga setiap akses harus diverifikasi, disebut ...",
+  "opsi": {
+   "A": "Perimeter security",
+   "B": "Zero trust",
+   "C": "Trust but verify once",
+   "D": "Open network",
+   "E": "DMZ"
+  },
+  "kunci": "B",
+  "pembahasan": "Zero trust: never trust, always verify; setiap permintaan akses diautentikasi dan diotorisasi.",
+  "ref": "Suplemen: NIST SP 800-207",
+  "suplemen": true
+ },
+ {
+  "id": "INF-050",
+  "topik": "Infrastruktur – VPN",
+  "level": "C2",
+  "soal": "Teknologi yang membuat terowongan terenkripsi melalui internet agar pegawai yang bekerja dari rumah dapat mengakses jaringan internal kantor dengan aman adalah ...",
+  "opsi": {
+   "A": "VPN",
+   "B": "VLAN",
+   "C": "NAT",
+   "D": "CDN",
+   "E": "Proxy cache"
+  },
+  "kunci": "A",
+  "pembahasan": "VPN (mis. IPsec atau SSL/TLS VPN) membentuk tunnel terenkripsi melalui jaringan publik.",
+  "ref": "Suplemen: keamanan jaringan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-051",
+  "topik": "Infrastruktur – Reverse proxy",
+  "level": "C3",
+  "soal": "Server yang menerima permintaan dari internet lalu meneruskannya ke beberapa server aplikasi internal, sekaligus menyembunyikan alamat server internal dan menangani terminasi TLS, disebut ...",
+  "opsi": {
+   "A": "Forward proxy",
+   "B": "DHCP relay",
+   "C": "Reverse proxy",
+   "D": "Switch",
+   "E": "DNS sekunder"
+  },
+  "kunci": "C",
+  "pembahasan": "Reverse proxy berada di depan server aplikasi; forward proxy mewakili klien internal saat mengakses internet.",
+  "ref": "Suplemen: arsitektur aplikasi web",
+  "suplemen": true
+ },
+ {
+  "id": "INF-052",
+  "topik": "Infrastruktur – CDN",
+  "level": "C3",
+  "soal": "Pengguna di Aceh dan Papua mengeluhkan lambatnya pengunduhan file infografis dari server di Jakarta. Solusi yang tepat untuk konten statis tersebut adalah ...",
+  "opsi": {
+   "A": "Mengganti konfigurasi server menjadi RAID 0 agar baca lebih cepat",
+   "B": "Memakai CDN agar konten disajikan dari lokasi terdekat",
+   "C": "Mematikan cache browser",
+   "D": "Menambah kolom tabel database",
+   "E": "Memakai hub"
+  },
+  "kunci": "B",
+  "pembahasan": "CDN menempatkan cache konten di banyak titik sehingga latensi berkurang.",
+  "ref": "Suplemen: arsitektur distribusi konten",
+  "suplemen": true
+ },
+ {
+  "id": "INF-053",
+  "topik": "Infrastruktur – Ketersediaan",
+  "level": "C4",
+  "soal": "SLA menetapkan ketersediaan 99,9% per tahun (365 hari). Batas maksimum downtime per tahun yang masih memenuhi SLA kira-kira adalah ...",
+  "opsi": {
+   "A": "8,76 jam",
+   "B": "52,6 menit",
+   "C": "3,65 hari",
+   "D": "87,6 jam",
+   "E": "36,5 jam"
+  },
+  "kunci": "A",
+  "pembahasan": "0,1% × 8.760 jam = 8,76 jam per tahun.",
+  "ref": "Suplemen: perhitungan ketersediaan",
+  "suplemen": true
+ },
+ {
+  "id": "INF-054",
+  "topik": "Infrastruktur – Linux",
+  "level": "C3",
+  "soal": "Pada Linux, perintah chmod 640 laporan.csv memberikan izin ...",
+  "opsi": {
+   "A": "Pemilik baca-tulis-eksekusi, grup baca, lainnya baca",
+   "B": "Semua pengguna baca-tulis",
+   "C": "Pemilik baca, grup tulis, lainnya eksekusi",
+   "D": "Pemilik baca-tulis, grup baca, lainnya tanpa akses",
+   "E": "Pemilik tanpa akses, grup baca-tulis, lainnya baca"
+  },
+  "kunci": "D",
+  "pembahasan": "6 = rw- (pemilik), 4 = r-- (grup), 0 = --- (lainnya).",
+  "ref": "Suplemen: administrasi sistem Linux",
+  "suplemen": true
+ },
+ {
+  "id": "INF-055",
+  "topik": "Infrastruktur – SSH",
+  "level": "C3",
+  "soal": "Untuk meningkatkan keamanan akses SSH ke server, praktik yang dianjurkan adalah ...",
+  "opsi": {
+   "A": "Mengizinkan login root dengan password sederhana",
+   "B": "Membuka port SSH untuk semua alamat agar mudah diakses dari mana pun",
+   "C": "Menyimpan private key di folder publik",
+   "D": "Memakai Telnet sebagai pengganti SSH",
+   "E": "Memakai kunci publik dan menonaktifkan login root langsung"
+  },
+  "kunci": "E",
+  "pembahasan": "Autentikasi kunci publik lebih kuat dari password; login root langsung sebaiknya dinonaktifkan.",
+  "ref": "Suplemen: hardening server Linux",
+  "suplemen": true
+ },
+ {
+  "id": "INF-056",
+  "topik": "Infrastruktur – IaC",
+  "level": "C3",
+  "soal": "Tim mendefinisikan konfigurasi puluhan server dalam berkas kode yang disimpan di repositori Git dan dijalankan otomatis dengan Ansible agar konfigurasinya konsisten dan dapat diulang. Praktik ini disebut ...",
+  "opsi": {
+   "A": "Infrastructure as Code",
+   "B": "Configuration drift manual",
+   "C": "Manual provisioning",
+   "D": "Cold standby",
+   "E": "Data purging"
+  },
+  "kunci": "A",
+  "pembahasan": "Infrastructure as Code mengelola infrastruktur melalui kode yang terversi dan dapat dieksekusi ulang.",
+  "ref": "Suplemen: DevOps & otomasi infrastruktur",
+  "suplemen": true
+ },
+ {
+  "id": "INF-057",
+  "topik": "Infrastruktur – HTTP",
+  "level": "C2",
+  "soal": "Kode status HTTP yang menandakan server sedang tidak dapat melayani permintaan, misalnya karena kelebihan beban atau pemeliharaan, adalah ...",
+  "opsi": {
+   "A": "200",
+   "B": "301",
+   "C": "404",
+   "D": "503",
+   "E": "500"
+  },
+  "kunci": "D",
+  "pembahasan": "503 Service Unavailable. 404 = tidak ditemukan; 500 = kesalahan internal server; 301 = dipindahkan permanen.",
+  "ref": "Suplemen: RFC 9110 (HTTP semantics)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-058",
+  "topik": "Infrastruktur – E-mail",
+  "level": "C2",
+  "soal": "Protokol yang menyinkronkan e-mail di server dengan banyak perangkat sekaligus (laptop dan ponsel) sehingga status pesan sama di semua perangkat adalah ...",
+  "opsi": {
+   "A": "POP3",
+   "B": "IMAP",
+   "C": "SMTP",
+   "D": "SNMP",
+   "E": "FTP"
+  },
+  "kunci": "B",
+  "pembahasan": "IMAP menyimpan dan menyinkronkan e-mail di server; POP3 umumnya mengunduh ke satu perangkat; SMTP untuk mengirim.",
+  "ref": "Suplemen: protokol e-mail",
+  "suplemen": true
+ },
+ {
+  "id": "INF-059",
+  "topik": "Infrastruktur – NTP",
+  "level": "C3",
+  "soal": "Saat investigasi insiden, urutan kejadian di log firewall dan log server tidak cocok karena jam kedua perangkat berbeda beberapa menit. Langkah pencegahannya adalah ...",
+  "opsi": {
+   "A": "Menghapus log lama agar tidak membingungkan analisis",
+   "B": "Mematikan firewall",
+   "C": "Sinkronisasi waktu semua perangkat dengan NTP",
+   "D": "Mengganti format log menjadi PDF",
+   "E": "Menambah kapasitas disk"
+  },
+  "kunci": "C",
+  "pembahasan": "NTP menyinkronkan waktu agar log antarperangkat dapat dikorelasikan; ini juga disebut dalam domain audit keamanan repositori.",
+  "ref": "Suplemen: RFC 5905 (NTP)",
+  "suplemen": true
+ },
+ {
+  "id": "INF-060",
+  "topik": "Infrastruktur – Load balancing",
+  "level": "C2",
+  "soal": "Algoritma load balancing yang membagikan permintaan ke server secara bergiliran satu per satu disebut ...",
+  "opsi": {
+   "A": "Least connections",
+   "B": "IP hash",
+   "C": "Weighted response",
+   "D": "Failover",
+   "E": "Round robin"
+  },
+  "kunci": "E",
+  "pembahasan": "Round robin membagi permintaan bergiliran; least connections memilih server dengan koneksi aktif paling sedikit.",
+  "ref": "Suplemen: load balancing",
+  "suplemen": true
+ },
+ {
+  "id": "INF-061",
+  "topik": "Infrastruktur – Clustering",
+  "level": "C3",
+  "soal": "Dua server database dikonfigurasi sehingga satu server melayani seluruh permintaan, sedangkan server lainnya siaga dan baru mengambil alih bila server utama gagal. Konfigurasi ini disebut ...",
+  "opsi": {
+   "A": "Active-active cluster",
+   "B": "Active-passive (failover) cluster",
+   "C": "Active-active load sharing cluster",
+   "D": "RAID 0",
+   "E": "Sharding"
+  },
+  "kunci": "B",
+  "pembahasan": "Active-passive: node siaga mengambil alih saat node aktif gagal. Active-active: kedua node melayani bersamaan.",
+  "ref": "Suplemen: high availability",
+  "suplemen": true
+ },
+ {
+  "id": "INF-062",
+  "topik": "Infrastruktur – Edge computing",
+  "level": "C3",
+  "soal": "Pemrosesan data dilakukan di perangkat atau server yang dekat dengan sumber data (misalnya di kantor kabupaten) untuk mengurangi latensi dan kebutuhan bandwidth ke pusat. Konsep ini disebut ...",
+  "opsi": {
+   "A": "Edge computing",
+   "B": "Mainframe computing",
+   "C": "Cold storage",
+   "D": "Batch purging",
+   "E": "Thin client"
+  },
+  "kunci": "A",
+  "pembahasan": "Edge computing memindahkan komputasi mendekati sumber data.",
+  "ref": "Suplemen: tren infrastruktur TI",
+  "suplemen": true
+ },
+ {
+  "id": "INF-063",
+  "topik": "Infrastruktur – SPBE",
+  "level": "C3",
+  "soal": "Menurut Perpres No. 95 Tahun 2018 tentang SPBE, infrastruktur SPBE nasional terdiri atas Pusat Data Nasional, Sistem Penghubung Layanan, dan ...",
+  "opsi": {
+   "A": "Satu Data Indonesia",
+   "B": "Aplikasi Umum Berbagi Pakai",
+   "C": "Arsitektur SPBE Instansi",
+   "D": "Portal Pelayanan Publik",
+   "E": "Jaringan Intra Pemerintah"
+  },
+  "kunci": "E",
+  "pembahasan": "Infrastruktur SPBE nasional: Pusat Data Nasional, Jaringan Intra Pemerintah, dan Sistem Penghubung Layanan Pemerintah.",
+  "ref": "Suplemen: Perpres 95/2018 tentang SPBE",
+  "suplemen": true
+ },
+ {
+  "id": "INF-064",
+  "topik": "Infrastruktur – Keamanan siber nasional",
+  "level": "C2",
+  "soal": "Lembaga pemerintah yang bertugas melaksanakan keamanan siber nasional dan menjadi rujukan standar keamanan SPBE di Indonesia adalah ...",
+  "opsi": {
+   "A": "BPS",
+   "B": "BKN",
+   "C": "BSSN",
+   "D": "LKPP",
+   "E": "BMKG"
+  },
+  "kunci": "C",
+  "pembahasan": "BSSN (Badan Siber dan Sandi Negara) melaksanakan keamanan siber dan persandian.",
+  "ref": "Suplemen: Perpres 28/2021 tentang BSSN",
+  "suplemen": true
+ },
+ {
+  "id": "INF-065",
+  "topik": "Infrastruktur – Patch",
+  "level": "C3",
+  "soal": "Vendor merilis pembaruan keamanan kritis untuk sistem operasi server produksi. Langkah pengelolaan patch yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Langsung memasang di semua server produksi pada jam sibuk tanpa pengujian",
+   "B": "Mengabaikan patch karena server masih berjalan normal",
+   "C": "Menunggu sampai terjadi serangan",
+   "D": "Uji di staging, jadwalkan pemeliharaan, siapkan rollback, lalu terapkan",
+   "E": "Mematikan server secara permanen"
+  },
+  "kunci": "D",
+  "pembahasan": "Patch management yang baik: uji di staging, jadwalkan jendela pemeliharaan melalui manajemen perubahan, siapkan rollback.",
+  "ref": "Suplemen: NIST SP 800-40",
+  "suplemen": true
+ }
+]

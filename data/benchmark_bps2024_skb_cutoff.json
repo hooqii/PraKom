@@ -1,0 +1,944 @@
+{
+ "source_url": "https://casn.bps.go.id/assets/docs/cpns/Lampiran-1-Ringkasan-Hasil-Integrasi-Nilai-SKD-dan-SKB-CPNS-BPS-TA-2024.pdf",
+ "source_sha256": "bd380c0017d7e0adebb52ad675e7231606405e57f456236d575521d761d73192",
+ "retrieved_at": "2026-12-06T12:02:00Z",
+ "data_status": "verified_official",
+ "confidence_level": "medium",
+ "metric": "SKD terendah di antara peserta SKB per formasi (proxy 'cutoff masuk SKB')",
+ "caveats": [
+  "Formasi BPS 2024 bukan Prakom/Statistisi (Penyuluh Hukum, Arsiparis, Pranata SDM, dll.) dan berukuran 1-8 kursi.",
+  "Sebagian peserta 2024 boleh memakai nilai SKD 2023 (KepmenPANRB 344/2024).",
+  "Parsing teks PDF: 210 peserta di 115 formasi terbaca; tidak semua baris tertangkap.",
+  "Nama dan nomor peserta tidak disimpan."
+ ],
+ "summary": {
+  "n_formasi": 115,
+  "median": 374,
+  "p25": 357,
+  "p75": 394,
+  "min": 295,
+  "max": 427
+ },
+ "per_formasi": [
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI ACEH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 399,
+   "skd_max": 399
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI SUMATERA UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 355,
+   "skd_max": 355
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI SUMATERA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 372,
+   "skd_max": 372
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI RIAU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 381,
+   "skd_max": 381
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI JAMBI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 398,
+   "skd_max": 398
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI GORONTALO | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 370,
+   "skd_max": 370
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI MALUKU UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 352,
+   "skd_max": 352
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI MALUKU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 336,
+   "skd_max": 336
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI SULAWESI BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 392,
+   "skd_max": 392
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI BALI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 379,
+   "skd_max": 379
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI NUSA TENGGARA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 403,
+   "skd_max": 403
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI NUSA TENGGARA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 338,
+   "skd_max": 338
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI PAPUA | BAGIAN UMUM",
+   "jenis_formasi": "PUTRA/PUTRI PAPUA DAN PAPUA BARAT",
+   "n_skb_parsed": 1,
+   "skd_min": 309,
+   "skd_max": 309
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI JAWA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 373,
+   "skd_max": 373
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI JAWA TENGAH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 349,
+   "skd_max": 349
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI KALIMANTAN SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 377,
+   "skd_max": 377
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI BENGKULU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 360,
+   "skd_max": 360
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI LAMPUNG | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 381,
+   "skd_max": 381
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI D I YOGYAKARTA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 359,
+   "skd_max": 359
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI JAWA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 385,
+   "skd_max": 385
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI SULAWESI TENGGARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 398,
+   "skd_max": 398
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "BPS PROVINSI SULAWESI SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 365,
+   "skd_max": 365
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 352,
+   "skd_max": 392
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "LULUSAN TERBAIK",
+   "n_skb_parsed": 1,
+   "skd_min": 371,
+   "skd_max": 371
+  },
+  {
+   "jabatan": "PENYULUH HUKUM AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "PUTRA/PUTRI KALIMANTAN",
+   "n_skb_parsed": 1,
+   "skd_min": 389,
+   "skd_max": 389
+  },
+  {
+   "jabatan": "ANALIS HUKUM AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 8,
+   "skd_min": 365,
+   "skd_max": 457
+  },
+  {
+   "jabatan": "ANALIS HUKUM AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "LULUSAN TERBAIK",
+   "n_skb_parsed": 1,
+   "skd_min": 366,
+   "skd_max": 366
+  },
+  {
+   "jabatan": "ANALIS HUKUM AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "PUTRA/PUTRI KALIMANTAN",
+   "n_skb_parsed": 1,
+   "skd_min": 363,
+   "skd_max": 363
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI ACEH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 367,
+   "skd_max": 368
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI SUMATERA UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 399,
+   "skd_max": 415
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI SUMATERA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 363,
+   "skd_max": 401
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI JAMBI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 361,
+   "skd_max": 361
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI SUMATERA SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 388,
+   "skd_max": 408
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI MALUKU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 400,
+   "skd_max": 400
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI BANTEN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 337,
+   "skd_max": 371
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI BALI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 374,
+   "skd_max": 418
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI NUSA TENGGARA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 372,
+   "skd_max": 385
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI NUSA TENGGARA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 391,
+   "skd_max": 391
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI DKI JAKARTA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 377,
+   "skd_max": 386
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI JAWA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 399,
+   "skd_max": 399
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI JAWA TENGAH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 375,
+   "skd_max": 417
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 336,
+   "skd_max": 459
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 347,
+   "skd_max": 403
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 368,
+   "skd_max": 440
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI BENGKULU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 367,
+   "skd_max": 367
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI LAMPUNG | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 377,
+   "skd_max": 420
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI JAWA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 393,
+   "skd_max": 433
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI SULAWESI TENGGARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 329,
+   "skd_max": 329
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI SULAWESI SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 339,
+   "skd_max": 388
+  },
+  {
+   "jabatan": "PRANATA SUMBER DAYA MANUSIA APARATUR TERAMPIL",
+   "unit": "BPS PROVINSI SULAWESI UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 407,
+   "skd_max": 428
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI ACEH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 338,
+   "skd_max": 338
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI SUMATERA UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 364,
+   "skd_max": 364
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI SUMATERA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 402,
+   "skd_max": 402
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI RIAU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 377,
+   "skd_max": 377
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI JAMBI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 387,
+   "skd_max": 387
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI SUMATERA SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 371,
+   "skd_max": 371
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI KEPULAUAN RIAU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 365,
+   "skd_max": 365
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI GORONTALO | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 357,
+   "skd_max": 357
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI SULAWESI BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 394,
+   "skd_max": 394
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI BANTEN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 331,
+   "skd_max": 331
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI BALI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 334,
+   "skd_max": 334
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI NUSA TENGGARA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 372,
+   "skd_max": 372
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI NUSA TENGGARA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 364,
+   "skd_max": 364
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI DKI JAKARTA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 415,
+   "skd_max": 415
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI JAWA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 374,
+   "skd_max": 374
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI JAWA TENGAH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 407,
+   "skd_max": 407
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 402,
+   "skd_max": 402
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN TENGAH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 386,
+   "skd_max": 386
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 343,
+   "skd_max": 343
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI LAMPUNG | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 388,
+   "skd_max": 388
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI D I YOGYAKARTA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 408,
+   "skd_max": 408
+  },
+  {
+   "jabatan": "ARSIPARIS TERAMPIL",
+   "unit": "BPS PROVINSI JAWA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 364,
+   "skd_max": 371
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI ACEH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 351,
+   "skd_max": 410
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI KEPULAUAN RIAU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 382,
+   "skd_max": 433
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI MALUKU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 358,
+   "skd_max": 436
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI BALI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 405,
+   "skd_max": 414
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI NUSA TENGGARA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 412,
+   "skd_max": 412
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI KALIMANTAN BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 367,
+   "skd_max": 396
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI KALIMANTAN SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 370,
+   "skd_max": 372
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI SULAWESI TENGGARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 366,
+   "skd_max": 431
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI SULAWESI TENGAH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 373,
+   "skd_max": 373
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI SULAWESI UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 316,
+   "skd_max": 396
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "BPS PROVINSI PAPUA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "PUTRA/PUTRI PAPUA DAN PAPUA BARAT",
+   "n_skb_parsed": 1,
+   "skd_min": 388,
+   "skd_max": 388
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 8,
+   "skd_min": 407,
+   "skd_max": 466
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "PENYANDANG DISABILITAS",
+   "n_skb_parsed": 3,
+   "skd_min": 340,
+   "skd_max": 354
+  },
+  {
+   "jabatan": "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO HUBUNGAN MASYARAKAT DAN HUKUM",
+   "jenis_formasi": "PUTRA/PUTRI KALIMANTAN",
+   "n_skb_parsed": 1,
+   "skd_min": 408,
+   "skd_max": 408
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI SUMATERA UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 336,
+   "skd_max": 368
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI MALUKU UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 383,
+   "skd_max": 383
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI BALI | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 396,
+   "skd_max": 396
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI DKI JAKARTA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 384,
+   "skd_max": 384
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 378,
+   "skd_max": 400
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 380,
+   "skd_max": 380
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI SULAWESI SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 375,
+   "skd_max": 375
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI SULAWESI TENGAH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 343,
+   "skd_max": 343
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI SULAWESI UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 377,
+   "skd_max": 377
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "BPS PROVINSI KALIMANTAN UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 348,
+   "skd_max": 348
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "SEKRETARIAT UTAMA | BIRO KEUANGAN",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 335,
+   "skd_max": 412
+  },
+  {
+   "jabatan": "PRANATA KEUANGAN APBN TERAMPIL",
+   "unit": "SEKRETARIAT UTAMA | BIRO KEUANGAN",
+   "jenis_formasi": "PENYANDANG DISABILITAS",
+   "n_skb_parsed": 2,
+   "skd_min": 355,
+   "skd_max": 405
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI SUMATERA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 400,
+   "skd_max": 411
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI RIAU | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 402,
+   "skd_max": 415
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI SUMATERA SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 419,
+   "skd_max": 429
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI GORONTALO | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 394,
+   "skd_max": 428
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI NUSA TENGGARA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 390,
+   "skd_max": 390
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI PAPUA | BAGIAN UMUM",
+   "jenis_formasi": "PUTRA/PUTRI PAPUA DAN PAPUA BARAT",
+   "n_skb_parsed": 1,
+   "skd_min": 395,
+   "skd_max": 395
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI JAWA BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 409,
+   "skd_max": 440
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI KALIMANTAN BARAT | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 357,
+   "skd_max": 386
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI KALIMANTAN TENGAH | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 395,
+   "skd_max": 410
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI KALIMANTAN SELATAN | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 2,
+   "skd_min": 387,
+   "skd_max": 427
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI KALIMANTAN TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 1,
+   "skd_min": 427,
+   "skd_max": 427
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO SUMBER DAYA MANUSIA",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 4,
+   "skd_min": 408,
+   "skd_max": 429
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO SUMBER DAYA MANUSIA",
+   "jenis_formasi": "PENYANDANG DISABILITAS",
+   "n_skb_parsed": 2,
+   "skd_min": 295,
+   "skd_max": 391
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO SUMBER DAYA MANUSIA",
+   "jenis_formasi": "LULUSAN TERBAIK",
+   "n_skb_parsed": 7,
+   "skd_min": 374,
+   "skd_max": 415
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "SEKRETARIAT UTAMA | BIRO SUMBER DAYA MANUSIA",
+   "jenis_formasi": "PUTRA/PUTRI KALIMANTAN",
+   "n_skb_parsed": 3,
+   "skd_min": 329,
+   "skd_max": 392
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI JAWA TIMUR | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 418,
+   "skd_max": 433
+  },
+  {
+   "jabatan": "ASESOR SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA",
+   "unit": "BPS PROVINSI SULAWESI UTARA | BAGIAN UMUM",
+   "jenis_formasi": "UMUM",
+   "n_skb_parsed": 3,
+   "skd_min": 354,
+   "skd_max": 402
+  }
+ ]
+}

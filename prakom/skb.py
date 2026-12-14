@@ -1,0 +1,356 @@
+"""Bank soal, materi belajar, penyimpanan hasil tryout, dan server lokal untuk SKB Prakom BPS."""
+import html
+import json
+import re
+import uuid
+from datetime import datetime, timezone
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+from . import db
+from .config import DATA, OUT, PERSONAL
+
+SKB = DATA / "skb"
+
+# Blueprint per paket (ASUMSI distribusi; total 100 soal mengikuti format SKB CAT yang dikutip pihak ketiga).
+# Disusun mengikuti 6 materi pokok SKB Prakom 2024 (Surat MenPANRB B/5457/M.SM.01.00/2024, dikutip pihak ketiga) yang
+# dipetakan ke 3 bidang uraian tugas resmi di SSCASN 2026: Tata Kelola & Tata Laksana TI (IE, ML, PD, MR),
+# Infrastruktur TI (INF), Sistem Informasi & Multimedia (SIM). Bobot dibuat hampir rata: 17/17/17/17/16/16.
+N_PAKET = 5
+MODULES = [
+    {"key": "IE", "files": ["01-it-enterprise"], "nama": "IT Enterprise", "blueprint": 17, "sumber": "modul",
+     "bidang": "Tata Kelola & Tata Laksana TI"},
+    {"key": "ML", "files": ["02-manajemen-layanan-ti"], "nama": "Manajemen Layanan TI", "blueprint": 17, "sumber": "modul",
+     "bidang": "Tata Kelola & Tata Laksana TI"},
+    {"key": "PD", "files": ["03-pengelolaan-data"], "nama": "Pengelolaan Data", "blueprint": 17, "sumber": "modul",
+     "bidang": "Tata Kelola & Tata Laksana TI"},
+    {"key": "MR", "files": ["04-manajemen-risiko-ti"], "nama": "Manajemen Risiko TI", "blueprint": 17, "sumber": "modul",
+     "bidang": "Tata Kelola & Tata Laksana TI"},
+    {"key": "INF", "files": ["05-suplemen-infra-si:Infrastruktur", "06-infrastruktur-ti"], "nama": "Infrastruktur TI (suplemen)",
+     "blueprint": 16, "sumber": "suplemen", "bidang": "Infrastruktur TI"},
+    {"key": "SIM", "files": ["05-suplemen-infra-si:!Infrastruktur", "07-si-multimedia"],
+     "nama": "Sistem Informasi & Multimedia (suplemen)", "blueprint": 16, "sumber": "suplemen",
+     "bidang": "Sistem Informasi & Multimedia"},
+]
+RULES = {
+    "n_soal": 100, "durasi_menit": 90, "benar": 5, "salah": 0, "kosong": 0, "skor_maks": 500,
+    "status": "Format 100 soal/90 menit/+5 benar/0 salah-kosong dikutip situs pihak ketiga dari KepmenPANRB 674/2026 "
+              "dan belum diverifikasi ke dokumen primer. Yang resmi (Pengumuman BPS B-2/02000/KP.100/2026): SKB dengan "
+              "CAT BKN berbobot 60%, peserta SKB maks. 3× kebutuhan, pelaksanaan 30 Mar–6 Apr 2027.",
+    "konversi": "Nilai SKB skala 100 = skor/5. Nilai akhir = (SKD/550×100)×40% + (SKB skala 100)×60% "
+                "(pola integrasi BPS 2024: skor SKD ÷ 5,5 × 40% + nilai SKB × 60%).",
+}
+
+OFFICIAL = [
+    ("Formasi", "Pranata Komputer Ahli Pertama, BPS, lokasi Provinsi Aceh — 11 umum + 1 disabilitas", "API SSCASN, 6 Des 2026"),
+    ("Uraian tugas (SSCASN)", "Melaksanakan kegiatan Tata Kelola dan Tata Laksana TI, Infrastruktur TI, serta Sistem "
+                              "Informasi dan Multimedia untuk menjamin terlaksananya proses bisnis instansi", "API SSCASN, field jobdesc"),
+    ("Metode SKB", "SKB dengan CAT BKN, bobot 60% nilai akhir (SKD 40%)", "Pengumuman BPS B-2/02000/KP.100/2026"),
+    ("Peserta SKB", "Paling banyak 3× kebutuhan berdasarkan peringkat SKD yang memenuhi nilai ambang batas → 33 kursi umum",
+     "Pengumuman BPS B-2/02000/KP.100/2026"),
+    ("Jadwal", "Hasil SKD 1–7 Mar 2027 · SKB CAT 30 Mar–6 Apr 2027 · hasil akhir 15–20 Apr 2027",
+     "Pengumuman BPS B-2/02000/KP.100/2026, Tabel 4"),
+]
+UNVERIFIED = [
+    ("SKD 2026 (pembanding)", "110 soal, 100 menit, maks. 550; ambang batas umum TWK 65 · TIU 80 · TKP 166",
+     "Media nasional (CNBC Indonesia, Bisnis.com, Nov 2026) mengutip KepmenPANRB 674/2026"),
+    ("Jumlah soal & durasi", "100 soal, 90 menit (80 soal bila materi dominan hitungan)", "formasi-cpns.web.id, mengutip KepmenPANRB 674/2026"),
+    ("Penilaian", "Benar +5, salah/kosong 0 → maks. 500", "formasi-cpns.web.id"),
+    ("Materi pokok (acuan 2024)", "IT Enterprise, Manajemen Layanan TI, Pengelolaan Data, Manajemen Risiko TI, Infrastruktur TI, "
+                                  "Sistem Informasi & Multimedia", "rekrutmencpns.id, mengutip Surat MenPANRB B/5457/M.SM.01.00/2024; "
+                                  "PDF resmi di bkn.go.id kini 404 (dicek 6 Des 2026). Materi pokok 2026 belum terbit."),
+    ("Blueprint paket tryout", "17 IE · 17 ML · 17 PD · 17 MR · 16 Infrastruktur TI · 16 SI & Multimedia per paket",
+     "Asumsi sistem ini: 6 materi pokok dibobot hampir rata, dipetakan ke 3 bidang uraian tugas SSCASN"),
+]
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS skb_attempts (
+    id TEXT PRIMARY KEY, mode TEXT NOT NULL, started_at TEXT, finished_at TEXT NOT NULL,
+    n_soal INTEGER, durasi_detik INTEGER, benar INTEGER, salah INTEGER, kosong INTEGER,
+    skor INTEGER, skor_maks INTEGER, nilai_100 REAL,
+    per_modul_json TEXT, salah_ids_json TEXT, saved_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS skd_scores (
+    id TEXT PRIMARY KEY, tanggal TEXT NOT NULL, twk INTEGER, tiu INTEGER, tkp INTEGER, total INTEGER NOT NULL,
+    sumber TEXT, saved_at TEXT NOT NULL
+);
+"""
+
+
+def connect():
+    con = db.connect()
+    con.executescript(SCHEMA)
+    cols = {r[1] for r in con.execute("PRAGMA table_info(skb_attempts)")}
+    if "paket" not in cols:
+        con.execute("ALTER TABLE skb_attempts ADD COLUMN paket INTEGER")
+        con.commit()
+    return con
+
+
+# ---------------------------------------------------------------- bank & materi
+def load_bank():
+    out = []
+    for m in MODULES:
+        for spec in m["files"]:
+            fname, _, flt = spec.partition(":")
+            path = SKB / "soal" / (fname + ".json")
+            if not path.exists():
+                continue
+            for q in json.loads(path.read_text(encoding="utf-8")):
+                if flt and (q["topik"].startswith(flt.lstrip("!")) == flt.startswith("!")):
+                    continue
+                out.append(dict(q, modul=m["key"]))
+    return out
+
+
+def load_paket():
+    """{'1': [id,...], ...} — komposisi paket tetap (dibuat sekali oleh data/skb/tools/build_paket.py)."""
+    p = SKB / "paket.json"
+    return json.loads(p.read_text(encoding="utf-8"))["paket"] if p.exists() else {}
+
+
+def validate_bank(bank):
+    errs, ids = [], set()
+    for q in bank:
+        if q["id"] in ids:
+            errs.append("duplikat id %s" % q["id"])
+        ids.add(q["id"])
+        if set(q["opsi"]) != set("ABCDE") or q["kunci"] not in q["opsi"]:
+            errs.append("opsi/kunci tidak valid %s" % q["id"])
+        if len(set(q["opsi"].values())) != 5:
+            errs.append("opsi duplikat %s" % q["id"])
+    per = {m["key"]: sum(1 for q in bank if q["modul"] == m["key"]) for m in MODULES}
+    for m in MODULES:
+        if per[m["key"]] < m["blueprint"] * N_PAKET:
+            errs.append("bank %s (%d) < %d paket × blueprint %d" % (m["key"], per[m["key"]], N_PAKET, m["blueprint"]))
+    paket, byid, used = load_paket(), {q["id"]: q for q in bank}, set()
+    if len(paket) != N_PAKET:
+        errs.append("paket.json berisi %d paket, seharusnya %d" % (len(paket), N_PAKET))
+    for k, ids in paket.items():
+        if len(ids) != len(set(ids)):
+            errs.append("paket %s punya soal ganda" % k)
+        if used & set(ids):
+            errs.append("paket %s berbagi soal dengan paket lain: %s" % (k, sorted(used & set(ids))[:5]))
+        used |= set(ids)
+        missing = [i for i in ids if i not in byid]
+        if missing:
+            errs.append("paket %s merujuk soal yang tidak ada: %s" % (k, missing[:5]))
+            continue
+        for m in MODULES:
+            c = sum(1 for i in ids if byid[i]["modul"] == m["key"])
+            if c != m["blueprint"]:
+                errs.append("paket %s modul %s: %d soal, blueprint %d" % (k, m["key"], c, m["blueprint"]))
+    return errs, per
+
+
+_INLINE = [(re.compile(r"\*\*(.+?)\*\*"), r"<b>\1</b>"), (re.compile(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?!\w)"), r"<i>\1</i>"),
+           (re.compile(r"`([^`]+)`"), r"<code>\1</code>")]
+
+
+def _inline(s):
+    s = html.escape(s, quote=False)
+    for rx, rep in _INLINE:
+        s = rx.sub(rep, s)
+    return s
+
+
+def md_to_html(md):
+    """Konverter Markdown minimal: heading, paragraf, list (1 tingkat nested), tabel, inline bold/italic/code."""
+    lines, out, i = md.splitlines(), [], 0
+    while i < len(lines):
+        ln = lines[i]
+        if not ln.strip():
+            i += 1
+            continue
+        m = re.match(r"^(#{1,3}) (.*)", ln)
+        if m:
+            lvl = max(2, len(m.group(1)))  # ## -> h2, ### -> h3 (h1 = judul halaman)
+            text = m.group(2)
+            anchor = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+            out.append('<h%d id="%s">%s</h%d>' % (lvl, anchor, _inline(text), lvl))
+            i += 1
+            continue
+        if ln.lstrip().startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].lstrip().startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            head, body = rows[0], [r for r in rows[1:] if not all(re.fullmatch(r":?-{2,}:?", c) for c in r)]
+            out.append('<div class="tbl"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
+                "".join("<th>%s</th>" % _inline(c) for c in head),
+                "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % _inline(c) for c in r) for r in body)))
+            continue
+        if re.match(r"^\s*([-*]|\d+\.) ", ln):
+            ordered = bool(re.match(r"^\s*\d+\. ", ln))
+            items = []
+            while i < len(lines) and re.match(r"^\s*([-*]|\d+\.) ", lines[i]):
+                ind = len(lines[i]) - len(lines[i].lstrip())
+                txt = re.sub(r"^\s*([-*]|\d+\.) ", "", lines[i])
+                i += 1
+                while i < len(lines) and lines[i].strip() and not re.match(r"^\s*([-*]|\d+\.) ", lines[i]) \
+                        and not lines[i].lstrip().startswith("|") and not lines[i].startswith("#"):
+                    txt += " " + lines[i].strip()
+                    i += 1
+                items.append((ind, txt))
+            tag = "ol" if ordered else "ul"
+            html_items, open_sub = [], False
+            for ind, txt in items:
+                if ind >= 2 and html_items:
+                    if not open_sub:
+                        html_items[-1] = html_items[-1][:-5] + "<ul>"
+                        open_sub = True
+                    html_items[-1] += "<li>%s</li>" % _inline(txt)
+                else:
+                    if open_sub:
+                        html_items[-1] += "</ul></li>"
+                        open_sub = False
+                    html_items.append("<li>%s</li>" % _inline(txt))
+            if open_sub:
+                html_items[-1] += "</ul></li>"
+            out.append("<%s>%s</%s>" % (tag, "".join(html_items), tag))
+            continue
+        para = [ln.strip()]
+        i += 1
+        while i < len(lines) and lines[i].strip() and not re.match(r"^(#{1,3} |\s*\||\s*([-*]|\d+\.) )", lines[i]):
+            para.append(lines[i].strip())
+            i += 1
+        out.append("<p>%s</p>" % _inline(" ".join(para)))
+    return "\n".join(out)
+
+
+def load_materi():
+    res = []
+    for m in MODULES[:4]:
+        md = (SKB / "materi" / (m["files"][0] + ".md")).read_text(encoding="utf-8")
+        title = md.splitlines()[0].lstrip("# ").strip()
+        body = "\n".join(md.splitlines()[1:])
+        heads = re.findall(r"^## (.*)", body, re.M)
+        res.append({"key": m["key"], "judul": title, "html": md_to_html(body),
+                    "toc": [(re.sub(r"[^a-z0-9]+", "-", h.lower()).strip("-"), h) for h in heads]})
+    return res
+
+
+# ---------------------------------------------------------------- penyimpanan
+def now():
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def save_attempt(con, a):
+    req = ("id", "mode", "finished_at", "n_soal", "benar", "salah", "kosong", "skor", "skor_maks")
+    if not all(k in a for k in req):
+        raise ValueError("field kurang")
+    con.execute("INSERT OR IGNORE INTO skb_attempts (id,mode,started_at,finished_at,n_soal,durasi_detik,benar,salah,kosong,"
+                "skor,skor_maks,nilai_100,per_modul_json,salah_ids_json,saved_at,paket) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                (str(a["id"])[:64], a["mode"], a.get("started_at"), a["finished_at"], int(a["n_soal"]),
+                 int(a.get("durasi_detik") or 0), int(a["benar"]), int(a["salah"]), int(a["kosong"]), int(a["skor"]),
+                 int(a["skor_maks"]), round(100.0 * int(a["skor"]) / max(1, int(a["skor_maks"])), 2),
+                 json.dumps(a.get("per_modul") or {}), json.dumps(a.get("salah_ids") or []), now(),
+                 int(a["paket"]) if str(a.get("paket") or "").isdigit() and 1 <= int(a["paket"]) <= N_PAKET else None))
+    con.commit()
+
+
+def save_skd(con, s):
+    twk, tiu, tkp = (int(s[k]) if str(s.get(k, "")).strip() else None for k in ("twk", "tiu", "tkp"))
+    total = int(s.get("total") or sum(v for v in (twk, tiu, tkp) if v is not None))
+    if not (0 < total <= 550):
+        raise ValueError("total SKD harus 1–550")
+    con.execute("INSERT OR IGNORE INTO skd_scores (id,tanggal,twk,tiu,tkp,total,sumber,saved_at) VALUES (?,?,?,?,?,?,?,?)",
+                (str(s.get("id") or uuid.uuid4()), s.get("tanggal") or now()[:10], twk, tiu, tkp, total,
+                 s.get("sumber") or "tryout", now()))
+    con.commit()
+
+
+def state(con):
+    att = [dict(r) for r in con.execute("SELECT * FROM skb_attempts ORDER BY finished_at")]
+    for a in att:
+        a["per_modul"] = json.loads(a.pop("per_modul_json") or "{}")
+        a["salah_ids"] = json.loads(a.pop("salah_ids_json") or "[]")
+    skd = [dict(r) for r in con.execute("SELECT * FROM skd_scores ORDER BY tanggal, saved_at")]
+    best_skd = max([s["total"] for s in skd] + [PERSONAL["best_tryout"]])
+    tryouts = [a for a in att if a["mode"] == "tryout"]
+    last = tryouts[-1] if tryouts else None
+
+    def akhir(skd_total, skb100):
+        return round(skd_total / 5.5 * 0.4 + skb100 * 0.6, 2)
+
+    proj = None
+    if last:
+        proj = {"skb_100": last["nilai_100"], "skd_best": best_skd, "akhir": akhir(best_skd, last["nilai_100"]),
+                "akhir_target": akhir(PERSONAL["target_skd"], last["nilai_100"])}
+    # akurasi per modul dari seluruh tryout + latihan
+    agg = {}
+    for a in att:
+        for k, v in a["per_modul"].items():
+            g = agg.setdefault(k, [0, 0])
+            g[0] += v.get("benar", 0)
+            g[1] += v.get("n", 0)
+    per_paket = {}
+    for k in range(1, N_PAKET + 1):
+        xs = [a for a in tryouts if a.get("paket") == k]
+        per_paket[str(k)] = {"n": len(xs), "best": max((a["skor"] for a in xs), default=None),
+                             "last": xs[-1]["skor"] if xs else None, "last_at": xs[-1]["finished_at"] if xs else None}
+    return {"attempts": att, "skd": skd, "best_skd": best_skd, "personal": PERSONAL, "proyeksi": proj,
+            "per_paket": per_paket, "n_paket": N_PAKET,
+            "akurasi_modul": {k: {"benar": b, "n": n, "pct": round(100 * b / n, 1) if n else None} for k, (b, n) in agg.items()},
+            "modules": [{"key": m["key"], "nama": m["nama"]} for m in MODULES], "rules": RULES, "generated_at": now()}
+
+
+# ---------------------------------------------------------------- server lokal
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self, *a, **kw):
+        super().__init__(*a, directory=str(OUT), **kw)
+
+    def log_message(self, fmt, *args):
+        pass
+
+    def _json(self, code, obj):
+        body = json.dumps(obj, ensure_ascii=False).encode()
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        if self.path in ("/", "/index.html"):
+            self.send_response(302)
+            self.send_header("Location", "/dashboard.html")
+            self.end_headers()
+            return
+        if self.path.startswith("/api/state"):
+            con = connect()
+            try:
+                return self._json(200, state(con))
+            finally:
+                con.close()
+        return super().do_GET()
+
+    def do_POST(self):
+        n = int(self.headers.get("Content-Length") or 0)
+        if n > 2_000_000:
+            return self._json(413, {"error": "terlalu besar"})
+        try:
+            data = json.loads(self.rfile.read(n) or b"{}")
+            con = connect()
+            try:
+                if self.path == "/api/attempts":
+                    save_attempt(con, data)
+                elif self.path == "/api/skd":
+                    save_skd(con, data)
+                else:
+                    return self._json(404, {"error": "unknown"})
+            finally:
+                con.close()
+            return self._json(200, {"ok": True})
+        except (ValueError, KeyError, TypeError) as e:
+            return self._json(400, {"error": str(e)})
+
+
+def serve(port=8765):
+    httpd = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    print("Buka http://127.0.0.1:%d/  (Ctrl+C untuk berhenti)" % port)
+    try:
+        httpd.serve_forever()
+    except KeyboardInterrupt:
+        pass

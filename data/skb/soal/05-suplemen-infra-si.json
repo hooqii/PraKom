@@ -1,0 +1,512 @@
+[
+ {
+  "id": "SI-001",
+  "topik": "Infrastruktur – Model OSI",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Pada model OSI, lapisan yang bertanggung jawab atas pengalamatan logis dan penentuan rute (routing) paket antar jaringan adalah ...",
+  "opsi": {
+   "A": "Data Link",
+   "B": "Transport",
+   "C": "Network",
+   "D": "Session",
+   "E": "Physical"
+  },
+  "kunci": "C",
+  "pembahasan": "Layer 3 (Network) menangani pengalamatan logis (IP) dan routing. Data Link (layer 2) menangani alamat MAC dan frame; Transport (layer 4) menangani segmentasi dan reliabilitas end-to-end (TCP/UDP).",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum; bukan dari modul Anda)"
+ },
+ {
+  "id": "SI-002",
+  "topik": "Infrastruktur – Subnetting",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Jumlah alamat host yang dapat digunakan pada subnet 192.168.10.0/26 adalah ...",
+  "opsi": {
+   "A": "30",
+   "B": "62",
+   "C": "64",
+   "D": "126",
+   "E": "254"
+  },
+  "kunci": "B",
+  "pembahasan": "Prefix /26 menyisakan 32 − 26 = 6 bit host, sehingga 2^6 = 64 alamat. Dikurangi alamat network dan broadcast, host yang dapat dipakai = 62.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-003",
+  "topik": "Infrastruktur – TCP vs UDP",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Layanan streaming video konferensi lebih toleran terhadap sedikit paket yang hilang tetapi sangat sensitif terhadap keterlambatan. Protokol transport yang lebih sesuai adalah ...",
+  "opsi": {
+   "A": "UDP, karena connectionless dan overhead rendah",
+   "B": "TCP, karena menjamin urutan dan pengiriman ulang",
+   "C": "ICMP, karena dipakai untuk diagnosis",
+   "D": "ARP, karena memetakan IP ke MAC",
+   "E": "FTP, karena untuk transfer file"
+  },
+  "kunci": "A",
+  "pembahasan": "UDP bersifat connectionless tanpa retransmisi sehingga latensinya rendah, cocok untuk real-time seperti VoIP dan video konferensi. TCP menjamin keandalan tetapi menambah delay akibat handshake dan retransmisi.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-004",
+  "topik": "Infrastruktur – Port standar",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Port standar untuk HTTPS dan SSH berturut-turut adalah ...",
+  "opsi": {
+   "A": "80 dan 21",
+   "B": "443 dan 23",
+   "C": "8080 dan 22",
+   "D": "443 dan 22",
+   "E": "53 dan 25"
+  },
+  "kunci": "D",
+  "pembahasan": "HTTPS = 443, SSH = 22. HTTP = 80, FTP = 21, Telnet = 23, DNS = 53, SMTP = 25.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-005",
+  "topik": "Infrastruktur – RAID",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Server pengolahan menggunakan 4 disk masing-masing 2 TB dengan konfigurasi RAID 5. Kapasitas efektif dan toleransi kegagalannya adalah ...",
+  "opsi": {
+   "A": "8 TB, tidak toleran kegagalan",
+   "B": "4 TB, toleran 2 disk gagal",
+   "C": "2 TB, toleran 3 disk gagal",
+   "D": "6 TB, toleran 2 disk gagal",
+   "E": "6 TB, toleran 1 disk gagal"
+  },
+  "kunci": "E",
+  "pembahasan": "RAID 5 memakai satu disk setara untuk parity terdistribusi: kapasitas = (n − 1) × 2 TB = 6 TB, dan mampu bertahan bila 1 disk gagal. RAID 6 toleran 2 disk; RAID 0 tidak toleran.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-006",
+  "topik": "Infrastruktur – Virtualisasi & cloud",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "BPS menyewa layanan cloud di mana penyedia mengelola perangkat keras, jaringan, dan virtualisasi, sedangkan BPS tetap mengelola sistem operasi, middleware, dan aplikasinya sendiri. Model layanan ini adalah ...",
+  "opsi": {
+   "A": "SaaS",
+   "B": "IaaS",
+   "C": "PaaS",
+   "D": "FaaS",
+   "E": "On-premise"
+  },
+  "kunci": "B",
+  "pembahasan": "Pada IaaS, penyedia mengelola infrastruktur (compute, storage, jaringan, virtualisasi), sedangkan pengguna mengelola OS ke atas. Pada PaaS, penyedia juga mengelola OS dan runtime; pada SaaS, seluruh aplikasi dikelola penyedia.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-007",
+  "topik": "Infrastruktur – Backup",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Strategi backup yang menyimpan perubahan sejak backup penuh terakhir (bukan sejak backup terakhir apa pun), sehingga pemulihan cukup memakai backup penuh ditambah satu backup terbaru, adalah ...",
+  "opsi": {
+   "A": "incremental backup",
+   "B": "mirror backup",
+   "C": "differential backup",
+   "D": "snapshot harian",
+   "E": "cold backup"
+  },
+  "kunci": "C",
+  "pembahasan": "Differential menyimpan semua perubahan sejak full backup terakhir; restore = full + differential terakhir. Incremental menyimpan perubahan sejak backup terakhir apa pun, sehingga restore memerlukan full + seluruh rantai incremental.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-008",
+  "topik": "Infrastruktur – RPO/RTO",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Dalam rencana pemulihan bencana, batas maksimum data yang boleh hilang (diukur dalam waktu sejak backup terakhir) disebut ...",
+  "opsi": {
+   "A": "Recovery Time Objective (RTO)",
+   "B": "Mean Time To Repair (MTTR)",
+   "C": "Service Level Agreement (SLA)",
+   "D": "Recovery Point Objective (RPO)",
+   "E": "Maximum Tolerable Downtime (MTD)"
+  },
+  "kunci": "D",
+  "pembahasan": "RPO adalah toleransi kehilangan data (titik waktu terakhir data dapat dipulihkan). RTO adalah target lamanya waktu untuk memulihkan layanan setelah gangguan.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-009",
+  "topik": "Infrastruktur – Keamanan jaringan",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Server web publik BPS ditempatkan pada segmen jaringan terpisah di antara firewall eksternal dan internal agar jika diretas, penyerang tidak langsung menjangkau jaringan internal. Segmen ini disebut ...",
+  "opsi": {
+   "A": "DMZ (demilitarized zone)",
+   "B": "VLAN manajemen (management VLAN)",
+   "C": "Intranet internal kantor",
+   "D": "VPN (virtual private network)",
+   "E": "SAN (storage area network)"
+  },
+  "kunci": "A",
+  "pembahasan": "DMZ adalah segmen perantara untuk layanan yang diakses publik (web, mail, DNS), sehingga isolasinya melindungi jaringan internal.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-010",
+  "topik": "Infrastruktur – DNS/DHCP",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Layanan jaringan yang secara otomatis memberikan alamat IP, subnet mask, gateway, dan DNS kepada komputer klien adalah ...",
+  "opsi": {
+   "A": "DNS",
+   "B": "NAT",
+   "C": "DHCP",
+   "D": "SNMP",
+   "E": "NTP"
+  },
+  "kunci": "C",
+  "pembahasan": "DHCP memberikan konfigurasi IP secara dinamis. DNS menerjemahkan nama domain ke IP, NAT menerjemahkan alamat privat ke publik, SNMP untuk monitoring perangkat, dan NTP untuk sinkronisasi waktu.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-011",
+  "topik": "Infrastruktur – Topologi & perangkat",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Perangkat jaringan yang meneruskan frame berdasarkan alamat MAC di dalam satu LAN adalah ...",
+  "opsi": {
+   "A": "router",
+   "B": "switch",
+   "C": "modem",
+   "D": "repeater",
+   "E": "firewall"
+  },
+  "kunci": "B",
+  "pembahasan": "Switch bekerja di layer 2 (Data Link) dan meneruskan frame berdasarkan tabel alamat MAC. Router bekerja di layer 3 dengan alamat IP antar jaringan.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-012",
+  "topik": "Infrastruktur – High availability",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Untuk membagi beban akses portal web ke beberapa server sekaligus meningkatkan ketersediaan jika salah satu server mati, komponen yang tepat adalah ...",
+  "opsi": {
+   "A": "proxy cache tunggal",
+   "B": "UPS",
+   "C": "IDS",
+   "D": "switch layer 2",
+   "E": "load balancer"
+  },
+  "kunci": "E",
+  "pembahasan": "Load balancer mendistribusikan trafik ke beberapa server dan menghentikan pengiriman ke server yang gagal (health check), sehingga meningkatkan kapasitas dan ketersediaan.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-013",
+  "topik": "Infrastruktur – Kriptografi",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Pengirim menandatangani dokumen dengan kunci privatnya sehingga penerima dapat memverifikasi dengan kunci publik pengirim. Layanan keamanan yang terutama dicapai adalah ...",
+  "opsi": {
+   "A": "ketersediaan (availability) dokumen",
+   "B": "kompresi ukuran dokumen digital",
+   "C": "autentikasi dan nirsangkal (non-repudiation)",
+   "D": "kerahasiaan isi dokumen dari pihak lain",
+   "E": "pembagian beban (load balancing) server"
+  },
+  "kunci": "C",
+  "pembahasan": "Tanda tangan digital dengan kunci privat menjamin keaslian pengirim, integritas, dan non-repudiation. Kerahasiaan dicapai dengan enkripsi memakai kunci publik penerima.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-014",
+  "topik": "Infrastruktur – IPv6",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Panjang alamat IPv6 adalah ...",
+  "opsi": {
+   "A": "32 bit",
+   "B": "48 bit",
+   "C": "64 bit",
+   "D": "128 bit",
+   "E": "256 bit"
+  },
+  "kunci": "D",
+  "pembahasan": "IPv6 menggunakan alamat 128 bit (ditulis 8 blok heksadesimal). IPv4 = 32 bit; alamat MAC = 48 bit.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-015",
+  "topik": "Infrastruktur – Monitoring",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Protokol yang umum digunakan oleh sistem monitoring untuk mengumpulkan status dan metrik perangkat jaringan seperti router dan switch adalah ...",
+  "opsi": {
+   "A": "SNMP",
+   "B": "SMTP",
+   "C": "POP3",
+   "D": "LDAP",
+   "E": "RDP"
+  },
+  "kunci": "A",
+  "pembahasan": "SNMP (Simple Network Management Protocol) dipakai untuk memantau dan mengelola perangkat jaringan. SMTP/POP3 untuk e-mail, LDAP untuk direktori, RDP untuk remote desktop.",
+  "ref": "Suplemen Infrastruktur TI (pengetahuan umum)"
+ },
+ {
+  "id": "SI-016",
+  "topik": "SI – SDLC",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Model pengembangan perangkat lunak yang tahapannya berurutan secara linier (analisis → desain → implementasi → pengujian → pemeliharaan) dan sulit kembali ke tahap sebelumnya adalah ...",
+  "opsi": {
+   "A": "Scrum",
+   "B": "Waterfall",
+   "C": "Spiral",
+   "D": "Prototyping",
+   "E": "Kanban"
+  },
+  "kunci": "B",
+  "pembahasan": "Waterfall bersifat sekuensial: setiap tahap selesai sebelum tahap berikutnya, sehingga cocok untuk kebutuhan yang stabil. Scrum/Kanban bersifat agile dan iteratif; Spiral menekankan analisis risiko per iterasi.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-017",
+  "topik": "SI – Agile/Scrum",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Dalam Scrum, peran yang bertanggung jawab memprioritaskan product backlog agar nilai produk maksimal adalah ...",
+  "opsi": {
+   "A": "Product Owner",
+   "B": "Scrum Master",
+   "C": "Development Team",
+   "D": "Project Sponsor",
+   "E": "Stakeholder"
+  },
+  "kunci": "A",
+  "pembahasan": "Product Owner mengelola dan memprioritaskan product backlog. Scrum Master memfasilitasi proses dan menghilangkan hambatan; Development Team membangun increment dalam sprint.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-018",
+  "topik": "SI – Pengujian",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Pengujian yang dilakukan oleh pengguna akhir untuk memastikan sistem memenuhi kebutuhan bisnis sebelum diterima dan dioperasikan adalah ...",
+  "opsi": {
+   "A": "unit testing oleh programmer atas fungsi terkecil",
+   "B": "integration testing atas antarmuka antarmodul",
+   "C": "regression testing setelah perubahan kode",
+   "D": "load testing untuk mengukur kapasitas sistem",
+   "E": "User Acceptance Testing (UAT)"
+  },
+  "kunci": "E",
+  "pembahasan": "UAT dilakukan oleh pengguna untuk memvalidasi bahwa sistem sesuai kebutuhan bisnis. Unit testing menguji komponen terkecil, integration testing menguji antarmodul, regression testing memastikan perubahan tidak merusak fungsi lama.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-019",
+  "topik": "SI – Black box vs white box",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Teknik pengujian yang menguji fungsi berdasarkan input dan output tanpa melihat struktur kode internal disebut ...",
+  "opsi": {
+   "A": "white box testing",
+   "B": "code review",
+   "C": "black box testing",
+   "D": "static analysis",
+   "E": "path testing"
+  },
+  "kunci": "C",
+  "pembahasan": "Black box testing berfokus pada spesifikasi fungsional (input → output yang diharapkan), misalnya equivalence partitioning dan boundary value. White box testing menguji logika dan jalur kode internal.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-020",
+  "topik": "SI – UML",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Diagram UML yang menggambarkan interaksi antara aktor (misalnya petugas pencacah dan supervisor) dengan fungsi-fungsi sistem dari sudut pandang pengguna adalah ...",
+  "opsi": {
+   "A": "class diagram",
+   "B": "sequence diagram",
+   "C": "deployment diagram",
+   "D": "use case diagram",
+   "E": "state diagram"
+  },
+  "kunci": "D",
+  "pembahasan": "Use case diagram menggambarkan aktor dan fungsionalitas sistem (apa yang dilakukan sistem untuk aktor). Sequence diagram menggambarkan urutan pesan antarobjek; class diagram menggambarkan struktur kelas.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-021",
+  "topik": "SI – API & integrasi",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Gaya arsitektur layanan web yang memakai metode HTTP (GET, POST, PUT, DELETE) atas resource yang diidentifikasi URL, bersifat stateless, dan umumnya bertukar data JSON adalah ...",
+  "opsi": {
+   "A": "REST",
+   "B": "FTP",
+   "C": "SMTP",
+   "D": "CORBA",
+   "E": "Telnet"
+  },
+  "kunci": "A",
+  "pembahasan": "REST (Representational State Transfer) memodelkan sumber daya sebagai URL dan operasinya memakai metode HTTP secara stateless. Gaya ini lazim untuk API integrasi antarsistem, termasuk dalam SOA dan interoperabilitas SPBE.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-022",
+  "topik": "SI – Keamanan aplikasi",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Serangan yang menyisipkan perintah SQL melalui input form untuk memanipulasi query database dapat dicegah paling efektif dengan ...",
+  "opsi": {
+   "A": "memperbesar bandwidth jaringan agar query diproses lebih cepat",
+   "B": "menggunakan parameterized query/prepared statement dan validasi input",
+   "C": "menonaktifkan HTTPS agar input dapat diperiksa firewall",
+   "D": "menambah RAM server database agar query tidak tertunda",
+   "E": "menyembunyikan pesan error dan mengganti tampilan form input"
+  },
+  "kunci": "B",
+  "pembahasan": "SQL injection dicegah dengan parameterized query/prepared statement (data dipisahkan dari perintah), validasi input, dan prinsip least privilege pada akun database.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-023",
+  "topik": "SI – Normalisasi",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Sebuah tabel memiliki kolom \"nomor_telepon\" yang berisi beberapa nilai sekaligus (dipisah koma) dalam satu sel. Tabel tersebut melanggar bentuk normal ...",
+  "opsi": {
+   "A": "1NF, karena atribut tidak atomik",
+   "B": "2NF, karena ada ketergantungan parsial",
+   "C": "3NF, karena ada ketergantungan transitif",
+   "D": "BCNF, karena determinan bukan candidate key",
+   "E": "tidak melanggar bentuk normal apa pun"
+  },
+  "kunci": "A",
+  "pembahasan": "1NF mensyaratkan setiap atribut bernilai atomik (tidak multivalued/berulang). 2NF menghilangkan ketergantungan parsial pada sebagian kunci komposit; 3NF menghilangkan ketergantungan transitif.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-024",
+  "topik": "SI – UI/UX",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Dalam merancang aplikasi pencacahan berbasis tablet untuk petugas lapangan, prinsip desain yang paling relevan untuk mengurangi kesalahan input adalah ...",
+  "opsi": {
+   "A": "memperbanyak isian teks bebas agar petugas dapat menuliskan jawaban responden apa adanya",
+   "B": "menyembunyikan seluruh validasi hingga data dikirim agar proses wawancara tidak terganggu",
+   "C": "menyediakan validasi langsung, pilihan terkontrol (dropdown/radio), dan pesan kesalahan yang jelas",
+   "D": "memakai warna dan animasi sebanyak mungkin agar antarmuka terlihat menarik bagi petugas",
+   "E": "menyeragamkan semua tombol tanpa label teks agar tampilan layar lebih ringkas dan bersih"
+  },
+  "kunci": "C",
+  "pembahasan": "Prinsip usability seperti error prevention dan visibility menyarankan validasi di titik input, pilihan terkontrol untuk data kategorik, dan pesan kesalahan yang jelas agar petugas dapat langsung memperbaiki.",
+  "ref": "Suplemen Sistem Informasi & Multimedia (pengetahuan umum)"
+ },
+ {
+  "id": "SI-025",
+  "topik": "Multimedia – Kompresi",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Format gambar yang menggunakan kompresi lossy dan cocok untuk foto, namun kurang cocok untuk grafik bergaris tegas karena dapat menimbulkan artefak, adalah ...",
+  "opsi": {
+   "A": "PNG",
+   "B": "GIF",
+   "C": "BMP",
+   "D": "TIFF tanpa kompresi",
+   "E": "JPEG"
+  },
+  "kunci": "E",
+  "pembahasan": "JPEG memakai kompresi lossy (DCT) yang efisien untuk foto, tetapi menimbulkan artefak pada tepi tajam. PNG bersifat lossless dan cocok untuk grafik, ikon, dan teks; GIF terbatas 256 warna.",
+  "ref": "Suplemen Multimedia (pengetahuan umum)"
+ },
+ {
+  "id": "SI-026",
+  "topik": "Multimedia – Model warna",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Model warna yang digunakan untuk tampilan layar (monitor) dan model warna yang digunakan untuk percetakan berturut-turut adalah ...",
+  "opsi": {
+   "A": "CMYK dan RGB",
+   "B": "RGB dan CMYK",
+   "C": "HSV dan RGB",
+   "D": "CMYK dan HSV",
+   "E": "YUV dan RGB"
+  },
+  "kunci": "B",
+  "pembahasan": "RGB bersifat aditif untuk perangkat yang memancarkan cahaya (layar). CMYK bersifat subtraktif untuk tinta cetak.",
+  "ref": "Suplemen Multimedia (pengetahuan umum)"
+ },
+ {
+  "id": "SI-027",
+  "topik": "Multimedia – Grafik vektor",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Logo instansi akan dipakai mulai dari kop surat hingga baliho besar tanpa kehilangan ketajaman. Format yang paling tepat adalah ...",
+  "opsi": {
+   "A": "JPEG resolusi rendah",
+   "B": "BMP",
+   "C": "SVG (grafik vektor)",
+   "D": "GIF animasi",
+   "E": "PNG 72 dpi"
+  },
+  "kunci": "C",
+  "pembahasan": "Grafik vektor (SVG, AI, EPS) disusun dari persamaan geometri sehingga dapat diskalakan tanpa pecah. Grafik raster (JPEG, PNG, BMP) bergantung pada jumlah piksel.",
+  "ref": "Suplemen Multimedia (pengetahuan umum)"
+ },
+ {
+  "id": "SI-028",
+  "topik": "Multimedia – Video",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Sebuah video berdurasi 10 detik dengan frame rate 30 fps terdiri atas ... frame.",
+  "opsi": {
+   "A": "30",
+   "B": "100",
+   "C": "3.000",
+   "D": "300",
+   "E": "1.800"
+  },
+  "kunci": "D",
+  "pembahasan": "Jumlah frame = frame rate × durasi = 30 frame/detik × 10 detik = 300 frame.",
+  "ref": "Suplemen Multimedia (pengetahuan umum)"
+ },
+ {
+  "id": "SI-029",
+  "topik": "SI – Version control",
+  "level": "C2",
+  "suplemen": true,
+  "soal": "Tim pengembang aplikasi BPS ingin melacak setiap perubahan kode, bekerja paralel di branch berbeda, lalu menggabungkannya melalui review. Alat yang paling tepat adalah ...",
+  "opsi": {
+   "A": "spreadsheet bersama berisi daftar perubahan",
+   "B": "FTP server untuk menyimpan versi kode",
+   "C": "pengiriman kode sebagai lampiran e-mail",
+   "D": "flashdisk bersama yang digilir antar programmer",
+   "E": "sistem version control seperti Git"
+  },
+  "kunci": "E",
+  "pembahasan": "Git menyediakan riwayat perubahan, branching, merging, dan pull/merge request untuk code review, yang merupakan praktik standar pengembangan perangkat lunak kolaboratif.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ },
+ {
+  "id": "SI-030",
+  "topik": "SI – Requirement",
+  "level": "C3",
+  "suplemen": true,
+  "soal": "Pernyataan \"Sistem harus mampu melayani 5.000 pengguna bersamaan dengan waktu respons di bawah 2 detik\" termasuk jenis kebutuhan ...",
+  "opsi": {
+   "A": "kebutuhan fungsional (fitur sistem)",
+   "B": "kebutuhan non-fungsional (performa)",
+   "C": "kebutuhan bisnis strategis instansi",
+   "D": "user story fungsional pengguna",
+   "E": "kebutuhan data master organisasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Kebutuhan non-fungsional menyatakan kualitas sistem seperti performa, keamanan, ketersediaan, dan skalabilitas. Kebutuhan fungsional menyatakan apa yang dilakukan sistem, misalnya menyimpan data responden.",
+  "ref": "Suplemen Sistem Informasi (pengetahuan umum)"
+ }
+]

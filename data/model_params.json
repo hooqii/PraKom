@@ -1,0 +1,26 @@
+{
+  "_doc": "Semua parameter di sini adalah ASUMSI kecuali disebut lain. p10/p90 = interval 80%. Ubah saat ada data baru; model membaca ulang setiap run.",
+  "registration_close": "2026-12-21T16:59:00Z",
+  "n_sims": 20000,
+  "seed": 20261206,
+
+  "surge_factor": {"dist": "lognormal", "p10": 0.6, "p90": 2.0,
+    "_why": "Pengali laju harian nasional terakhir untuk sisa masa pendaftaran. <1 = minat melambat, >1 = lonjakan menjelang penutupan (pola umum CPNS). Lebar karena belum ada kurva historis terverifikasi."},
+
+  "bps_share_rel": {"dist": "lognormal", "p10": 0.9, "p90": 1.5,
+    "_why": "Pangsa BPS dari total pelamar nasional saat penutupan, relatif terhadap pangsa terakhir yang teramati (4,97% pada 4 Des). Pangsa naik dari 1,68% (1 Des) karena pengumuman BPS baru terbit 29-30 Nov."},
+
+  "demand_factor_k": {"dist": "lognormal", "p10": 0.8, "p90": 5.0,
+    "_why": "Minat per kursi Prakom Aceh relatif terhadap rata-rata BPS. >1 karena lulusan Informatika/SI/TI/Ilmu Komputer hanya bisa masuk BPS lewat Prakom (overlap prodi dengan Statistisi hanya 6 dari 38). <1 bisa terjadi karena Aceh punya banyak kursi BPS (302) relatif terhadap populasinya. Parameter paling tidak pasti; tidak dapat diidentifikasi dari data publik saat ini."},
+
+  "submit_rate_final": {"dist": "uniform", "lo": 0.65, "hi": 0.90,
+    "_why": "Proporsi yang menyelesaikan submit dari yang memilih formasi, saat penutupan. Teramati BPS 32% pada hari ke-8 (masih berjalan)."},
+  "admin_pass_rate": {"dist": "uniform", "lo": 0.75, "hi": 0.92,
+    "_why": "Kelulusan administrasi dari yang submit. Kalibrasi dengan pengumuman BPS 5-8 Jan 2027."},
+  "skd_attendance_rate": {"dist": "uniform", "lo": 0.85, "hi": 0.95,
+    "_why": "Kehadiran SKD (kode TH = tidak hadir). Kalibrasi dengan hasil SKD Maret 2027."},
+  "passing_grade_rate": {"dist": "uniform", "lo": 0.35, "hi": 0.70,
+    "_why": "Proporsi peserta hadir yang memenuhi nilai ambang batas SKD."},
+  "umum_share": {"dist": "uniform", "lo": 0.95, "hi": 0.99,
+    "_why": "Proporsi pelamar Prakom Aceh yang masuk formasi UMUM (sisanya formasi disabilitas, 1 kursi)."}
+}

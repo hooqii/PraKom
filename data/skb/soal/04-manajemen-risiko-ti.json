@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "MR-001",
+  "topik": "Konsep risiko",
+  "level": "C2",
+  "soal": "Menurut PermenPAN-RB Nomor 5 Tahun 2020 tentang Pedoman Manajemen Risiko SPBE, risiko didefinisikan sebagai ...",
+  "opsi": {
+   "A": "kejadian yang pasti terjadi dan berdampak negatif terhadap pencapaian tujuan instansi",
+   "B": "peluang terjadinya suatu peristiwa yang akan memengaruhi keberhasilan terhadap pencapaian tujuan",
+   "C": "suatu variasi dari hasil-hasil yang dapat terjadi selama periode tertentu",
+   "D": "the effect of uncertainty on objectives",
+   "E": "segala kemungkinan terjadinya peristiwa yang dapat merugikan perusahaan"
+  },
+  "kunci": "B",
+  "pembahasan": "PermenPAN-RB 5/2020 mendefinisikan risiko sebagai peluang terjadinya suatu peristiwa yang akan memengaruhi keberhasilan pencapaian tujuan. Opsi D adalah definisi ISO 31000:2018, C adalah definisi Williams & Richard, E definisi KBBI, sedangkan A keliru karena risiko bersifat tidak pasti.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 4–5"
+ },
+ {
+  "id": "MR-002",
+  "topik": "Konsep risiko",
+  "level": "C3",
+  "soal": "Direktorat SIS memperoleh kepastian bahwa tahun depan tersedia platform interoperabilitas data nasional yang dapat mempercepat integrasi sistem. Dalam konteks manajemen risiko TI, kondisi ini paling tepat dikategorikan sebagai ...",
+  "opsi": {
+   "A": "isu, karena sudah pasti terjadi sehingga tidak dikelola sebagai risiko",
+   "B": "risiko negatif, karena menambah beban integrasi",
+   "C": "risiko positif, karena berpotensi meningkatkan keberhasilan pencapaian tujuan TI",
+   "D": "risiko residual, karena tersisa setelah penanganan",
+   "E": "bukan risiko, karena risiko selalu berkonotasi negatif"
+  },
+  "kunci": "C",
+  "pembahasan": "Modul membagi risiko menjadi positif dan negatif. Tersedianya teknologi interoperabilitas data disebut eksplisit sebagai contoh risiko positif, yaitu peristiwa yang meningkatkan keberhasilan pencapaian tujuan. Risiko tidak selalu negatif.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 6"
+ },
+ {
+  "id": "MR-003",
+  "topik": "Konsep dasar MR",
+  "level": "C4",
+  "soal": "Seorang pejabat menyatakan: \"Setelah manajemen risiko TI diterapkan secara konsisten, kinerja unit pasti naik dan risiko otomatis berkurang.\" Berdasarkan konsep dasar manajemen risiko menurut Essinger dan Rosen, tanggapan yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Setuju, karena manajemen risiko yang sistematis dan konsisten akan selalu menjamin peningkatan kinerja",
+   "B": "Setuju, asalkan manajemen risiko hanya diterapkan pada portofolio kegiatan yang besar dan kompleks",
+   "C": "Tidak setuju, karena manajemen risiko justru harus dijalankan secara kaku agar hasilnya terukur",
+   "D": "Tidak setuju, karena manajemen risiko hanya relevan untuk risiko finansial, bukan kinerja TI",
+   "E": "Tidak setuju, karena manajemen risiko bukan alat sulap dan dapat memunculkan risiko baru berupa berkurangnya kewaspadaan"
+  },
+  "kunci": "E",
+  "pembahasan": "Konsep dasar ke-4: manajemen risiko bukan alat sulap yang secara ajaib menaikkan kinerja sekaligus mengurangi risiko. Bernstein bahkan menyebut manajemen risiko bisa menimbulkan risiko baru, yaitu turunnya kewaspadaan (analogi sabuk pengaman). Konsep ke-3 juga menyebut manajemen risiko harus sistematis tetapi tidak kaku.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 7–8"
+ },
+ {
+  "id": "MR-004",
+  "topik": "Definisi MR",
+  "level": "C2",
+  "soal": "PermenPAN-RB Nomor 5 Tahun 2020 mendefinisikan manajemen risiko sebagai pendekatan sistematis yang meliputi ...",
+  "opsi": {
+   "A": "proses, pengukuran, struktur, dan budaya untuk menentukan tindakan terbaik terkait risiko",
+   "B": "identifikasi, analisis, evaluasi, dan mitigasi atas risiko keuangan dan operasional",
+   "C": "perencanaan, pengorganisasian, pelaksanaan, dan pengawasan atas kegiatan berisiko",
+   "D": "kebijakan, prosedur, dan standar keamanan informasi untuk melindungi aset TI",
+   "E": "tata kelola, kepatuhan, dan audit internal untuk menjamin akuntabilitas instansi"
+  },
+  "kunci": "A",
+  "pembahasan": "Definisi resmi: manajemen risiko adalah pendekatan sistematis yang meliputi proses, pengukuran, struktur, dan budaya untuk menentukan tindakan terbaik terkait risiko.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 7"
+ },
+ {
+  "id": "MR-005",
+  "topik": "Manfaat MR sektor publik",
+  "level": "C3",
+  "soal": "Dengan peta risiko, pimpinan BPS Provinsi mengetahui bahwa risiko tertinggi ada pada infrastruktur jaringan kabupaten, sehingga anggaran pemeliharaan dialihkan ke area tersebut. Manfaat manajemen risiko yang paling tergambar adalah ...",
+  "opsi": {
+   "A": "peningkatan inovasi layanan",
+   "B": "efisiensi penggunaan sumber daya melalui prioritisasi area berisiko tinggi",
+   "C": "peningkatan keandalan pengendalian intern untuk mencegah kecurangan",
+   "D": "peningkatan kepatuhan terhadap kesepakatan internasional",
+   "E": "penguatan reputasi di mata media"
+  },
+  "kunci": "B",
+  "pembahasan": "Dalam hal efisiensi penggunaan sumber daya, manajemen risiko membantu memprioritaskan area dengan risiko besar, sehingga sumber daya diarahkan terutama ke area berisiko tinggi.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 9"
+ },
+ {
+  "id": "MR-006",
+  "topik": "Kerangka kerja",
+  "level": "C2",
+  "soal": "Komponen dasar kerangka kerja manajemen risiko TI dalam modul terdiri atas ...",
+  "opsi": {
+   "A": "identifikasi risiko, analisis risiko, dan evaluasi risiko TI",
+   "B": "komite pengarah TI, unit kepatuhan risiko, dan unit pemilik risiko",
+   "C": "kebijakan, standar, dan prosedur pengelolaan risiko TI",
+   "D": "prinsip, kepemimpinan dan komitmen, serta proses dan tata kelola",
+   "E": "integrasi, desain, implementasi, evaluasi, dan perbaikan"
+  },
+  "kunci": "D",
+  "pembahasan": "Kerangka kerja manajemen risiko TI terdiri atas tiga komponen dasar: prinsip (peningkatan nilai dan perlindungan), kepemimpinan dan komitmen, serta proses dan tata kelola. Opsi E adalah tahapan dalam komponen kepemimpinan dan komitmen, opsi B adalah struktur tata kelola.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 10–11"
+ },
+ {
+  "id": "MR-007",
+  "topik": "Prinsip MR",
+  "level": "C3",
+  "soal": "Dalam lokakarya identifikasi risiko aplikasi sensus, tim TI sengaja mengundang subject matter, petugas lapangan, dan unit hukum agar persepsi risiko dari berbagai sudut pandang tertampung serta budaya sadar risiko terbangun. Prinsip manajemen risiko TI yang diterapkan adalah ...",
+  "opsi": {
+   "A": "Dinamis",
+   "B": "Dapat disesuaikan",
+   "C": "Inklusif",
+   "D": "Terintegrasi",
+   "E": "Perbaikan berkelanjutan"
+  },
+  "kunci": "C",
+  "pembahasan": "Prinsip inklusif: manajemen risiko TI melibatkan semua pemangku kepentingan sesuai pengetahuan, pandangan, dan persepsinya untuk membangun budaya sadar risiko di seluruh organisasi.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 12"
+ },
+ {
+  "id": "MR-008",
+  "topik": "Prinsip MR",
+  "level": "C3",
+  "soal": "Saat terjadi perubahan kebijakan mendadak yang mewajibkan migrasi layanan ke pusat data nasional, unit TI segera memperbarui profil risikonya dalam minggu yang sama. Prinsip yang paling tepat menggambarkan tindakan tersebut adalah ...",
+  "opsi": {
+   "A": "Dinamis",
+   "B": "Terstruktur dan komprehensif",
+   "C": "Informasi tersedia dan terbaik",
+   "D": "Faktor manusia dan budaya",
+   "E": "Inklusif"
+  },
+  "kunci": "A",
+  "pembahasan": "Prinsip dinamis: manajemen risiko TI dapat digunakan untuk mengantisipasi dan merespons perubahan konteks organisasi dengan tepat dan sesuai waktu.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 12"
+ },
+ {
+  "id": "MR-009",
+  "topik": "Kepemimpinan & komitmen",
+  "level": "C3",
+  "soal": "Kepala BPS Provinsi menerbitkan surat keputusan kebijakan manajemen risiko TI, menetapkan peran dan akuntabilitas setiap pihak, serta mengalokasikan anggaran pelatihan. Kegiatan ini termasuk dalam tahap ... pada komponen kepemimpinan dan komitmen.",
+  "opsi": {
+   "A": "Integrasi",
+   "B": "Implementasi",
+   "C": "Pemantauan dan evaluasi",
+   "D": "Perbaikan",
+   "E": "Desain"
+  },
+  "kunci": "E",
+  "pembahasan": "Tahap desain mencakup memahami struktur dan konteks, mengekspresikan komitmen pimpinan (kebijakan), menetapkan kewenangan, tanggung jawab, dan akuntabilitas, menyediakan sumber daya (SDM, anggaran, pelatihan), serta membangun komunikasi dan konsultasi.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 13–14"
+ },
+ {
+  "id": "MR-010",
+  "topik": "Struktur MR",
+  "level": "C2",
+  "soal": "Dalam struktur manajemen risiko TI, unit yang berfungsi melakukan pengawasan terhadap pelaksanaan manajemen risiko TI dan dapat diperankan oleh Inspektorat adalah ...",
+  "opsi": {
+   "A": "Komite Pengarah TI",
+   "B": "Unit Pemilik Risiko",
+   "C": "Koordinator Risiko TI",
+   "D": "Unit Kepatuhan Risiko",
+   "E": "Pengelola Risiko TI"
+  },
+  "kunci": "D",
+  "pembahasan": "Unit Kepatuhan Risiko (UKR) TI berfungsi mengawasi pelaksanaan manajemen risiko TI dan dapat diperankan oleh Inspektorat. Komite Pengarah menetapkan kebijakan strategis; UPR melaksanakan manajemen risiko.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 15–16"
+ },
+ {
+  "id": "MR-011",
+  "topik": "Struktur MR",
+  "level": "C3",
+  "soal": "Sebuah unit kerja menjalankan identifikasi, analisis, dan penanganan risiko atas layanan TI yang dikelolanya sehari-hari. Dalam struktur manajemen risiko TI, unit tersebut berperan sebagai ...",
+  "opsi": {
+   "A": "Unit Pemilik Risiko",
+   "B": "Komite Pengarah TI",
+   "C": "Unit Kepatuhan Risiko",
+   "D": "Auditor eksternal",
+   "E": "Komite audit"
+  },
+  "kunci": "A",
+  "pembahasan": "Unit Pemilik Risiko (UPR) TI memiliki fungsi pelaksanaan manajemen risiko TI.",
+  "ref": "Manajemen Risiko TI, Bab II, hlm. 16"
+ },
+ {
+  "id": "MR-012",
+  "topik": "Proses MR",
+  "level": "C2",
+  "soal": "Urutan inti proses penilaian (assessment) risiko TI yang benar adalah ...",
+  "opsi": {
+   "A": "analisis – identifikasi – evaluasi",
+   "B": "identifikasi – analisis – evaluasi",
+   "C": "identifikasi – evaluasi – penanganan",
+   "D": "penetapan konteks – identifikasi – pelaporan",
+   "E": "identifikasi – mitigasi – reviu"
+  },
+  "kunci": "B",
+  "pembahasan": "Penilaian risiko adalah keseluruhan proses identifikasi risiko, analisis risiko, dan evaluasi risiko.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 20, 34"
+ },
+ {
+  "id": "MR-013",
+  "topik": "Komunikasi & konsultasi",
+  "level": "C3",
+  "soal": "Unit TI menyelenggarakan FGD dengan pengguna aplikasi untuk memperoleh umpan balik sebelum memutuskan prioritas penanganan risiko. Pernyataan yang paling tepat tentang kegiatan ini adalah ...",
+  "opsi": {
+   "A": "merupakan konsultasi, yaitu mencari umpan balik dan informasi untuk keputusan",
+   "B": "merupakan komunikasi, yaitu upaya meningkatkan kesadaran dan pemahaman risiko",
+   "C": "merupakan pelaporan insidental karena dilaksanakan di luar jadwal rutin",
+   "D": "merupakan reviu tingkat kematangan penerapan manajemen risiko TI",
+   "E": "hanya dilakukan satu kali di awal proses penetapan konteks risiko"
+  },
+  "kunci": "A",
+  "pembahasan": "Komunikasi dilakukan untuk meningkatkan kesadaran dan pemahaman, sedangkan konsultasi dilakukan untuk mendapatkan umpan balik dan informasi untuk keputusan. Komunikasi dan konsultasi bersifat berkelanjutan dan berulang; FGD adalah salah satu bentuknya.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 20–21"
+ },
+ {
+  "id": "MR-014",
+  "topik": "Penetapan konteks",
+  "level": "C2",
+  "soal": "Informasi yang dicantumkan dalam inventarisasi informasi umum pada penetapan konteks risiko TI adalah ...",
+  "opsi": {
+   "A": "sasaran UPR, sasaran TI, indikator kinerja TI, dan target kinerja TI",
+   "B": "kategori risiko TI, area dampak, dan kriteria kemungkinan risiko",
+   "C": "nama UPR, tugas UPR, fungsi UPR, dan periode waktu pelaksanaan",
+   "D": "pemilik risiko TI, koordinator risiko TI, dan pengelola risiko TI",
+   "E": "nama peraturan perundang-undangan beserta amanat yang dimuatnya"
+  },
+  "kunci": "C",
+  "pembahasan": "Inventarisasi informasi umum memuat nama UPR TI, tugas, fungsi, dan periode waktu pelaksanaan manajemen risiko (satu tahun). Opsi A adalah identifikasi sasaran TI, D adalah struktur pelaksana, E adalah identifikasi peraturan.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 21–22"
+ },
+ {
+  "id": "MR-015",
+  "topik": "Penetapan konteks",
+  "level": "C2",
+  "soal": "Dalam struktur pelaksana manajemen risiko TI pada contoh BPS, Direktur Sistem Informasi Statistik berperan sebagai ...",
+  "opsi": {
+   "A": "Pemilik Risiko TI",
+   "B": "Pengelola Risiko TI",
+   "C": "Unit Kepatuhan Risiko",
+   "D": "Komite Pengarah TI",
+   "E": "Koordinator Risiko TI"
+  },
+  "kunci": "E",
+  "pembahasan": "Contoh Tabel 3.3: Pemilik Risiko TI = Deputi Bidang Metodologi dan Informasi Statistik; Koordinator Risiko TI = Direktur SIS; Pengelola Risiko TI = Koordinator Fungsi Integrasi Sistem Informasi Statistik.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 23"
+ },
+ {
+  "id": "MR-016",
+  "topik": "Kategori & area dampak",
+  "level": "C3",
+  "soal": "Dalam identifikasi risiko, penentuan kategori risiko TI didasarkan pada ..., sedangkan penentuan area dampak didasarkan pada ...",
+  "opsi": {
+   "A": "dampak; penyebab",
+   "B": "penyebab; dampak",
+   "C": "level kemungkinan; level dampak",
+   "D": "selera risiko; besaran risiko",
+   "E": "kejadian; penyebab"
+  },
+  "kunci": "B",
+  "pembahasan": "Kategori risiko TI ditentukan berdasarkan penyebab munculnya risiko, sedangkan area dampak ditentukan berdasarkan dampak yang telah teridentifikasi.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 34–35"
+ },
+ {
+  "id": "MR-017",
+  "topik": "Kategori risiko",
+  "level": "C3",
+  "soal": "Risiko \"data mikro hasil survei bocor karena hak akses basis data tidak dibatasi\" berkaitan dengan aspek kerahasiaan, keutuhan, dan keaslian sumber daya SPBE. Kategori risiko yang paling tepat menurut contoh PermenPAN-RB 5/2020 adalah ...",
+  "opsi": {
+   "A": "Layanan SPBE",
+   "B": "Infrastruktur SPBE",
+   "C": "Proses Bisnis",
+   "D": "Kepatuhan terhadap Peraturan",
+   "E": "Keamanan SPBE"
+  },
+  "kunci": "E",
+  "pembahasan": "Kategori Keamanan SPBE adalah risiko yang berkaitan dengan kerahasiaan, keutuhan, ketersediaan, keaslian, dan kenirsangkalan (nonrepudiation) sumber daya pendukung SPBE. Penyebabnya, yaitu hak akses yang tidak dibatasi, adalah persoalan keamanan.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 27"
+ },
+ {
+  "id": "MR-018",
+  "topik": "Area dampak",
+  "level": "C3",
+  "soal": "Gangguan aplikasi pelaporan menyebabkan banyak pegawai lembur berhari-hari hingga kelelahan dan jatuh sakit. Area dampak yang paling tepat untuk dicatat adalah ...",
+  "opsi": {
+   "A": "Sumber Daya Manusia",
+   "B": "Finansial",
+   "C": "Hukum dan Regulasi",
+   "D": "Reputasi",
+   "E": "Operasional dan Aset TIK"
+  },
+  "kunci": "A",
+  "pembahasan": "Area dampak Sumber Daya Manusia adalah dampak yang berkaitan dengan fisik dan mental pegawai.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 28"
+ },
+ {
+  "id": "MR-019",
+  "topik": "Kriteria kemungkinan",
+  "level": "C3",
+  "soal": "Berdasarkan contoh kriteria kemungkinan pada modul, gangguan server yang terjadi 7 kali dalam satu tahun berada pada level kemungkinan ...",
+  "opsi": {
+   "A": "Hampir tidak terjadi",
+   "B": "Jarang terjadi",
+   "C": "Kadang-kadang terjadi",
+   "D": "Sering terjadi",
+   "E": "Hampir pasti terjadi"
+  },
+  "kunci": "C",
+  "pembahasan": "Contoh Tabel 3.8: level 3 (kadang-kadang terjadi) adalah 6 ≤ X ≤ 9 kali per tahun atau 10% < X ≤ 20%. Level 2 adalah 2–5 kali, level 4 adalah 10–12 kali, level 5 lebih dari 12 kali.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 29–30"
+ },
+ {
+  "id": "MR-020",
+  "topik": "Kriteria dampak",
+  "level": "C3",
+  "soal": "Menggunakan contoh kriteria dampak area kinerja pada modul, risiko yang diperkirakan menurunkan capaian kinerja sebesar 65% berada pada level dampak ...",
+  "opsi": {
+   "A": "1 – Tidak signifikan",
+   "B": "2 – Kurang signifikan",
+   "C": "3 – Cukup signifikan",
+   "D": "4 – Signifikan",
+   "E": "5 – Sangat signifikan"
+  },
+  "kunci": "D",
+  "pembahasan": "Contoh Tabel 3.9: <20% = level 1; 20% s.d. <40% = level 2; 40% s.d. <60% = level 3; 60% s.d. <80% = level 4; ≥80% = level 5. Penurunan 65% masuk level 4 (signifikan).",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 30–31"
+ },
+ {
+  "id": "MR-021",
+  "topik": "Matriks analisis risiko",
+  "level": "C3",
+  "soal": "Suatu risiko memiliki level kemungkinan 2 (jarang terjadi) dan level dampak 4 (signifikan). Menggunakan matriks analisis risiko 5×5 versi PermenPAN-RB 5/2020 yang dicontohkan modul, besaran dan level risikonya adalah ...",
+  "opsi": {
+   "A": "8 – Rendah",
+   "B": "11 – Sedang",
+   "C": "13 – Sedang",
+   "D": "16 – Tinggi",
+   "E": "19 – Tinggi"
+  },
+  "kunci": "C",
+  "pembahasan": "Pada matriks Tabel 3.10, baris kemungkinan 2 dan kolom dampak 4 bernilai 13. Rentang 11–15 adalah level Sedang (kuning). Contoh analisis di Tabel 3.15 juga memakai kombinasi 2 × 4 = 13 (Sedang).",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 32–33, 36"
+ },
+ {
+  "id": "MR-022",
+  "topik": "Matriks analisis risiko",
+  "level": "C3",
+  "soal": "Jika organisasi memakai matriks alternatif (besaran = level kemungkinan × level dampak), risiko dengan kemungkinan 4 dan dampak 3 memiliki besaran 12. Berdasarkan contoh pengelompokan level risiko pada modul, risiko tersebut berwarna ...",
+  "opsi": {
+   "A": "biru",
+   "B": "hijau",
+   "C": "jingga",
+   "D": "kuning",
+   "E": "merah"
+  },
+  "kunci": "D",
+  "pembahasan": "Level risiko: 1–5 sangat rendah (biru), 6–10 rendah (hijau), 11–15 sedang (kuning), 16–20 tinggi (jingga), 21–25 sangat tinggi (merah). Besaran 12 masuk Sedang, berwarna kuning.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 32–33"
+ },
+ {
+  "id": "MR-023",
+  "topik": "Selera risiko",
+  "level": "C2",
+  "soal": "Selera risiko TI dalam modul berfungsi sebagai ...",
+  "opsi": {
+   "A": "ambang batas minimum besaran risiko yang harus ditangani per kategori",
+   "B": "daftar risiko yang boleh diabaikan pimpinan karena dampaknya kecil",
+   "C": "nilai maksimum kerugian finansial yang dapat ditanggung organisasi",
+   "D": "skor kematangan penerapan manajemen risiko TI pada akhir tahun",
+   "E": "jumlah maksimum risiko yang boleh dicatat dalam satu periode"
+  },
+  "kunci": "A",
+  "pembahasan": "Selera risiko TI memberikan acuan penentuan ambang batas minimum besaran risiko yang harus ditangani untuk setiap kategori, baik positif maupun negatif.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 33–34"
+ },
+ {
+  "id": "MR-024",
+  "topik": "Evaluasi risiko",
+  "level": "C4",
+  "soal": "Selera risiko negatif kategori Aplikasi/Sistem Informasi ditetapkan 11. Hasil analisis: Risiko P (aplikasi) besaran 10, Risiko Q (aplikasi) besaran 13, dan Risiko R (aplikasi) besaran 13. Keputusan evaluasi yang tepat adalah ...",
+  "opsi": {
+   "A": "Semua risiko ditangani dengan prioritas P, Q, lalu R sesuai urutan identifikasi",
+   "B": "Hanya P yang ditangani karena besarannya berada di bawah selera risiko",
+   "C": "Q dan R ditangani; prioritas keduanya ditentukan melalui expert judgement",
+   "D": "Q dan R ditangani dengan prioritas mengikuti urutan pencatatan di register",
+   "E": "Tidak ada yang ditangani karena belum ada risiko yang berlevel Tinggi"
+  },
+  "kunci": "C",
+  "pembahasan": "Keputusan penanganan mengacu pada selera risiko: besaran ≥ 11 ditangani, sehingga Q dan R ditangani dan P tidak. Prioritas diurutkan menurut besaran; bila besarannya sama, prioritas ditentukan dengan expert judgement.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 33–34, 37"
+ },
+ {
+  "id": "MR-025",
+  "topik": "Penanganan risiko negatif",
+  "level": "C3",
+  "soal": "Unit TI di BPS Kabupaten tidak memiliki tenaga dan keahlian untuk mengelola keamanan pusat data, sehingga kepemilikan dan pertanggungjawaban risikonya dialihkan kepada penyedia layanan cloud pemerintah melalui perjanjian. Opsi penanganan yang dipilih adalah ...",
+  "opsi": {
+   "A": "Mitigasi risiko",
+   "B": "Eskalasi risiko",
+   "C": "Penghindaran risiko",
+   "D": "Penerimaan risiko",
+   "E": "Transfer risiko"
+  },
+  "kunci": "E",
+  "pembahasan": "Transfer risiko dipilih jika terdapat kekurangan sumber daya untuk mengelola risiko, dengan cara mengalihkan kepemilikan risiko kepada pihak lain untuk pengelolaan dan pertanggungjawaban.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 39"
+ },
+ {
+  "id": "MR-026",
+  "topik": "Penanganan risiko negatif",
+  "level": "C3",
+  "soal": "Untuk mengurangi kemungkinan aplikasi gagal karena programmer utama sakit, unit TI menyiapkan programmer cadangan dan dokumentasi kode. Opsi penanganan ini adalah ...",
+  "opsi": {
+   "A": "Mitigasi risiko",
+   "B": "Transfer risiko",
+   "C": "Eksploitasi risiko",
+   "D": "Pembagian risiko",
+   "E": "Penerimaan risiko"
+  },
+  "kunci": "A",
+  "pembahasan": "Mitigasi risiko dilakukan dengan menurunkan level kemungkinan dan/atau level dampak. Contoh Tabel 3.18 di modul adalah mitigasi berupa tersedianya programmer pengganti/cadangan.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 39–41"
+ },
+ {
+  "id": "MR-027",
+  "topik": "Penanganan risiko negatif",
+  "level": "C3",
+  "soal": "Karena risiko keterlambatan pengadaan perangkat sangat tinggi, tim mengubah rencana kegiatan dari membangun server sendiri menjadi memanfaatkan layanan pusat data yang sudah tersedia. Opsi penanganan risiko ini adalah ...",
+  "opsi": {
+   "A": "Penerimaan risiko",
+   "B": "Transfer risiko",
+   "C": "Penghindaran risiko",
+   "D": "Eskalasi risiko",
+   "E": "Peningkatan risiko"
+  },
+  "kunci": "C",
+  "pembahasan": "Penghindaran risiko dilakukan dengan mengubah perencanaan, penganggaran, program, dan kegiatan, atau aspek lain untuk mencapai sasaran TI.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 39"
+ },
+ {
+  "id": "MR-028",
+  "topik": "Penanganan risiko positif",
+  "level": "C3",
+  "soal": "Unit TI dapat memastikan bahwa tahun ini akan ada hibah lisensi perangkat lunak analitik. Unit tersebut lalu merencanakan pelatihan agar seluruh pegawai memanfaatkan lisensi itu semaksimal mungkin. Opsi penanganan risiko positif yang diterapkan adalah ...",
+  "opsi": {
+   "A": "Peningkatan risiko",
+   "B": "Pembagian risiko",
+   "C": "Penerimaan risiko",
+   "D": "Eksploitasi risiko",
+   "E": "Mitigasi risiko"
+  },
+  "kunci": "D",
+  "pembahasan": "Eksploitasi risiko dipilih jika risiko positif dapat dipastikan terjadi, dengan memanfaatkannya semaksimal mungkin. Peningkatan risiko menaikkan kemungkinan dan/atau dampak dari peluang yang belum pasti.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 38"
+ },
+ {
+  "id": "MR-029",
+  "topik": "Penanganan risiko positif",
+  "level": "C4",
+  "soal": "Peluang memperoleh akses big data seluler tidak dapat dimanfaatkan BPS Provinsi sendirian karena memerlukan keahlian dan infrastruktur pihak lain, sehingga dijalin kerja sama dengan perguruan tinggi. Padanan opsi ini pada risiko negatif dan nama opsinya pada risiko positif berturut-turut adalah ...",
+  "opsi": {
+   "A": "Mitigasi; Peningkatan",
+   "B": "Transfer; Pembagian",
+   "C": "Penghindaran; Eskalasi",
+   "D": "Eskalasi; Eksploitasi",
+   "E": "Penerimaan; Penerimaan"
+  },
+  "kunci": "B",
+  "pembahasan": "Pada risiko positif, opsi bekerja sama dengan pihak lain karena tidak dapat ditangani langsung disebut pembagian risiko. Padanan konseptualnya pada risiko negatif adalah transfer risiko, yaitu mengalihkan pengelolaan ke pihak lain.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 38–39"
+ },
+ {
+  "id": "MR-030",
+  "topik": "Eskalasi",
+  "level": "C3",
+  "soal": "Risiko gangguan jaringan intra pemerintah memengaruhi layanan BPS Kabupaten, tetapi penanganannya berada di luar kewenangan kabupaten. Opsi yang tepat adalah ...",
+  "opsi": {
+   "A": "Penerimaan risiko, karena gangguan tersebut tidak dapat dikendalikan oleh BPS Kabupaten",
+   "B": "Eskalasi risiko, yaitu memindahkan tanggung jawab penanganan ke unit kerja yang lebih tinggi",
+   "C": "Transfer risiko kepada vendor jaringan lokal melalui kontrak layanan internet cadangan",
+   "D": "Penghindaran risiko dengan menghentikan layanan yang bergantung pada jaringan tersebut",
+   "E": "Mitigasi risiko secara mandiri oleh unit TI kabupaten tanpa perlu koordinasi ke atas"
+  },
+  "kunci": "B",
+  "pembahasan": "Eskalasi risiko, baik pada risiko positif maupun negatif, dipilih jika risiko berada di luar atau melampaui wewenang, dengan memindahkan tanggung jawab penanganan ke unit kerja yang lebih tinggi.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 38–39"
+ },
+ {
+  "id": "MR-031",
+  "topik": "Risiko residual",
+  "level": "C4",
+  "soal": "Setelah mitigasi, risiko kategori SDM TI memiliki level kemungkinan 2 dan dampak 2 (besaran 7, Rendah), sedangkan selera risiko negatif kategori tersebut 14. Langkah yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Mengulang penilaian dan penanganan sampai besaran risiko residual menjadi 1",
+   "B": "Melakukan transfer risiko ke pihak ketiga karena masih terdapat risiko residual",
+   "C": "Mengeskalasi risiko residual ke Komite Pengarah TI untuk ditetapkan kebijakannya",
+   "D": "Menghapus risiko tersebut dari register risiko tanpa perlu pemantauan lebih lanjut",
+   "E": "Menyatakan residual di bawah selera risiko; tidak perlu penanganan lanjutan, tetap dipantau"
+  },
+  "kunci": "E",
+  "pembahasan": "Penanganan residual dilakukan dengan mengulang penilaian sampai residual berada di bawah selera risiko. Besaran 7 sudah di bawah 14, sehingga tidak perlu penanganan lanjutan. Risiko tetap dipantau dalam proses pemantauan dan reviu.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 41–42"
+ },
+ {
+  "id": "MR-032",
+  "topik": "Pemantauan",
+  "level": "C3",
+  "soal": "Pernyataan yang benar mengenai pemantauan dalam manajemen risiko TI adalah ...",
+  "opsi": {
+   "A": "Pemantauan berkala dilakukan setiap hari oleh UPR sebagai bagian proses bisnis, sedangkan pemantauan berkelanjutan dilakukan setiap triwulan",
+   "B": "Pemantauan berkelanjutan hanya dilakukan setiap akhir tahun, sedangkan pemantauan berkala dilakukan bila terjadi insiden besar",
+   "C": "Pemantauan berkelanjutan dilakukan harian oleh UPR, sedangkan pemantauan berkala memonitor rencana aksi secara triwulanan, tahunan, atau insidental",
+   "D": "Pemantauan hanya dilakukan oleh Unit Kepatuhan Risiko, sedangkan UPR cukup melaporkan hasil penanganan setiap akhir tahun",
+   "E": "Pemantauan sama dengan reviu tingkat kematangan, sehingga keduanya cukup dilaksanakan bersamaan setiap triwulan"
+  },
+  "kunci": "C",
+  "pembahasan": "Pemantauan berkelanjutan dilakukan terus-menerus (harian) oleh UPR atas faktor penyebab dan kondisi lingkungan. Pemantauan berkala memonitor pelaksanaan rencana aksi penanganan setiap triwulan, tahunan, atau sewaktu-waktu.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 42"
+ },
+ {
+  "id": "MR-033",
+  "topik": "Kematangan MR",
+  "level": "C2",
+  "soal": "Dalam penilaian kematangan penerapan manajemen risiko TI, komponen dengan bobot terbesar adalah ...",
+  "opsi": {
+   "A": "Kepemimpinan (15%)",
+   "B": "Hasil penerapan manajemen risiko (15%)",
+   "C": "Aktivitas penanganan risiko (25%)",
+   "D": "Proses manajemen risiko TI (45%)",
+   "E": "Pencatatan dan pelaporan (30%)"
+  },
+  "kunci": "D",
+  "pembahasan": "Bobot komponen: Kepemimpinan 15%, Proses Manajemen Risiko TI 45%, Aktivitas Penanganan 25%, Hasil Penerapan 15%. Di dalam komponen proses, identifikasi risiko berbobot terbesar (30%).",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 44–45"
+ },
+ {
+  "id": "MR-034",
+  "topik": "Kematangan MR",
+  "level": "C4",
+  "soal": "Hasil reviu kematangan sebuah unit memperoleh nilai 78. Unit tersebut telah mengidentifikasi seluruh risiko dan pemantauan dilakukan oleh seluruh pihak, tetapi jaminan keefektifan hanya dapat diberikan oleh pihak yang bertanggung jawab langsung. Level kematangannya adalah ...",
+  "opsi": {
+   "A": "Level 4 – Risiko dikelola",
+   "B": "Level 3 – Risiko ditetapkan",
+   "C": "Level 5 – Dapat menangani risiko",
+   "D": "Level 2 – Sadar risiko",
+   "E": "Level 1 – Belum sadar risiko"
+  },
+  "kunci": "A",
+  "pembahasan": "Rentang 75–89,99 adalah level 4 (Risiko dikelola). Karakteristiknya sesuai: seluruh risiko teridentifikasi, pemantauan oleh seluruh pihak, tetapi jaminan keefektifan hanya oleh pihak yang bertanggung jawab langsung. Level 5 (90–100) mensyaratkan seluruh pihak mampu memberi jaminan.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 46–47"
+ },
+ {
+  "id": "MR-035",
+  "topik": "Pelaporan",
+  "level": "C3",
+  "soal": "Terjadi serangan ransomware yang melumpuhkan aplikasi pengolahan pada pertengahan triwulan, dan pimpinan perlu segera mendapat masukan untuk menentukan tindak lanjut. Jenis pencatatan dan pelaporan yang sesuai adalah ...",
+  "opsi": {
+   "A": "Pencatatan dan pelaporan periodik triwulanan",
+   "B": "Laporan tahunan kinerja",
+   "C": "Reviu implementasi manajemen risiko",
+   "D": "Pencatatan dan pelaporan insidental",
+   "E": "Laporan tingkat kematangan"
+  },
+  "kunci": "D",
+  "pembahasan": "Pencatatan dan pelaporan insidental dibuat bila terdapat kondisi abnormal yang perlu segera dilaporkan kepada pimpinan untuk masukan rencana tindak lanjut, atau bila ada permintaan pimpinan.",
+  "ref": "Manajemen Risiko TI, Bab III, hlm. 49"
+ },
+ {
+  "id": "MR-036",
+  "topik": "Konsep risiko",
+  "level": "C2",
+  "soal": "ISO 31000:2018 mendefinisikan risiko sebagai ...",
+  "opsi": {
+   "A": "Kejadian yang pasti berdampak negatif pada organisasi",
+   "B": "Peluang keuntungan finansial",
+   "C": "Kegagalan sistem informasi",
+   "D": "The effect of uncertainty on objectives",
+   "E": "Ancaman dari pihak eksternal"
+  },
+  "kunci": "D",
+  "pembahasan": "ISO 31000:2018: risk is the effect of uncertainty on objectives.",
+  "ref": "Modul Manajemen Risiko TI hlm. 4–5"
+ },
+ {
+  "id": "MR-037",
+  "topik": "Konsep risiko",
+  "level": "C2",
+  "soal": "Definisi risiko yang hanya menekankan dampak negatif terhadap tujuan instansi terdapat dalam ...",
+  "opsi": {
+   "A": "PP 60/2008 tentang SPIP",
+   "B": "ISO 31000:2018 (Risk management)",
+   "C": "PermenPAN-RB 5/2020",
+   "D": "COSO ERM 2004",
+   "E": "ITIL v3"
+  },
+  "kunci": "A",
+  "pembahasan": "PP 60/2008 (SPIP): risiko adalah kejadian yang mungkin terjadi dan bila terjadi berdampak negatif pada tujuan instansi.",
+  "ref": "Modul Manajemen Risiko TI hlm. 4–5"
+ },
+ {
+  "id": "MR-038",
+  "topik": "Konsep risiko",
+  "level": "C2",
+  "soal": "Ketidakpastian dalam konteks manajemen risiko menurut modul adalah ...",
+  "opsi": {
+   "A": "Kepastian bahwa suatu peristiwa akan terjadi dalam periode tertentu",
+   "B": "Kurangnya informasi tentang kemungkinan dan dampak suatu peristiwa",
+   "C": "Kesalahan perhitungan anggaran",
+   "D": "Ketidakhadiran pegawai",
+   "E": "Kegagalan perangkat keras"
+  },
+  "kunci": "B",
+  "pembahasan": "Ketidakpastian adalah kurangnya informasi tentang suatu peristiwa: kemungkinannya (likelihood) dan dampaknya (effect).",
+  "ref": "Modul Manajemen Risiko TI hlm. 5–6"
+ },
+ {
+  "id": "MR-039",
+  "topik": "Konsep risiko",
+  "level": "C3",
+  "soal": "Berikut yang merupakan contoh risiko negatif dalam penerapan TI menurut modul adalah ...",
+  "opsi": {
+   "A": "Tersedianya programmer yang cukup dan kompeten di unit TI",
+   "B": "Dukungan kebijakan pimpinan",
+   "C": "Biaya lisensi perangkat lunak yang mahal",
+   "D": "Tersedianya teknologi interoperabilitas",
+   "E": "Akses terhadap big data"
+  },
+  "kunci": "C",
+  "pembahasan": "Risiko negatif menurunkan keberhasilan: jaringan tidak stabil, perangkat kurang, malware, lisensi mahal. Opsi lainnya risiko positif.",
+  "ref": "Modul Manajemen Risiko TI hlm. 5–6"
+ },
+ {
+  "id": "MR-040",
+  "topik": "Konsep dasar MR",
+  "level": "C3",
+  "soal": "Sebuah unit menerapkan prosedur manajemen risiko yang sama persis untuk semua jenis kegiatan tanpa mempertimbangkan karakteristiknya. Konsep dasar Essinger & Rosen yang dilanggar adalah ...",
+  "opsi": {
+   "A": "Manajemen risiko adalah alat sulap",
+   "B": "Manajemen risiko hanya untuk sektor keuangan",
+   "C": "Lingkungan modern makin sederhana",
+   "D": "Manajemen risiko menghilangkan seluruh risiko",
+   "E": "Harus sistematis dan konsisten, tetapi tidak kaku"
+  },
+  "kunci": "E",
+  "pembahasan": "Konsep ketiga: sistematis dan konsisten, tetapi tidak kaku (fleksibel). Sifat instrumen juga menentukan parameter strategi.",
+  "ref": "Modul Manajemen Risiko TI hlm. 7–8"
+ },
+ {
+  "id": "MR-041",
+  "topik": "Konsep dasar MR",
+  "level": "C2",
+  "soal": "Menurut konsep dasar Essinger & Rosen, parameter strategi manajemen risiko ditentukan oleh ...",
+  "opsi": {
+   "A": "Keinginan pimpinan semata tanpa mempertimbangkan konteks",
+   "B": "Sifat instrumen; tidak ada satu strategi untuk semua",
+   "C": "Anggaran tahun sebelumnya",
+   "D": "Jumlah pegawai TI",
+   "E": "Rekomendasi vendor"
+  },
+  "kunci": "B",
+  "pembahasan": "Konsep kedua: sifat instrumen menentukan parameter strategi; tidak ada satu strategi untuk semua.",
+  "ref": "Modul Manajemen Risiko TI hlm. 7–8"
+ },
+ {
+  "id": "MR-042",
+  "topik": "Tujuan MR",
+  "level": "C2",
+  "soal": "Salah satu keluaran tujuan manajemen risiko yang memetakan sebaran risiko berdasarkan kemungkinan dan dampaknya sehingga pimpinan dapat melihat prioritas adalah ...",
+  "opsi": {
+   "A": "Peta risiko (risk map)",
+   "B": "Service catalogue",
+   "C": "Roadmap EA",
+   "D": "KEDB",
+   "E": "Business case investasi TI"
+  },
+  "kunci": "A",
+  "pembahasan": "Tujuan manajemen risiko antara lain menghasilkan peta risiko (risk map).",
+  "ref": "Modul Manajemen Risiko TI hlm. 8–9"
+ },
+ {
+  "id": "MR-043",
+  "topik": "Manfaat MR sektor publik",
+  "level": "C3",
+  "soal": "Dengan manajemen risiko, sebuah instansi berhasil mengurangi pemborosan, kecurangan, dan kesalahan dalam pengadaan TI. Manfaat manajemen risiko sektor publik yang tercapai adalah ...",
+  "opsi": {
+   "A": "Inovasi",
+   "B": "Pelayanan publik",
+   "C": "Efisiensi sumber daya organisasi",
+   "D": "Keandalan pengendalian intern",
+   "E": "Peningkatan reputasi vendor"
+  },
+  "kunci": "D",
+  "pembahasan": "Keandalan pengendalian intern berarti berkurangnya pemborosan, kecurangan, dan kesalahan.",
+  "ref": "Modul Manajemen Risiko TI hlm. 8–9"
+ },
+ {
+  "id": "MR-044",
+  "topik": "Prinsip MR",
+  "level": "C3",
+  "soal": "Manajemen risiko TI di BPS Provinsi dijalankan sebagai bagian dari penyusunan rencana kerja dan pelaksanaan tugas sehari-hari, bukan sebagai kegiatan terpisah. Prinsip yang diterapkan adalah ...",
+  "opsi": {
+   "A": "Inklusif",
+   "B": "Dinamis",
+   "C": "Terintegrasi",
+   "D": "Dapat disesuaikan",
+   "E": "Perbaikan berkelanjutan"
+  },
+  "kunci": "C",
+  "pembahasan": "Prinsip terintegrasi: manajemen risiko menyatu dengan pelaksanaan tugas dan fungsi organisasi.",
+  "ref": "Modul Manajemen Risiko TI hlm. 11–13"
+ },
+ {
+  "id": "MR-045",
+  "topik": "Prinsip MR",
+  "level": "C3",
+  "soal": "Kerangka manajemen risiko TI BPS Kabupaten disusun berbeda dengan BPS Pusat karena konteks internal dan eksternalnya berbeda (SDM, infrastruktur, dan kondisi geografis). Prinsip yang diterapkan adalah ...",
+  "opsi": {
+   "A": "Terstruktur & komprehensif",
+   "B": "Inklusif",
+   "C": "Informasi tersedia & terbaik",
+   "D": "Terintegrasi",
+   "E": "Dapat disesuaikan"
+  },
+  "kunci": "E",
+  "pembahasan": "Prinsip dapat disesuaikan: manajemen risiko menyesuaikan konteks internal dan eksternal.",
+  "ref": "Modul Manajemen Risiko TI hlm. 11–13"
+ },
+ {
+  "id": "MR-046",
+  "topik": "Prinsip MR",
+  "level": "C3",
+  "soal": "Dalam menetapkan level kemungkinan, tim memakai data historis gangguan tiga tahun terakhir, hasil observasi, dan penilaian ahli. Prinsip manajemen risiko yang diterapkan adalah ...",
+  "opsi": {
+   "A": "Dinamis",
+   "B": "Informasi tersedia & terbaik",
+   "C": "Faktor manusia & budaya",
+   "D": "Inklusif",
+   "E": "Terstruktur dan komprehensif"
+  },
+  "kunci": "B",
+  "pembahasan": "Prinsip informasi tersedia & terbaik: berbasis data historis, pengalaman, observasi, perkiraan, dan penilaian ahli.",
+  "ref": "Modul Manajemen Risiko TI hlm. 11–13"
+ },
+ {
+  "id": "MR-047",
+  "topik": "Prinsip MR",
+  "level": "C3",
+  "soal": "Penerapan manajemen risiko di sebuah unit tidak efektif karena pegawai menganggapnya sekadar formalitas administrasi. Prinsip yang menjelaskan pengaruh kondisi ini adalah ...",
+  "opsi": {
+   "A": "Faktor manusia & budaya",
+   "B": "Terstruktur & komprehensif",
+   "C": "Dapat disesuaikan",
+   "D": "Informasi tersedia & terbaik",
+   "E": "Terintegrasi"
+  },
+  "kunci": "A",
+  "pembahasan": "Prinsip faktor manusia & budaya: penerapan dipengaruhi kapasitas, persepsi, kesungguhan, dan budaya kerja pegawai.",
+  "ref": "Modul Manajemen Risiko TI hlm. 11–13"
+ },
+ {
+  "id": "MR-048",
+  "topik": "Kepemimpinan & komitmen",
+  "level": "C2",
+  "soal": "Siklus kepemimpinan dan komitmen dalam kerangka kerja manajemen risiko TI menurut modul adalah ...",
+  "opsi": {
+   "A": "Desain → Integrasi → Perbaikan → Implementasi → Evaluasi",
+   "B": "Plan → Do → Check → Act → Report",
+   "C": "Identifikasi → Analisis → Evaluasi → Penanganan → Pemantauan → Pelaporan",
+   "D": "Integrasi → Desain → Implementasi → Pemantauan & Evaluasi → Perbaikan",
+   "E": "Visi → Bisnis → Data → Aplikasi → Teknologi"
+  },
+  "kunci": "D",
+  "pembahasan": "Siklus: Integrasi → Desain → Implementasi → Pemantauan & Evaluasi → Perbaikan.",
+  "ref": "Modul Manajemen Risiko TI hlm. 13–15"
+ },
+ {
+  "id": "MR-049",
+  "topik": "Proses MR",
+  "level": "C2",
+  "soal": "Berikut yang termasuk enam proses manajemen risiko TI menurut modul, kecuali ...",
+  "opsi": {
+   "A": "Komunikasi & konsultasi",
+   "B": "Penetapan konteks",
+   "C": "Pengadaan perangkat",
+   "D": "Penanganan risiko",
+   "E": "Pencatatan & pelaporan"
+  },
+  "kunci": "C",
+  "pembahasan": "Enam proses: komunikasi & konsultasi, penetapan konteks, penilaian, penanganan, pemantauan & reviu, pencatatan & pelaporan.",
+  "ref": "Modul Manajemen Risiko TI hlm. 15–16"
+ },
+ {
+  "id": "MR-050",
+  "topik": "Struktur MR",
+  "level": "C2",
+  "soal": "Dalam struktur manajemen risiko TI, pihak yang berperan sebagai komite manajemen risiko dan menetapkan kebijakan strategis adalah ...",
+  "opsi": {
+   "A": "Unit Pemilik Risiko",
+   "B": "Unit Kepatuhan Risiko",
+   "C": "Service desk",
+   "D": "Vendor",
+   "E": "Komite Pengarah TI"
+  },
+  "kunci": "E",
+  "pembahasan": "Komite Pengarah TI menetapkan kebijakan strategis; UKR mengawasi; UPR melaksanakan.",
+  "ref": "Modul Manajemen Risiko TI hlm. 16–18"
+ },
+ {
+  "id": "MR-051",
+  "topik": "Budaya sadar risiko",
+  "level": "C2",
+  "soal": "Budaya sadar risiko menurut modul ditandai dengan ...",
+  "opsi": {
+   "A": "Pegawai menghindari semua kegiatan yang berisiko agar tidak ada temuan audit",
+   "B": "Pegawai mengenali dan menindaklanjuti risiko positif maupun negatif",
+   "C": "Hanya pimpinan yang memahami risiko",
+   "D": "Risiko hanya dibahas saat audit",
+   "E": "Pegawai menyerahkan semua risiko kepada vendor"
+  },
+  "kunci": "B",
+  "pembahasan": "Budaya sadar risiko: pegawai mengenal, memahami, mengakui kemungkinan risiko (positif & negatif) lalu menindaklanjutinya.",
+  "ref": "Modul Manajemen Risiko TI hlm. 17–18"
+ },
+ {
+  "id": "MR-052",
+  "topik": "Komunikasi & konsultasi",
+  "level": "C2",
+  "soal": "Perbedaan komunikasi dan konsultasi dalam manajemen risiko TI adalah ...",
+  "opsi": {
+   "A": "Komunikasi meningkatkan kesadaran; konsultasi mencari umpan balik",
+   "B": "Komunikasi hanya tertulis, konsultasi hanya lisan",
+   "C": "Komunikasi dilakukan sekali di awal, sedangkan konsultasi dilakukan setiap hari",
+   "D": "Komunikasi untuk vendor, konsultasi untuk pegawai",
+   "E": "Tidak ada perbedaan"
+  },
+  "kunci": "A",
+  "pembahasan": "Komunikasi meningkatkan kesadaran; konsultasi mencari umpan balik untuk keputusan. Keduanya berkelanjutan dan berulang.",
+  "ref": "Modul Manajemen Risiko TI hlm. 20–21"
+ },
+ {
+  "id": "MR-053",
+  "topik": "Penetapan konteks",
+  "level": "C2",
+  "soal": "Dalam inventarisasi informasi umum pada penetapan konteks, periode penerapan manajemen risiko TI pada contoh modul adalah ...",
+  "opsi": {
+   "A": "1 bulan",
+   "B": "3 bulan",
+   "C": "6 bulan",
+   "D": "5 tahun",
+   "E": "1 tahun"
+  },
+  "kunci": "E",
+  "pembahasan": "Inventarisasi informasi umum memuat nama UPR, tugas, fungsi, dan periode (1 tahun).",
+  "ref": "Modul Manajemen Risiko TI hlm. 21–23"
+ },
+ {
+  "id": "MR-054",
+  "topik": "Penetapan konteks",
+  "level": "C3",
+  "soal": "Pada contoh struktur pelaksana manajemen risiko TI BPS, jabatan yang berperan sebagai Pemilik Risiko TI adalah ...",
+  "opsi": {
+   "A": "Direktur Sistem Informasi Statistik",
+   "B": "Koordinator Fungsi Integrasi Sistem Informasi Statistik",
+   "C": "Deputi Bidang Metodologi dan Informasi Statistik",
+   "D": "Inspektur Utama",
+   "E": "Kepala Bagian Umum"
+  },
+  "kunci": "C",
+  "pembahasan": "Contoh BPS: Pemilik Risiko = Deputi MIS; Koordinator Risiko = Direktur SIS; Pengelola Risiko = Koordinator Fungsi Integrasi SIS.",
+  "ref": "Modul Manajemen Risiko TI hlm. 23–25"
+ },
+ {
+  "id": "MR-055",
+  "topik": "Penetapan konteks",
+  "level": "C2",
+  "soal": "Pada langkah identifikasi peraturan dalam penetapan konteks, modul mencontohkan Perka BPS No. 73 Tahun 2016 yang mengatur ...",
+  "opsi": {
+   "A": "Pedoman Manajemen Risiko SPBE",
+   "B": "Standar Pelayanan Publik",
+   "C": "Pengadaan Barang/Jasa",
+   "D": "Prinsip Tata Kelola TI",
+   "E": "Kearsipan"
+  },
+  "kunci": "D",
+  "pembahasan": "Perka BPS 73/2016 tentang Prinsip Tata Kelola TI (6 prinsip: manajemen, organisasi, data & informasi, aplikasi, teknologi, keamanan TI).",
+  "ref": "Modul Manajemen Risiko TI hlm. 25–26"
+ },
+ {
+  "id": "MR-056",
+  "topik": "Kategori risiko",
+  "level": "C3",
+  "soal": "Risiko \"server di BPS Kabupaten rusak akibat banjir yang merendam ruang server\" dengan penyebab utama banjir paling tepat dikategorikan sebagai risiko ...",
+  "opsi": {
+   "A": "Aplikasi",
+   "B": "SDM",
+   "C": "Pengadaan",
+   "D": "Infrastruktur",
+   "E": "Bencana alam"
+  },
+  "kunci": "E",
+  "pembahasan": "Kategori ditentukan dari penyebab. Penyebabnya banjir sehingga kategorinya bencana alam.",
+  "ref": "Modul Manajemen Risiko TI hlm. 26–28"
+ },
+ {
+  "id": "MR-057",
+  "topik": "Area dampak",
+  "level": "C3",
+  "soal": "Kebocoran data responden yang diberitakan media nasional menyebabkan menurunnya kepercayaan publik terhadap BPS. Area dampak yang paling tepat adalah ...",
+  "opsi": {
+   "A": "Finansial",
+   "B": "Operasional & aset TIK",
+   "C": "SDM",
+   "D": "Reputasi",
+   "E": "Kinerja"
+  },
+  "kunci": "D",
+  "pembahasan": "Area dampak ditentukan dari dampak; turunnya kepercayaan publik termasuk area reputasi.",
+  "ref": "Modul Manajemen Risiko TI hlm. 28–29"
+ },
+ {
+  "id": "MR-058",
+  "topik": "Kriteria kemungkinan",
+  "level": "C3",
+  "soal": "Berdasarkan contoh kriteria kemungkinan pada modul, kejadian dengan peluang 30% dalam satu tahun termasuk level ...",
+  "opsi": {
+   "A": "1 Hampir tidak terjadi",
+   "B": "4 Sering terjadi",
+   "C": "2 Jarang terjadi",
+   "D": "3 Kadang-kadang",
+   "E": "5 Hampir pasti"
+  },
+  "kunci": "B",
+  "pembahasan": "Level 4 Sering terjadi = peluang 20–50% dalam 1 tahun (10–12 kali/tahun).",
+  "ref": "Modul Manajemen Risiko TI hlm. 29–31"
+ },
+ {
+  "id": "MR-059",
+  "topik": "Kategori risiko",
+  "level": "C2",
+  "soal": "Dalam contoh kategori risiko PermenPAN-RB 5/2020 pada modul, aspek kerahasiaan, keutuhan, ketersediaan, keaslian, dan nonrepudiation termasuk kategori risiko ...",
+  "opsi": {
+   "A": "Keamanan",
+   "B": "Data & Informasi",
+   "C": "Layanan",
+   "D": "Aplikasi",
+   "E": "Kepatuhan"
+  },
+  "kunci": "A",
+  "pembahasan": "Kategori Keamanan mencakup kerahasiaan, keutuhan, ketersediaan, keaslian, dan nonrepudiation.",
+  "ref": "Modul Manajemen Risiko TI hlm. 26–28"
+ },
+ {
+  "id": "MR-060",
+  "topik": "Kriteria kemungkinan",
+  "level": "C2",
+  "soal": "Menurut modul, kriteria kemungkinan dapat ditetapkan dengan pendekatan berikut, kecuali ...",
+  "opsi": {
+   "A": "Probabilitas statistik",
+   "B": "Frekuensi per satuan waktu",
+   "C": "Harga perangkat yang terdampak",
+   "D": "Expert judgement",
+   "E": "Persentase peluang dalam satu tahun"
+  },
+  "kunci": "C",
+  "pembahasan": "Kriteria kemungkinan ditetapkan dengan probabilitas statistik, frekuensi per satuan waktu, atau expert judgement.",
+  "ref": "Modul Manajemen Risiko TI hlm. 29–31"
+ },
+ {
+  "id": "MR-061",
+  "topik": "Matriks analisis risiko",
+  "level": "C3",
+  "soal": "Menggunakan matriks analisis risiko 5×5 versi PermenPAN-RB pada modul, risiko dengan level kemungkinan 3 (kadang-kadang) dan level dampak 3 (cukup signifikan) memiliki besaran dan level risiko ...",
+  "opsi": {
+   "A": "9 – Rendah",
+   "B": "12 – Sedang",
+   "C": "16 – Tinggi",
+   "D": "14 – Sedang",
+   "E": "17 – Tinggi"
+  },
+  "kunci": "D",
+  "pembahasan": "Baris kemungkinan 3, kolom dampak 3 = 14, termasuk rentang 11–15 (Sedang).",
+  "ref": "Modul Manajemen Risiko TI hlm. 32–35"
+ },
+ {
+  "id": "MR-062",
+  "topik": "Matriks analisis risiko",
+  "level": "C4",
+  "soal": "Pada matriks 5×5 versi PermenPAN-RB, risiko dengan kemungkinan 1 (hampir tidak terjadi) tetapi dampak 5 (sangat signifikan) memiliki besaran ...",
+  "opsi": {
+   "A": "5 – Sangat Rendah",
+   "B": "8 – Rendah",
+   "C": "20 – Tinggi",
+   "D": "13 – Sedang",
+   "E": "25 – Sangat Tinggi"
+  },
+  "kunci": "C",
+  "pembahasan": "Baris kemungkinan 1, kolom dampak 5 = 20 (Tinggi). Matriks ini memberi bobot besar pada dampak sangat signifikan meskipun jarang terjadi.",
+  "ref": "Modul Manajemen Risiko TI hlm. 32–35"
+ },
+ {
+  "id": "MR-063",
+  "topik": "Matriks analisis risiko",
+  "level": "C4",
+  "soal": "Pada matriks 5×5 versi PermenPAN-RB, risiko dengan kemungkinan 5 (hampir pasti) dan dampak 1 (tidak signifikan) memiliki besaran dan level ...",
+  "opsi": {
+   "A": "5 – Sangat Rendah",
+   "B": "15 – Sedang",
+   "C": "20 – Tinggi",
+   "D": "25 – Sangat Tinggi",
+   "E": "9 – Rendah"
+  },
+  "kunci": "E",
+  "pembahasan": "Baris kemungkinan 5, kolom dampak 1 = 9, termasuk rentang 6–10 (Rendah).",
+  "ref": "Modul Manajemen Risiko TI hlm. 32–35"
+ },
+ {
+  "id": "MR-064",
+  "topik": "Matriks analisis risiko",
+  "level": "C3",
+  "soal": "Risiko dengan kemungkinan 4 (sering) dan dampak 5 (sangat signifikan) pada matriks versi PermenPAN-RB memiliki level risiko ...",
+  "opsi": {
+   "A": "Sangat Tinggi",
+   "B": "Sedang",
+   "C": "Tinggi",
+   "D": "Rendah",
+   "E": "Sangat Rendah"
+  },
+  "kunci": "A",
+  "pembahasan": "Baris 4, kolom 5 = 24, termasuk rentang 21–25 (Sangat Tinggi).",
+  "ref": "Modul Manajemen Risiko TI hlm. 32–35"
+ },
+ {
+  "id": "MR-065",
+  "topik": "Matriks analisis risiko",
+  "level": "C3",
+  "soal": "Sebuah organisasi memakai matriks alternatif dengan rumus besaran = kemungkinan × dampak. Risiko dengan kemungkinan 3 dan dampak 4 memiliki besaran dan level ...",
+  "opsi": {
+   "A": "7 – Rendah",
+   "B": "12 – Sedang",
+   "C": "14 – Sedang",
+   "D": "17 – Tinggi",
+   "E": "20 – Tinggi"
+  },
+  "kunci": "B",
+  "pembahasan": "3 × 4 = 12, termasuk rentang 11–15 (Sedang).",
+  "ref": "Modul Manajemen Risiko TI hlm. 33–35"
+ },
+ {
+  "id": "MR-066",
+  "topik": "Selera risiko",
+  "level": "C3",
+  "soal": "Berdasarkan contoh pada modul, selera risiko positif kategori SDM TI adalah 20. Sebuah risiko positif kategori SDM TI memiliki besaran 18. Keputusan yang tepat adalah ...",
+  "opsi": {
+   "A": "Ditangani karena besarannya sudah di atas angka 11 (Sedang)",
+   "B": "Tidak wajib ditangani karena di bawah selera risiko",
+   "C": "Risiko dieskalasi ke Komite Pengarah",
+   "D": "Risiko langsung diterima tanpa dicatat",
+   "E": "Risiko dialihkan ke vendor"
+  },
+  "kunci": "B",
+  "pembahasan": "Selera risiko adalah ambang minimum besaran yang harus ditangani. Besaran 18 < 20 sehingga tidak wajib ditangani.",
+  "ref": "Modul Manajemen Risiko TI hlm. 35–37"
+ },
+ {
+  "id": "MR-067",
+  "topik": "Identifikasi risiko",
+  "level": "C2",
+  "soal": "Dalam identifikasi risiko, unsur yang dijelaskan sebagai akar masalah dan dapat berasal dari internal maupun eksternal adalah ...",
+  "opsi": {
+   "A": "Penyebab",
+   "B": "Kejadian",
+   "C": "Dampak",
+   "D": "Area dampak",
+   "E": "Selera risiko"
+  },
+  "kunci": "A",
+  "pembahasan": "Identifikasi memuat jenis, kejadian, penyebab (akar masalah internal/eksternal), kategori, dampak, dan area dampak.",
+  "ref": "Modul Manajemen Risiko TI hlm. 37–39"
+ },
+ {
+  "id": "MR-068",
+  "topik": "Evaluasi risiko",
+  "level": "C3",
+  "soal": "Dua risiko negatif memiliki besaran yang sama, yaitu 19, dan keduanya di atas selera risiko. Untuk menentukan mana yang ditangani lebih dulu, menurut modul digunakan ...",
+  "opsi": {
+   "A": "Urutan abjad nama risiko",
+   "B": "Undian",
+   "C": "Risiko yang dicatat lebih dulu",
+   "D": "Expert judgement",
+   "E": "Biaya penanganan termurah"
+  },
+  "kunci": "D",
+  "pembahasan": "Prioritas diurutkan menurut besaran; jika besaran sama, digunakan expert judgement.",
+  "ref": "Modul Manajemen Risiko TI hlm. 39–40"
+ },
+ {
+  "id": "MR-069",
+  "topik": "Penanganan risiko",
+  "level": "C2",
+  "soal": "Penanganan risiko menurut modul didefinisikan sebagai proses ...",
+  "opsi": {
+   "A": "Mencatat risiko ke dalam register",
+   "B": "Menghitung besaran risiko",
+   "C": "Melaporkan risiko kepada pimpinan",
+   "D": "Menghapus risiko dari daftar",
+   "E": "Memodifikasi penyebab risiko"
+  },
+  "kunci": "E",
+  "pembahasan": "Penanganan risiko adalah proses memodifikasi penyebab risiko.",
+  "ref": "Modul Manajemen Risiko TI hlm. 40–41"
+ },
+ {
+  "id": "MR-070",
+  "topik": "Penanganan risiko positif",
+  "level": "C3",
+  "soal": "BPS Provinsi berpeluang mendapat pelatihan data science gratis dari mitra. Untuk memperbesar peluang dan manfaatnya, unit TI menyiapkan proposal dan menugaskan lebih banyak pegawai mendaftar. Opsi penanganan risiko positif ini adalah ...",
+  "opsi": {
+   "A": "Eksploitasi",
+   "B": "Pembagian",
+   "C": "Peningkatan",
+   "D": "Penerimaan",
+   "E": "Transfer"
+  },
+  "kunci": "C",
+  "pembahasan": "Peningkatan menaikkan kemungkinan dan/atau dampak risiko positif. Eksploitasi dipakai bila risiko dapat dipastikan terjadi.",
+  "ref": "Modul Manajemen Risiko TI hlm. 41–43"
+ },
+ {
+  "id": "MR-071",
+  "topik": "Penanganan risiko negatif",
+  "level": "C3",
+  "soal": "Risiko gangguan tampilan minor pada aplikasi internal memiliki dampak sangat tidak signifikan, sedangkan biaya perbaikannya jauh lebih besar dari manfaatnya. Opsi penanganan yang tepat adalah ...",
+  "opsi": {
+   "A": "Mitigasi",
+   "B": "Transfer",
+   "C": "Penerimaan",
+   "D": "Penghindaran",
+   "E": "Eskalasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Penerimaan risiko negatif dipilih bila biaya > manfaat, kemungkinan sangat kecil, atau dampak sangat tidak signifikan.",
+  "ref": "Modul Manajemen Risiko TI hlm. 41–43"
+ },
+ {
+  "id": "MR-072",
+  "topik": "Penanganan risiko",
+  "level": "C2",
+  "soal": "Matriks rekomendasi opsi penanganan risiko memetakan opsi berdasarkan tiga hal, yaitu ...",
+  "opsi": {
+   "A": "Level risiko, sumber daya penanganan, dan kemampuan UPR",
+   "B": "Jumlah pegawai, anggaran tahunan, dan jumlah server yang dimiliki",
+   "C": "Kategori, area dampak, dan periode",
+   "D": "SLA, OLA, dan kontrak",
+   "E": "Visi, misi, dan tujuan"
+  },
+  "kunci": "A",
+  "pembahasan": "Matriks rekomendasi opsi berdasarkan level risiko, sumber daya penanganan, dan kemampuan UPR.",
+  "ref": "Modul Manajemen Risiko TI hlm. 43–44"
+ },
+ {
+  "id": "MR-073",
+  "topik": "Rencana penanganan",
+  "level": "C2",
+  "soal": "Rencana penanganan risiko menurut modul memuat hal berikut, kecuali ...",
+  "opsi": {
+   "A": "Opsi penanganan",
+   "B": "Daftar harga saham penyedia",
+   "C": "Rencana aksi",
+   "D": "Keluaran",
+   "E": "Jadwal implementasi dan penanggung jawab"
+  },
+  "kunci": "B",
+  "pembahasan": "Rencana penanganan memuat opsi, rencana aksi, keluaran, jadwal implementasi, dan penanggung jawab.",
+  "ref": "Modul Manajemen Risiko TI hlm. 43–44"
+ },
+ {
+  "id": "MR-074",
+  "topik": "Risiko residual",
+  "level": "C3",
+  "soal": "Setelah mitigasi, risiko residual kategori aplikasi masih memiliki besaran 13, sedangkan selera risiko negatifnya 11. Langkah yang tepat menurut modul adalah ...",
+  "opsi": {
+   "A": "Menghentikan penanganan karena sudah dimitigasi",
+   "B": "Menaikkan selera risiko menjadi 14 agar risiko dianggap dapat diterima",
+   "C": "Menghapus risiko dari register",
+   "D": "Ulangi penilaian dan penanganan hingga di bawah selera risiko",
+   "E": "Menerima risiko tanpa catatan"
+  },
+  "kunci": "D",
+  "pembahasan": "Penilaian diulang sampai risiko residual di bawah selera risiko.",
+  "ref": "Modul Manajemen Risiko TI hlm. 44–45"
+ },
+ {
+  "id": "MR-075",
+  "topik": "Pemantauan",
+  "level": "C2",
+  "soal": "Pemantauan berkelanjutan dalam manajemen risiko TI dilakukan ...",
+  "opsi": {
+   "A": "Setahun sekali oleh auditor eksternal yang ditunjuk pimpinan",
+   "B": "Hanya saat terjadi insiden",
+   "C": "Triwulanan oleh Komite Pengarah",
+   "D": "Lima tahun sekali",
+   "E": "Setiap hari oleh UPR sebagai bagian proses bisnis"
+  },
+  "kunci": "E",
+  "pembahasan": "Pemantauan berkelanjutan dilakukan terus-menerus, harian oleh UPR. Pemantauan berkala dilakukan triwulanan, tahunan, atau insidental.",
+  "ref": "Modul Manajemen Risiko TI hlm. 45–46"
+ },
+ {
+  "id": "MR-076",
+  "topik": "Reviu implementasi",
+  "level": "C2",
+  "soal": "Reviu implementasi manajemen risiko TI untuk menilai kesesuaian proses dengan ketentuan dilakukan secara ...",
+  "opsi": {
+   "A": "Harian",
+   "B": "Mingguan",
+   "C": "Lima tahunan",
+   "D": "Hanya sekali saat awal penerapan",
+   "E": "Triwulanan atau insidental"
+  },
+  "kunci": "E",
+  "pembahasan": "Reviu implementasi dilakukan triwulanan atau insidental.",
+  "ref": "Modul Manajemen Risiko TI hlm. 45–47"
+ },
+ {
+  "id": "MR-077",
+  "topik": "Kematangan MR",
+  "level": "C2",
+  "soal": "Dalam reviu tingkat kematangan manajemen risiko TI, bobot komponen kepemimpinan adalah ...",
+  "opsi": {
+   "A": "15%",
+   "B": "10%",
+   "C": "25%",
+   "D": "45%",
+   "E": "50%"
+  },
+  "kunci": "A",
+  "pembahasan": "Bobot: kepemimpinan 15%, proses 45%, aktivitas penanganan 25%, hasil penerapan 15%.",
+  "ref": "Modul Manajemen Risiko TI hlm. 46–48"
+ },
+ {
+  "id": "MR-078",
+  "topik": "Kematangan MR",
+  "level": "C3",
+  "soal": "Di dalam komponen proses manajemen risiko (bobot 45%), subkomponen dengan bobot terbesar kedua setelah identifikasi (30%) adalah ...",
+  "opsi": {
+   "A": "Konteks",
+   "B": "Penanganan",
+   "C": "Analisis",
+   "D": "Komunikasi",
+   "E": "Evaluasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Bobot dalam proses: konteks 15%, identifikasi 30%, analisis 10%, evaluasi 5%, penanganan 25%, pemantauan & reviu 5%, komunikasi 10%.",
+  "ref": "Modul Manajemen Risiko TI hlm. 46–48"
+ },
+ {
+  "id": "MR-079",
+  "topik": "Kematangan MR",
+  "level": "C3",
+  "soal": "Pada komponen aktivitas penanganan (bobot 25%), subkomponen \"penanganan dijalankan\" memiliki bobot ...",
+  "opsi": {
+   "A": "30%",
+   "B": "50%",
+   "C": "60%",
+   "D": "70%",
+   "E": "100%"
+  },
+  "kunci": "D",
+  "pembahasan": "Aktivitas penanganan: penanganan dijalankan 70%, keberhasilan menurunkan level 30%.",
+  "ref": "Modul Manajemen Risiko TI hlm. 46–48"
+ },
+ {
+  "id": "MR-080",
+  "topik": "Kematangan MR",
+  "level": "C3",
+  "soal": "Hasil reviu kematangan manajemen risiko TI sebuah unit adalah 52. Level kematangan unit tersebut adalah ...",
+  "opsi": {
+   "A": "Level 1 Belum sadar risiko",
+   "B": "Level 3 Risiko ditetapkan",
+   "C": "Level 2 Sadar risiko",
+   "D": "Level 4 Risiko dikelola",
+   "E": "Level 5 Dapat menangani risiko"
+  },
+  "kunci": "C",
+  "pembahasan": "Nilai 30–54,99 = Level 2 Sadar risiko.",
+  "ref": "Modul Manajemen Risiko TI hlm. 47–49"
+ },
+ {
+  "id": "MR-081",
+  "topik": "Kematangan MR",
+  "level": "C3",
+  "soal": "Pada sebuah unit, seluruh pihak (bukan hanya penanggung jawab langsung) sudah mampu memberi jaminan atas pengelolaan risiko. Level kematangan unit tersebut adalah ...",
+  "opsi": {
+   "A": "Level 5 Dapat menangani risiko",
+   "B": "Level 2 Sadar risiko",
+   "C": "Level 3 Risiko ditetapkan",
+   "D": "Level 4 Risiko dikelola",
+   "E": "Level 1 Belum sadar risiko"
+  },
+  "kunci": "A",
+  "pembahasan": "Level 5 (90–100): seluruh pihak mampu memberi jaminan. Level 4: jaminan hanya oleh penanggung jawab langsung.",
+  "ref": "Modul Manajemen Risiko TI hlm. 47–49"
+ },
+ {
+  "id": "MR-082",
+  "topik": "Pelaporan",
+  "level": "C3",
+  "soal": "Kepala BPS Provinsi meminta laporan khusus status risiko keamanan informasi menjelang pelaksanaan sensus, di luar jadwal laporan triwulanan. Jenis pelaporan ini adalah ...",
+  "opsi": {
+   "A": "Periodik",
+   "B": "Tahunan",
+   "C": "Berkelanjutan",
+   "D": "Insidental",
+   "E": "Reviu kematangan"
+  },
+  "kunci": "D",
+  "pembahasan": "Pelaporan insidental dibuat untuk kondisi abnormal yang perlu segera dilaporkan atau atas permintaan pimpinan.",
+  "ref": "Modul Manajemen Risiko TI hlm. 49"
+ },
+ {
+  "id": "MR-083",
+  "topik": "Pelaporan",
+  "level": "C2",
+  "soal": "Tujuan pencatatan dan pelaporan manajemen risiko TI menurut modul meliputi hal berikut, kecuali ...",
+  "opsi": {
+   "A": "Mengomunikasikan aktivitas dan keluaran",
+   "B": "Menyediakan informasi untuk pengambilan keputusan",
+   "C": "Meningkatkan kualitas manajemen risiko",
+   "D": "Mendukung akuntabilitas",
+   "E": "Menggantikan seluruh proses penanganan risiko"
+  },
+  "kunci": "E",
+  "pembahasan": "Pelaporan bertujuan mengomunikasikan aktivitas & keluaran, menyediakan informasi keputusan, meningkatkan kualitas, dan akuntabilitas.",
+  "ref": "Modul Manajemen Risiko TI hlm. 49"
+ },
+ {
+  "id": "MR-084",
+  "topik": "Penetapan konteks",
+  "level": "C2",
+  "soal": "Pada langkah identifikasi pemangku kepentingan dalam penetapan konteks, pemangku kepentingan dikelompokkan menurut modul menjadi ...",
+  "opsi": {
+   "A": "Pimpinan dan staf saja",
+   "B": "Vendor dan konsultan saja",
+   "C": "Internal, eksternal, instansi, dan non-instansi beserta hubungannya",
+   "D": "Pengguna aktif dan pengguna pasif",
+   "E": "Pemilik risiko dan auditor"
+  },
+  "kunci": "C",
+  "pembahasan": "Identifikasi pemangku kepentingan mencakup pihak internal, eksternal, instansi, non-instansi, dan hubungannya.",
+  "ref": "Modul Manajemen Risiko TI hlm. 24–25"
+ },
+ {
+  "id": "MR-085",
+  "topik": "Penanganan risiko negatif",
+  "level": "C3",
+  "soal": "Risiko penundaan proyek integrasi data dinilai berada di luar kewenangan BPS Kabupaten karena bergantung pada kebijakan kementerian lain. Opsi penanganan yang tepat adalah ...",
+  "opsi": {
+   "A": "Mitigasi",
+   "B": "Eskalasi",
+   "C": "Penerimaan",
+   "D": "Penghindaran",
+   "E": "Eksploitasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Eskalasi dipilih bila penanganan berada di luar wewenang UPR sehingga dinaikkan ke unit yang lebih tinggi.",
+  "ref": "Modul Manajemen Risiko TI hlm. 41–43"
+ }
+]

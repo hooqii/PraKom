@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "IE-001",
+  "topik": "Strategi TI",
+  "level": "C2",
+  "soal": "Prinsip utama yang harus dipegang dalam menyusun strategi TI organisasi menurut modul adalah ...",
+  "opsi": {
+   "A": "efisiensi biaya TI serendah mungkin",
+   "B": "keselarasan antara strategi bisnis dan TI",
+   "C": "adopsi teknologi terbaru secepatnya",
+   "D": "sentralisasi seluruh layanan TI",
+   "E": "outsourcing pengembangan aplikasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Keselarasan antara bisnis dan TI menjadi langkah awal sekaligus prinsip utama penyusunan dan pengembangan strategi TI. VMOSA organisasi harus menjadi referensi untuk VMOS TI.",
+  "ref": "IT Enterprise, Bab II, hlm. 6, 10–11"
+ },
+ {
+  "id": "IE-002",
+  "topik": "Komponen strategi TI",
+  "level": "C2",
+  "soal": "Empat komponen utama dalam strategi TI menurut modul adalah ...",
+  "opsi": {
+   "A": "Visi, Misi, Tujuan, Sasaran, dan Program/Rencana Tindakan organisasi",
+   "B": "Strategi Layanan, Desain Layanan, Transisi Layanan, dan Operasional Layanan TI",
+   "C": "Identify, Align, Define, dan Implement dalam kerangka penyusunan strategi",
+   "D": "Enterprise Architecture, Tata Kelola TI, Manajemen Layanan TI, dan Organisasi TI",
+   "E": "Arsitektur Aplikasi, Arsitektur Data, Infrastruktur, dan Keamanan Informasi"
+  },
+  "kunci": "D",
+  "pembahasan": "Komponen yang dibutuhkan dalam menyusun strategi TI mencakup 4 komponen utama: Enterprise Architecture, Tata Kelola TI, Manajemen Layanan TI, dan Organisasi TI. Keempatnya menghasilkan analisis gap untuk Rencana Program, Roadmap, dan Rencana Belanja TI.",
+  "ref": "IT Enterprise, Bab II, hlm. 7, 14"
+ },
+ {
+  "id": "IE-003",
+  "topik": "VMOSA vs VMOS",
+  "level": "C3",
+  "soal": "Dalam kerangka strategi TI, VMOSA organisasi digunakan sebagai referensi untuk mendefinisikan VMOS TI. Huruf yang tidak ada pada VMOS TI dan maknanya adalah ...",
+  "opsi": {
+   "A": "A – Actions (program/rencana tindakan)",
+   "B": "A – Architecture (arsitektur enterprise)",
+   "C": "S – Sasaran strategis organisasi",
+   "D": "O – Operations (model operasi TI)",
+   "E": "A – Alignment (keselarasan bisnis–TI)"
+  },
+  "kunci": "A",
+  "pembahasan": "VMOSA = Vision, Mission, Objectives/Goals, Strategies, Actions (program/rencana tindakan) organisasi. VMOS TI = Vision, Mission, Objectives/Goals, Strategies TI, tanpa Actions. Program TI dituangkan dalam Rencana Program dan Roadmap TI.",
+  "ref": "IT Enterprise, Bab II, hlm. 7, 12"
+ },
+ {
+  "id": "IE-004",
+  "topik": "Interaksi komponen",
+  "level": "C3",
+  "soal": "Komponen strategi TI yang berperan menyediakan prinsip TI, kebijakan, dan standar sebagai referensi dalam mengembangkan Enterprise Architecture, Manajemen Layanan TI, dan Organisasi TI adalah ...",
+  "opsi": {
+   "A": "Rencana Belanja TI",
+   "B": "VMOS TI",
+   "C": "Tata Kelola TI",
+   "D": "Roadmap TI",
+   "E": "Konteks bisnis"
+  },
+  "kunci": "C",
+  "pembahasan": "Tata Kelola TI dibentuk untuk menyediakan prinsip TI, kebijakan, dan standar tata kelola TI sebagai referensi dalam mengembangkan EA, Manajemen Layanan TI, dan Organisasi TI.",
+  "ref": "IT Enterprise, Bab II, hlm. 13"
+ },
+ {
+  "id": "IE-005",
+  "topik": "Kerangka penyusunan strategi TI",
+  "level": "C3",
+  "soal": "Tim strategi TI memetakan visi, misi, tujuan, sasaran, dan program organisasi ke dalam visi, misi, tujuan, sasaran, dan arah kebijakan program TI untuk menjamin keselarasan. Tahap kerangka kerja penyusunan strategi TI yang dilakukan adalah ...",
+  "opsi": {
+   "A": "Identify",
+   "B": "Define",
+   "C": "Design and Analyze",
+   "D": "Operate",
+   "E": "Align"
+  },
+  "kunci": "E",
+  "pembahasan": "Tahap Align adalah pemetaan VMOSA ke VMOS TI untuk menjamin keselarasan strategi bisnis dengan strategi TI. Identify mengidentifikasi VMOSA, Define mendefinisikan VMOS TI.",
+  "ref": "IT Enterprise, Bab II, hlm. 15"
+ },
+ {
+  "id": "IE-006",
+  "topik": "Kerangka penyusunan strategi TI",
+  "level": "C3",
+  "soal": "Penyusunan operating model yang memuat tata kelola dan manajemen TI, kebijakan, standar dan prosedur layanan TI, serta struktur dan fungsi organisasi TI dilakukan pada tahap ...",
+  "opsi": {
+   "A": "Operate",
+   "B": "Implement",
+   "C": "Communicate",
+   "D": "Define",
+   "E": "Align"
+  },
+  "kunci": "A",
+  "pembahasan": "Tahap Operate menyusun operating model sebagaimana tertuang dalam tata kelola dan manajemen TI, kebijakan TI, standar dan prosedur layanan TI, serta struktur dan fungsi organisasi TI.",
+  "ref": "IT Enterprise, Bab II, hlm. 15"
+ },
+ {
+  "id": "IE-007",
+  "topik": "Kerangka penyusunan strategi TI",
+  "level": "C3",
+  "soal": "Kepala unit TI menyampaikan seluruh inisiatif TI kepada IT Steering Committee, menunjukkan manfaat melalui value delivery, dan menjalankan manajemen perubahan untuk menyosialisasikan solusi TI ke semua unit kerja. Tahap yang dilakukan adalah ...",
+  "opsi": {
+   "A": "Implement",
+   "B": "Communicate",
+   "C": "Operate",
+   "D": "Identify",
+   "E": "Design and Analyze"
+  },
+  "kunci": "B",
+  "pembahasan": "Tahap Communicate mengomunikasikan inisiatif dan kegiatan TI kepada IT Steering Committee, menyampaikan manfaat melalui value delivery, merepresentasikan knowledge TI, dan mencakup manajemen perubahan.",
+  "ref": "IT Enterprise, Bab II, hlm. 16"
+ },
+ {
+  "id": "IE-008",
+  "topik": "Mengkaji strategi TI",
+  "level": "C4",
+  "soal": "Seorang Pranata Komputer ditugaskan mengkaji strategi TI BPS tahun berjalan. Langkah yang paling tepat sesuai ruang lingkup pengkajian strategi TI adalah ...",
+  "opsi": {
+   "A": "Menyusun strategi TI baru dari awal dengan benchmarking ke beberapa instansi lain, tanpa perlu menelaah Renstra, LAKIN, dan laporan aktivitas tahun sebelumnya",
+   "B": "Mengevaluasi realisasi anggaran TI tahun lalu terhadap pagu, lalu menyusun usulan efisiensi belanja TI sebagai satu-satunya dasar revisi strategi TI",
+   "C": "Mengkaji kelengkapan komponen, keselarasan dengan strategi bisnis, prioritas, roadmap, pembiayaan, dan evaluasi strategi sebelumnya, lalu menetapkan rekomendasi perbaikan",
+   "D": "Membandingkan dokumen strategi TI BPS dengan strategi TI kementerian lain yang dinilai berhasil, lalu mengadopsi komponennya agar strategi TI lebih lengkap",
+   "E": "Melakukan audit keamanan dan kepatuhan seluruh aplikasi, kemudian menjadikan temuan audit sebagai rekomendasi utama perubahan arah strategi TI organisasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Ruang lingkup pengkajian strategi TI: kelengkapan komponen dan interaksinya, tahap penyusunan, keselarasan dengan strategi bisnis, mekanisme prioritas, roadmap dan rencana program, proyeksi pembiayaan, evaluasi pelaksanaan, identifikasi kelemahan, isu, dan peluang, serta penetapan rekomendasi dan prioritas perbaikan.",
+  "ref": "IT Enterprise, Bab II, hlm. 17–18, 20–21"
+ },
+ {
+  "id": "IE-009",
+  "topik": "Tren teknologi",
+  "level": "C2",
+  "soal": "Dua alasan utama mengapa organisasi perlu peduli terhadap tren teknologi menurut modul adalah ...",
+  "opsi": {
+   "A": "menekan jumlah pegawai melalui otomasi serta mengurangi anggaran operasional TI setiap tahun",
+   "B": "memenuhi temuan audit eksternal serta menghindari sanksi akibat penggunaan teknologi usang",
+   "C": "meningkatkan visibilitas organisasi kepada pengguna layanan serta meningkatkan peluang ide dan usaha baru",
+   "D": "mengganti seluruh sistem lama secara berkala serta mengikuti roadmap produk dari vendor utama",
+   "E": "meningkatkan keamanan siber organisasi serta menurunkan risiko hukum atas pengelolaan data"
+  },
+  "kunci": "C",
+  "pembahasan": "Modul menyebut dua alasan utama: pertama, meningkatkan visibilitas organisasi kepada pelanggan/pengguna layanan; kedua, meningkatkan peluang dengan ide-ide dan usaha baru.",
+  "ref": "IT Enterprise, Bab III, hlm. 23–24"
+ },
+ {
+  "id": "IE-010",
+  "topik": "Kajian tren teknologi",
+  "level": "C3",
+  "soal": "Dalam mengkaji tren teknologi big data untuk BPS, tim telah mengidentifikasi pendekatan teknologi terkini dan mengkaji inisiatif yang sudah berjalan. Tahap berikutnya yang tepat adalah ...",
+  "opsi": {
+   "A": "langsung melakukan pengadaan lisensi platform big data agar inisiatif yang sudah berjalan segera dapat diperluas ke seluruh unit kerja",
+   "B": "menghentikan inisiatif yang sudah berjalan karena belum sesuai praktik terbaik, lalu memulai kajian ulang dari tahap identifikasi teknologi",
+   "C": "menyusun SLA dan katalog layanan big data agar pengguna internal mengetahui layanan apa yang dapat diminta dari unit TI",
+   "D": "mengajukan opsi tren teknologi dan usulan pemanfaatannya yang sesuai kebutuhan TI dan bisnis, lalu mengkaji implikasi implementasinya",
+   "E": "melakukan audit kepatuhan terhadap inisiatif big data yang berjalan untuk memastikan kesesuaian dengan kebijakan keamanan informasi"
+  },
+  "kunci": "D",
+  "pembahasan": "Tahapan kajian tren teknologi: identifikasi dan kajian pendekatan teknologi terkini → kajian penerapan/inisiatif saat ini → mengajukan opsi tren dan usulan pemanfaatannya sesuai kebutuhan TI dan bisnis → mengkaji implikasi implementasinya.",
+  "ref": "IT Enterprise, Bab III, hlm. 25"
+ },
+ {
+  "id": "IE-011",
+  "topik": "Dampak TI",
+  "level": "C3",
+  "soal": "Pandemi Covid-19 memaksa BPS beralih ke wawancara berbasis CAPI dan pelatihan daring, sehingga strategi pengumpulan data berubah. Dalam konteks modul, peran TI dalam situasi ini paling tepat digambarkan sebagai ...",
+  "opsi": {
+   "A": "enabler yang dampaknya perlu dianalisis terhadap perubahan strategi bisnis organisasi",
+   "B": "pusat biaya yang belanjanya harus ditekan agar anggaran dapat dialihkan ke kegiatan teknis statistik",
+   "C": "faktor eksternal yang berada di luar kendali sehingga dampaknya tidak perlu dianalisis organisasi",
+   "D": "pengganti strategi bisnis organisasi, sehingga strategi bisnis cukup mengikuti arah strategi TI",
+   "E": "unit pendukung administratif yang tidak memengaruhi perumusan maupun perubahan strategi bisnis"
+  },
+  "kunci": "A",
+  "pembahasan": "Modul menekankan bahwa strategi TI harus mampu bertindak sebagai enabler terhadap strategi bisnis. Dampak TI, positif maupun negatif, perlu dianalisis terhadap perubahan strategi bisnis; pemicunya antara lain Industri 4.0 dan Covid-19.",
+  "ref": "IT Enterprise, Bab III, hlm. 27–29"
+ },
+ {
+  "id": "IE-012",
+  "topik": "Enterprise Architecture",
+  "level": "C2",
+  "soal": "Salah satu tujuan pengembangan Enterprise Architecture yang paling relevan dengan kasus BPS (banyak aplikasi berfungsi sama di unit berbeda dan proses bisnis tidak standar) adalah ...",
+  "opsi": {
+   "A": "mempercepat proses pengadaan perangkat keras dan lisensi aplikasi di setiap unit kerja",
+   "B": "menggantikan fungsi audit internal dalam mengawasi kepatuhan penggunaan TI organisasi",
+   "C": "mengurangi jumlah pegawai TI dengan memusatkan seluruh pengembangan aplikasi ke vendor",
+   "D": "menyusun SLA antara unit TI dan pengguna untuk setiap aplikasi yang sudah berjalan",
+   "E": "menghilangkan budaya silo dan mewujudkan keselarasan strategi bisnis dan TI"
+  },
+  "kunci": "E",
+  "pembahasan": "EA membantu organisasi menghilangkan budaya silo (terkotak-kotak) dan mendukung strategic business–IT alignment. Kasus BPS menunjukkan silo menyebabkan proses bisnis tidak standar, duplikasi data, dan banyak aplikasi berfungsi sama.",
+  "ref": "IT Enterprise, Bab IV, hlm. 34, 51"
+ },
+ {
+  "id": "IE-013",
+  "topik": "Framework EA",
+  "level": "C2",
+  "soal": "Berikut yang termasuk framework Enterprise Architecture, kecuali ...",
+  "opsi": {
+   "A": "TOGAF",
+   "B": "Zachman Framework",
+   "C": "FEAF",
+   "D": "ITIL",
+   "E": "DoDAF"
+  },
+  "kunci": "D",
+  "pembahasan": "Framework EA yang disebut modul: Zachman, DoDAF, MODAF, ArchiMate, FEAF, TOGAF, EABOK, SABSA. ITIL adalah kerangka praktik manajemen layanan TI.",
+  "ref": "IT Enterprise, Bab IV, hlm. 35"
+ },
+ {
+  "id": "IE-014",
+  "topik": "Komponen EA",
+  "level": "C2",
+  "soal": "Komponen Enterprise Architecture menurut modul terdiri atas ...",
+  "opsi": {
+   "A": "domain dan referensi arsitektur",
+   "B": "as-is dan to-be",
+   "C": "aplikasi dan infrastruktur",
+   "D": "kebijakan dan prosedur",
+   "E": "visi dan roadmap"
+  },
+  "kunci": "A",
+  "pembahasan": "Komponen EA terdiri atas domain arsitektur (substansi: visi, proses bisnis, data dan informasi, layanan, aplikasi, infrastruktur, keamanan) dan referensi arsitektur (komponen dasar baku sebagai acuan penyusunan tiap domain).",
+  "ref": "IT Enterprise, Bab IV, hlm. 35–36"
+ },
+ {
+  "id": "IE-015",
+  "topik": "Domain EA",
+  "level": "C3",
+  "soal": "Dalam menyusun arsitektur domain data, tim justru sibuk merancang tabel, indeks, dan skema penyimpanan fisik. Menurut modul, tindakan tersebut kurang tepat karena ...",
+  "opsi": {
+   "A": "domain data seharusnya disusun setelah domain teknologi selesai, karena struktur penyimpanan bergantung pada platform yang dipilih",
+   "B": "tujuan arsitektur data adalah mendefinisikan entitas data yang relevan sebagai input/output proses bisnis, bukan merancang penyimpanan fisik dan logik",
+   "C": "domain data tidak berelasi dengan domain bisnis, sehingga cukup diturunkan dari kebutuhan aplikasi yang akan dibangun tim",
+   "D": "perancangan tabel, indeks, dan skema fisik merupakan tugas domain keamanan karena berkaitan dengan pengendalian akses data",
+   "E": "domain data hanya berisi daftar aplikasi pengolah data beserta pemiliknya, bukan entitas atau aliran data organisasi"
+  },
+  "kunci": "B",
+  "pembahasan": "Modul menegaskan bahwa dalam menyusun arsitektur data tidak harus memperhatikan rancangan database. Tujuannya mendefinisikan entitas data yang relevan, yang bergerak di antara proses bisnis sebagai input dan output, bukan merancang sistem penyimpanan fisik dan logik.",
+  "ref": "IT Enterprise, Bab IV, hlm. 40–41"
+ },
+ {
+  "id": "IE-016",
+  "topik": "Domain EA",
+  "level": "C3",
+  "soal": "Pernyataan yang tepat tentang domain aplikasi dalam Enterprise Architecture adalah ...",
+  "opsi": {
+   "A": "aplikasi didefinisikan sebagai sistem komputer lengkap beserta bahasa pemrograman, server, dan spesifikasi teknologi yang dipakai",
+   "B": "domain aplikasi berisi daftar perangkat jaringan, server, dan media penyimpanan yang dibutuhkan untuk menjalankan sistem",
+   "C": "aplikasi didefinisikan sebagai grup logik kemampuan tanpa merujuk teknologi khusus, karena aplikasi relatif stabil sedangkan teknologinya berubah",
+   "D": "domain aplikasi hanya berelasi dengan domain visi, sehingga dapat disusun tanpa mengacu pada arsitektur data dan bisnis",
+   "E": "domain aplikasi menentukan desain antarmuka pengguna secara detail, termasuk tata letak layar dan alur navigasi aplikasi"
+  },
+  "kunci": "C",
+  "pembahasan": "Arsitektur aplikasi tidak memperhatikan perancangan sistem aplikasi. Aplikasi diuraikan sebagai grup logik kemampuan untuk mengatur objek data dan mendukung fungsi bisnis, tanpa mereferensikan teknologi khusus. Aplikasi stabil, sedangkan teknologi implementasinya berubah.",
+  "ref": "IT Enterprise, Bab IV, hlm. 42"
+ },
+ {
+  "id": "IE-017",
+  "topik": "Domain EA",
+  "level": "C2",
+  "soal": "Mengacu pada Peraturan Presiden tentang Arsitektur SPBE sebagaimana dikutip modul, domain layanan terhubung secara langsung dengan domain ...",
+  "opsi": {
+   "A": "teknologi dan keamanan, karena layanan dijalankan di atas infrastruktur",
+   "B": "keamanan saja, karena layanan publik harus dilindungi kerahasiaannya",
+   "C": "visi saja, karena layanan merupakan turunan langsung dari visi instansi",
+   "D": "visi, proses bisnis, data, dan aplikasi",
+   "E": "infrastruktur, teknologi, dan keamanan sebagai fondasi teknis layanan"
+  },
+  "kunci": "D",
+  "pembahasan": "Modul menyebut bahwa domain layanan terhubung langsung dengan domain visi, domain proses bisnis, domain data, serta domain aplikasi (Gambar 4).",
+  "ref": "IT Enterprise, Bab IV, hlm. 38–39"
+ },
+ {
+  "id": "IE-018",
+  "topik": "Pengembangan EA",
+  "level": "C3",
+  "soal": "Dalam menyusun arsitektur target, tim EA BPS mempelajari praktik kantor statistik negara lain yang telah menerapkan GSBPM untuk menghasilkan ide perbaikan proses. Pendekatan yang digunakan adalah ...",
+  "opsi": {
+   "A": "benchmarking",
+   "B": "brainstorming",
+   "C": "gap analysis",
+   "D": "preliminary",
+   "E": "roadmapping"
+  },
+  "kunci": "A",
+  "pembahasan": "Penyusunan arsitektur target dapat menggunakan dua pendekatan: benchmarking (belajar dari produk, proses, dan pengalaman pihak lain) dan brainstorming (memunculkan ide dari dalam untuk dirumuskan menjadi target).",
+  "ref": "IT Enterprise, Bab IV, hlm. 47–48"
+ },
+ {
+  "id": "IE-019",
+  "topik": "Pengembangan EA",
+  "level": "C2",
+  "soal": "Urutan tahapan pengembangan Enterprise Architecture yang benar adalah ...",
+  "opsi": {
+   "A": "As-Is – Persiapan – Target – Roadmap – Analisis kesenjangan",
+   "B": "Target – As-Is – Persiapan – Analisis kesenjangan – Roadmap",
+   "C": "Persiapan – Target – As-Is – Roadmap – Analisis kesenjangan",
+   "D": "Persiapan – Analisis kesenjangan – As-Is – Target – Roadmap",
+   "E": "Persiapan – As-Is – Target – Analisis kesenjangan – Roadmap"
+  },
+  "kunci": "E",
+  "pembahasan": "Tahapan pengembangan EA: Persiapan/Preliminary → Menyusun EA As-Is → Mengembangkan EA Target → Melakukan analisis kesenjangan → Menyusun peta jalan (roadmap).",
+  "ref": "IT Enterprise, Bab IV, hlm. 46–49"
+ },
+ {
+  "id": "IE-020",
+  "topik": "Kasus EA BPS",
+  "level": "C3",
+  "soal": "Dalam arsitektur target EA BPS, referensi yang digunakan untuk domain bisnis, domain data, dan domain aplikasi berturut-turut adalah ...",
+  "opsi": {
+   "A": "COBIT, ITIL, TOGAF",
+   "B": "GSIM, GSBPM, SOA",
+   "C": "GSBPM, GSIM, SOA",
+   "D": "SOA, GSIM, GSBPM",
+   "E": "TOGAF, COBIT, GSIM"
+  },
+  "kunci": "C",
+  "pembahasan": "Untuk arsitektur bisnis BPS merujuk Generic Statistical Business Process Model (GSBPM), domain data merujuk Generic Statistical Information Model (GSIM), dan domain aplikasi merujuk Service Oriented Architecture (SOA), dalam kerangka TOGAF 9.2.",
+  "ref": "IT Enterprise, Bab IV, hlm. 51–52"
+ },
+ {
+  "id": "IE-021",
+  "topik": "Kebijakan TI",
+  "level": "C2",
+  "soal": "Kebijakan TI menurut modul didefinisikan sebagai ...",
+  "opsi": {
+   "A": "peraturan perundang-undangan yang bersifat memaksa dan memberi sanksi atas perilaku pengguna TI",
+   "B": "standar TI yang menjadi kontrol dan pedoman dalam merencanakan hingga memonitor TI organisasi",
+   "C": "dokumen teknis yang memuat spesifikasi perangkat keras dan perangkat lunak standar organisasi",
+   "D": "daftar layanan TI yang tersedia bagi pengguna beserta target tingkat layanan yang disepakati",
+   "E": "rencana anggaran investasi dan operasional TI tahunan yang disusun berdasarkan roadmap TI"
+  },
+  "kunci": "B",
+  "pembahasan": "Kebijakan TI adalah standar TI yang menjadi kontrol dan pedoman untuk merencanakan, mengembangkan, menjalankan, dan memonitor TI organisasi guna mencapai sasaran TI, yang pada akhirnya mendukung sasaran organisasi. Berbeda dengan hukum, kebijakan tidak memaksa.",
+  "ref": "IT Enterprise, Bab V, hlm. 53–54"
+ },
+ {
+  "id": "IE-022",
+  "topik": "Tata kelola TI",
+  "level": "C3",
+  "soal": "Pimpinan BPS ingin memastikan bahwa investasi TI yang besar benar-benar menghasilkan nilai bagi organisasi dan risiko terkait TI termitigasi. Kebutuhan ini paling tepat dijawab dengan ...",
+  "opsi": {
+   "A": "manajemen insiden",
+   "B": "pengadaan perangkat terbaru",
+   "C": "pelatihan teknis programmer",
+   "D": "tata kelola TI yang efektif",
+   "E": "penambahan bandwidth"
+  },
+  "kunci": "D",
+  "pembahasan": "Tata kelola TI yang efektif digunakan untuk memastikan investasi TI menghasilkan nilai bisnis atau manfaat bagi organisasi, dan untuk memitigasi risiko yang berhubungan dengan TI. Tata kelola TI juga memantau dan mengendalikan keputusan kapabilitas TI untuk menjamin value delivery.",
+  "ref": "IT Enterprise, Bab V, hlm. 54–55"
+ },
+ {
+  "id": "IE-023",
+  "topik": "Penyusunan tata kelola TI",
+  "level": "C3",
+  "soal": "Tahapan berikut terdapat pada penyusunan tata kelola TI tetapi tidak disebutkan pada tahapan penyusunan kebijakan TI menurut modul adalah ...",
+  "opsi": {
+   "A": "penentuan tujuan dan cakupan, serta penyusunan rencana implementasi",
+   "B": "penyusunan struktur dan RACI, serta penyusunan dokumen kebijakan",
+   "C": "penyusunan standar teknis, serta identifikasi kebijakan yang akan dikaji",
+   "D": "penyusunan prosedur operasional, serta usulan rekomendasi perubahan",
+   "E": "penyusunan model operasi dan penetapan aturan terhadap pelanggaran"
+  },
+  "kunci": "E",
+  "pembahasan": "Tahap kebijakan TI: tujuan dan cakupan, struktur dan RACI, kebijakan, standar, prosedur, rencana implementasi. Tahap tata kelola TI menambahkan prinsip-prinsip tata kelola, model operasi, kebijakan tata kelola, serta penetapan aturan terhadap pelanggaran.",
+  "ref": "IT Enterprise, Bab V, hlm. 55–56"
+ },
+ {
+  "id": "IE-024",
+  "topik": "Kerangka tata kelola",
+  "level": "C3",
+  "soal": "Dokumen tata kelola TI BPS memuat matriks yang memetakan semua aktivitas dan otoritas pengambilan keputusan TI terhadap setiap peran (siapa responsible, accountable, consulted, informed). Komponen kerangka kerja tata kelola tersebut adalah ...",
+  "opsi": {
+   "A": "model operasi tata kelola TI",
+   "B": "strategi komunikasi",
+   "C": "prinsip tata kelola TI",
+   "D": "level otoritas TI (skema RACI)",
+   "E": "rencana pembiayaan"
+  },
+  "kunci": "D",
+  "pembahasan": "Level Otoritas TI (skema RACI) menyediakan matriks semua aktivitas atau otoritas pengambilan keputusan dalam organisasi terhadap semua peran. Model operasi menjabarkan kombinasi kontrol dan sumber daya secara tersentralisasi atau desentralisasi.",
+  "ref": "IT Enterprise, Bab V, hlm. 57–58"
+ },
+ {
+  "id": "IE-025",
+  "topik": "Keselarasan bisnis-TI",
+  "level": "C2",
+  "soal": "Menurut Luftman (1993), business and IS/IT alignment adalah ...",
+  "opsi": {
+   "A": "the degree to which the strategy of IS/IT supports and is supported by the business strategy",
+   "B": "the use of information technology to reduce the operational cost of the business",
+   "C": "the process of auditing IT investment against the approved business budget",
+   "D": "the adoption of the latest technology ahead of competitors in the industry",
+   "E": "the outsourcing of IT functions to specialized providers to focus on business"
+  },
+  "kunci": "A",
+  "pembahasan": "Luftman (1993) mendefinisikan alignment sebagai the degree to which the strategy of IS/IT supports and is supported by the business strategy. Hubungannya dua arah: TI mendukung bisnis dan didukung oleh bisnis.",
+  "ref": "IT Enterprise, Bab VI, hlm. 61"
+ },
+ {
+  "id": "IE-026",
+  "topik": "SAMM",
+  "level": "C3",
+  "soal": "Kriteria SAMM yang digunakan untuk mengevaluasi nilai atau ukuran kontribusi TI terhadap strategi bisnis adalah ...",
+  "opsi": {
+   "A": "Communications (efektivitas komunikasi)",
+   "B": "Governance (tata kelola TI)",
+   "C": "Competency/Value Measurements",
+   "D": "Partnership (kemitraan bisnis–TI)",
+   "E": "Skills (keahlian SDM)"
+  },
+  "kunci": "C",
+  "pembahasan": "Competency/Value Measurements adalah nilai atau ukuran kontribusi TI terhadap strategi bisnis, dengan atribut formal assessment, SLA, balanced metrics, IT metrics, benchmarking, continuous improvement, business metrics.",
+  "ref": "IT Enterprise, Bab VI, hlm. 64"
+ },
+ {
+  "id": "IE-027",
+  "topik": "SAMM",
+  "level": "C3",
+  "soal": "Hasil asesmen menunjukkan bahwa pimpinan bisnis dan TI belum pernah secara formal membahas prioritas proyek TI dan alokasi anggarannya; tidak ada steering committee maupun kontrol anggaran. Kriteria SAMM yang paling lemah adalah ...",
+  "opsi": {
+   "A": "Governance",
+   "B": "Skills",
+   "C": "Scope and Architecture",
+   "D": "Communications",
+   "E": "Partnership"
+  },
+  "kunci": "A",
+  "pembahasan": "Governance memastikan pihak bisnis dan TI secara resmi mendiskusikan dan mereview prioritas dan alokasi sumber daya TI. Atributnya prioritization process, steering committee, IT investment management, budgetary control, IT dan business strategic planning.",
+  "ref": "IT Enterprise, Bab VI, hlm. 64"
+ },
+ {
+  "id": "IE-028",
+  "topik": "SAMM",
+  "level": "C3",
+  "soal": "Kriteria SAMM yang berfokus pada meminimalkan dampak perubahan akibat investasi TI baru, termasuk pertimbangan sumber daya manusia seperti kesiapan berubah, rekrutmen, dan retensi, adalah ...",
+  "opsi": {
+   "A": "Partnership",
+   "B": "Scope and Architecture",
+   "C": "Competency/Value Measurements",
+   "D": "Communications",
+   "E": "Skills"
+  },
+  "kunci": "E",
+  "pembahasan": "Skills: meminimalkan dampak perubahan akibat investasi TI baru, termasuk semua pertimbangan SDM. Atributnya locus of power, innovation, education, cross-training, career crossover, change readiness, hiring and retention. Scope and Architecture berfokus pada dampak investasi TI terhadap proses bisnis.",
+  "ref": "IT Enterprise, Bab VI, hlm. 64–65"
+ },
+ {
+  "id": "IE-029",
+  "topik": "Level SAMM",
+  "level": "C4",
+  "soal": "Pengukuran keselarasan bisnis–TI BPS menghasilkan nilai rata-rata 2,7 pada skala Likert 1–5. Interpretasi yang paling tepat menurut modul adalah ...",
+  "opsi": {
+   "A": "Optimized process – keselarasan bisnis dan TI telah terintegrasi penuh di seluruh kriteria",
+   "B": "Committed process – organisasi telah berkomitmen memulai penyelarasan dan sedang menuju established focused process",
+   "C": "Initial/ad hoc process – belum ada keselarasan; praktik penyelarasan bersifat sesuai kebutuhan",
+   "D": "Improved/managed process – organisasi mengelola keselarasan dengan TI sebagai pencipta nilai",
+   "E": "Established focused process – penyelarasan strategis sudah terbentuk dan fokus pada tujuan bisnis"
+  },
+  "kunci": "B",
+  "pembahasan": "Kasus modul: nilai 2,7 berada pada level Committed Process, yang berarti organisasi telah berkomitmen memulai penyelarasan strategis dan menuju Established Focused Process (level 3).",
+  "ref": "IT Enterprise, Bab VI, hlm. 65–69"
+ },
+ {
+  "id": "IE-030",
+  "topik": "Analisis kesenjangan keselarasan",
+  "level": "C2",
+  "soal": "Penilaian tingkat kesenjangan keselarasan bisnis dan TI dilakukan dengan cara ...",
+  "opsi": {
+   "A": "membandingkan anggaran TI yang direncanakan dengan realisasi belanja TI pada periode yang sama",
+   "B": "membandingkan jumlah aplikasi yang dimiliki dengan jumlah unit kerja yang dilayani unit TI",
+   "C": "membandingkan tingkat kematangan keselarasan yang diharapkan dengan tingkat realisasi kematangan keselarasan",
+   "D": "membandingkan dokumen strategi TI organisasi dengan strategi TI instansi lain yang sejenis",
+   "E": "menghitung jumlah insiden layanan TI per bulan dan membandingkannya dengan target SLA"
+  },
+  "kunci": "C",
+  "pembahasan": "Penilaian tingkat kesenjangan dilakukan dengan membandingkan tingkat kematangan keselarasan yang diharapkan dengan tingkat realisasi kematangan keselarasan. Hasil pengukuran keselarasan menjadi referensi analisis kesenjangan, berdasarkan 6 kriteria SAMM.",
+  "ref": "IT Enterprise, Bab VI, hlm. 66–67"
+ },
+ {
+  "id": "IE-031",
+  "topik": "Kinerja TI – perspektif",
+  "level": "C3",
+  "soal": "Dalam pengukuran kinerja TI pelaksanaan Susenas, aspek jumlah, beban kerja, dan kapasitas SDM pengguna TI dikelompokkan dalam perspektif ...",
+  "opsi": {
+   "A": "proses kinerja",
+   "B": "kinerja keuangan",
+   "C": "kepuasan pelanggan",
+   "D": "proses pembelajaran",
+   "E": "kesehatan organisasi"
+  },
+  "kunci": "E",
+  "pembahasan": "Lima perspektif pengukuran kinerja TI: proses kinerja, kinerja keuangan, kesehatan organisasi, kepuasan pelanggan, proses pembelajaran. Pada kasus Susenas (Tabel 2), SDM pengguna TI (jumlah, beban kerja, kapasitas) termasuk kesehatan organisasi; pelatihan petugas termasuk proses pembelajaran.",
+  "ref": "IT Enterprise, Bab VII, hlm. 73, 83–84"
+ },
+ {
+  "id": "IE-032",
+  "topik": "Metrik ITIL",
+  "level": "C3",
+  "soal": "Unit TI melaporkan \"rata-rata waktu respons insiden bulan ini 25 menit\" dan \"jumlah perubahan yang dibatalkan 3 kali\". Menurut ITIL, kedua ukuran tersebut termasuk ...",
+  "opsi": {
+   "A": "metrik teknologi",
+   "B": "metrik proses",
+   "C": "metrik layanan",
+   "D": "metrik keuangan",
+   "E": "metrik balanced scorecard"
+  },
+  "kunci": "B",
+  "pembahasan": "ITIL mendefinisikan tiga jenis metrik: teknologi (CPU, storage, bandwidth, uptime), proses (jumlah perubahan dibatalkan, rata-rata waktu respons insiden, waktu penyelesaian proses), dan layanan (end-to-end, misalnya survei kepuasan dan biaya per transaksi).",
+  "ref": "IT Enterprise, Bab VII, hlm. 74–75"
+ },
+ {
+  "id": "IE-033",
+  "topik": "Kapabilitas proses COBIT 5",
+  "level": "C3",
+  "soal": "Pada model kapabilitas proses COBIT 5 (berbasis ISO/IEC 15504), proses yang dijalankan secara konsisten dalam batas-batas yang terdefinisi dengan atribut process measurement dan process control berada pada level ...",
+  "opsi": {
+   "A": "Level 2 – Managed",
+   "B": "Level 3 – Established",
+   "C": "Level 4 – Predictable",
+   "D": "Level 5 – Optimizing",
+   "E": "Level 1 – Performed"
+  },
+  "kunci": "C",
+  "pembahasan": "Level 4 Predictable process: proses dijalankan konsisten dalam batas yang ditentukan, dengan PA 4.1 Process Measurement dan PA 4.2 Process Control. Level 3 Established memiliki PA 3.1 Process Definition dan PA 3.2 Process Deployment.",
+  "ref": "IT Enterprise, Bab VII, hlm. 78–79"
+ },
+ {
+  "id": "IE-034",
+  "topik": "Evaluasi kinerja TI",
+  "level": "C4",
+  "soal": "Tim ingin mengevaluasi kinerja TI dengan tujuan menurunkan biaya penyimpanan data. Langkah yang paling tepat setelah menetapkan tujuan adalah ...",
+  "opsi": {
+   "A": "menyalin daftar metrik dan KPI dari instansi lain yang serupa agar hasil pengukuran dapat langsung dibandingkan",
+   "B": "membatasi ruang lingkup pengukuran pada sistem penyimpanan dan sumber daya terkait, lalu mengumpulkan metrik/KPI yang relevan",
+   "C": "mengukur seluruh komponen TI organisasi secara komprehensif agar tidak ada biaya penyimpanan yang terlewat",
+   "D": "langsung menyusun rekomendasi migrasi seluruh data ke cloud karena biaya penyimpanan on-premise cenderung tinggi",
+   "E": "melakukan survei kepuasan seluruh pengguna layanan TI untuk mengetahui persepsi mereka tentang biaya penyimpanan"
+  },
+  "kunci": "B",
+  "pembahasan": "Tahapan evaluasi: tetapkan tujuan → tentukan ruang lingkup (tujuan menentukan cakupan; untuk menurunkan biaya penyimpanan, batasi pada sistem penyimpanan) → kumpulkan data/KPI → analisis dan nilai → rekomendasi. Modul juga menegaskan metrik tidak boleh disalin dari organisasi lain.",
+  "ref": "IT Enterprise, Bab VII, hlm. 80–82"
+ },
+ {
+  "id": "IE-035",
+  "topik": "Strategi SI vs TI",
+  "level": "C3",
+  "soal": "Dalam hubungan strategi bisnis, strategi SI, dan strategi TI, pernyataan yang benar adalah ...",
+  "opsi": {
+   "A": "Strategi SI bersifat supply oriented dan technology focused, sedangkan strategi TI bersifat demand oriented dan application focused",
+   "B": "Strategi TI menjawab pertanyaan apa yang dibutuhkan bisnis (what is required), sedangkan strategi SI menjawab cara penyediaannya",
+   "C": "Strategi bisnis berfokus pada aplikasi dan infrastruktur, sedangkan strategi SI dan TI berfokus pada arah dan tujuan organisasi",
+   "D": "Strategi SI demand oriented dan application focused, sedangkan strategi TI supply oriented dan technology focused",
+   "E": "Strategi SI dan strategi TI pada dasarnya identik, sehingga cukup disusun dalam satu dokumen tanpa perlu dibedakan fokusnya"
+  },
+  "kunci": "D",
+  "pembahasan": "Gambar 16: Strategi SI bersifat business based, demand oriented, application focused, dan menjawab what is required. Strategi TI bersifat activity based, supply oriented, technology focused, dan menjawab how it can be delivered.",
+  "ref": "IT Enterprise, Bab VIII, hlm. 88"
+ },
+ {
+  "id": "IE-036",
+  "topik": "Kerangka penyusunan strategi TI",
+  "level": "C2",
+  "soal": "Pada kerangka penyusunan strategi TI tujuh tahap, tahap yang menghasilkan rancangan konseptual Enterprise Architecture berupa kondisi as-is, kondisi target, analisis kesenjangan, dan arsitektur transisi adalah ...",
+  "opsi": {
+   "A": "Define & Align",
+   "B": "Operate & Implement",
+   "C": "Implement",
+   "D": "Align",
+   "E": "Design & Analyze"
+  },
+  "kunci": "E",
+  "pembahasan": "Tahap Design & Analyze menyusun rancangan konseptual EA: as-is, target, gap, dan arsitektur transisi. Define merumuskan VMOS TI, Operate menyusun operating model.",
+  "ref": "Modul IT Enterprise hlm. 9–12"
+ },
+ {
+  "id": "IE-037",
+  "topik": "Kerangka penyusunan strategi TI",
+  "level": "C3",
+  "soal": "Setelah roadmap TI disetujui, tim menerjemahkannya menjadi rencana investasi dan anggaran, menyusun prioritas program, serta menyiapkan manajemen proyek untuk setiap inisiatif. Kegiatan ini berada pada tahap ...",
+  "opsi": {
+   "A": "Implement",
+   "B": "Operate",
+   "C": "Communicate",
+   "D": "Design & Analyze",
+   "E": "Identify"
+  },
+  "kunci": "A",
+  "pembahasan": "Tahap Implement mengubah rencana program dan roadmap menjadi investasi/anggaran, manajemen proyek, dan prioritisasi.",
+  "ref": "Modul IT Enterprise hlm. 9–12"
+ },
+ {
+  "id": "IE-038",
+  "topik": "Kerangka penyusunan strategi TI",
+  "level": "C2",
+  "soal": "Tahap pertama kerangka penyusunan strategi TI, yaitu mengidentifikasi VMOSA organisasi dan arah kebijakan bisnis, disebut tahap ...",
+  "opsi": {
+   "A": "Align",
+   "B": "Identify",
+   "C": "Define",
+   "D": "Operate",
+   "E": "Communicate"
+  },
+  "kunci": "B",
+  "pembahasan": "Identify adalah tahap awal: identifikasi VMOSA dan arah kebijakan bisnis. Align baru memetakan VMOSA ke VMOS TI.",
+  "ref": "Modul IT Enterprise hlm. 9–12"
+ },
+ {
+  "id": "IE-039",
+  "topik": "Menyusun strategi TI",
+  "level": "C3",
+  "soal": "Dalam dokumen strategi TI, tim menetapkan indikator \"persentase layanan statistik yang dapat diakses daring\" dan mengaitkannya dengan indikator kinerja utama BPS. Praktik ini sesuai dengan prinsip penyusunan strategi TI, yaitu ...",
+  "opsi": {
+   "A": "KPI TI ditetapkan terpisah agar unit TI tidak terbebani target bisnis",
+   "B": "KPI TI cukup diambil dari benchmark instansi lain",
+   "C": "KPI TI harus selaras dengan KPI bisnis",
+   "D": "KPI TI hanya mengukur aspek teknis infrastruktur",
+   "E": "KPI TI ditetapkan setelah roadmap selesai dilaksanakan"
+  },
+  "kunci": "C",
+  "pembahasan": "Salah satu muatan penyusunan strategi TI adalah KPI TI yang selaras dengan KPI bisnis, sejalan dengan prinsip alignment.",
+  "ref": "Modul IT Enterprise hlm. 13–17"
+ },
+ {
+  "id": "IE-040",
+  "topik": "Menyusun strategi TI",
+  "level": "C3",
+  "soal": "Tim strategi TI membagi inisiatif menjadi tiga kelompok: inisiatif yang bisa diselesaikan dalam beberapa bulan dengan manfaat terlihat, inisiatif jangka menengah, dan inisiatif jangka panjang. Kelompok pertama dalam rencana implementasi disebut ...",
+  "opsi": {
+   "A": "Pilot project",
+   "B": "Proof of concept",
+   "C": "Retired initiative",
+   "D": "Quick wins",
+   "E": "Baseline project"
+  },
+  "kunci": "D",
+  "pembahasan": "Rencana implementasi strategi TI dibagi menjadi quick wins, jangka menengah, dan jangka panjang.",
+  "ref": "Modul IT Enterprise hlm. 13–17"
+ },
+ {
+  "id": "IE-041",
+  "topik": "Komponen strategi TI",
+  "level": "C2",
+  "soal": "Dalam komponen lengkap strategi TI menurut modul, Rencana Program dan Roadmap TI umumnya disusun untuk jangka waktu ...",
+  "opsi": {
+   "A": "1 tahun",
+   "B": "2 tahun",
+   "C": "5 tahun",
+   "D": "3 tahun",
+   "E": "10 tahun"
+  },
+  "kunci": "C",
+  "pembahasan": "Modul menyebut Rencana Program dan Roadmap TI disusun untuk 5 tahun.",
+  "ref": "Modul IT Enterprise hlm. 6–8"
+ },
+ {
+  "id": "IE-042",
+  "topik": "Komponen strategi TI",
+  "level": "C2",
+  "soal": "Berikut termasuk komponen lengkap strategi TI menurut modul, kecuali ...",
+  "opsi": {
+   "A": "VMOS TI",
+   "B": "Rencana belanja/biaya TI",
+   "C": "Organisasi/SDM TI",
+   "D": "Laporan audit keuangan tahunan",
+   "E": "Rencana program dan roadmap TI"
+  },
+  "kunci": "D",
+  "pembahasan": "Delapan komponen: VMOSA, VMOS TI, EA, tata kelola TI, manajemen layanan TI, SDM/organisasi TI, rencana program & roadmap, rencana belanja TI. Laporan audit keuangan bukan komponennya.",
+  "ref": "Modul IT Enterprise hlm. 6–8"
+ },
+ {
+  "id": "IE-043",
+  "topik": "Interaksi komponen",
+  "level": "C3",
+  "soal": "Keempat komponen utama strategi TI (EA, tata kelola TI, manajemen layanan TI, dan organisasi TI) dianalisis sehingga menghasilkan kesenjangan antara kondisi kini dan kondisi yang diharapkan. Hasil analisis kesenjangan tersebut menjadi masukan langsung bagi ...",
+  "opsi": {
+   "A": "VMOSA organisasi",
+   "B": "Fase visi arsitektur",
+   "C": "Struktur organisasi BPS",
+   "D": "Kebijakan kepegawaian",
+   "E": "Rencana program, roadmap, dan rencana belanja TI"
+  },
+  "kunci": "E",
+  "pembahasan": "Gap analysis dari empat komponen utama menjadi dasar Rencana Program, Roadmap, dan Rencana Belanja TI.",
+  "ref": "Modul IT Enterprise hlm. 6–8"
+ },
+ {
+  "id": "IE-044",
+  "topik": "Interaksi komponen",
+  "level": "C2",
+  "soal": "Dalam interaksi antarkomponen strategi TI, VMOS TI menjadi elemen kunci pada ...",
+  "opsi": {
+   "A": "Proses incident management",
+   "B": "Fase visi arsitektur di Enterprise Architecture",
+   "C": "Penyusunan SLA layanan",
+   "D": "Penetapan konteks manajemen risiko",
+   "E": "Penyusunan rencana belanja operasional dan investasi TI tahunan"
+  },
+  "kunci": "B",
+  "pembahasan": "VMOS TI merupakan elemen kunci fase Visi Arsitektur pada EA.",
+  "ref": "Modul IT Enterprise hlm. 6–8"
+ },
+ {
+  "id": "IE-045",
+  "topik": "Tren teknologi",
+  "level": "C2",
+  "soal": "Menurut modul, tren teknologi didefinisikan sebagai ...",
+  "opsi": {
+   "A": "Perkembangan teknologi yang pemanfaatannya terarah dan mudah diterima",
+   "B": "Teknologi terbaru yang wajib segera diadopsi oleh seluruh organisasi tanpa terkecuali",
+   "C": "Teknologi yang paling banyak dijual di pasar dalam satu tahun terakhir",
+   "D": "Teknologi yang telah distandardisasi oleh ISO",
+   "E": "Teknologi dengan biaya investasi paling rendah"
+  },
+  "kunci": "A",
+  "pembahasan": "Tren teknologi adalah perkembangan teknologi yang pemanfaatannya terarah dan mudah diterima.",
+  "ref": "Modul IT Enterprise hlm. 22–25"
+ },
+ {
+  "id": "IE-046",
+  "topik": "Analisis strategi bisnis",
+  "level": "C2",
+  "soal": "Agar strategi TI dapat terus diperbaiki (continuous improvement), strategi bisnis yang menjadi acuannya menurut modul sebaiknya bersifat ...",
+  "opsi": {
+   "A": "Kaku, terpusat, dan jangka panjang",
+   "B": "Adaptif, agile, dan kolaboratif",
+   "C": "Rahasia, tertutup, dan top-down",
+   "D": "Statis agar mudah diukur",
+   "E": "Berbasis teknologi semata"
+  },
+  "kunci": "B",
+  "pembahasan": "Modul menyebut strategi bisnis harus adaptif, agile, dan kolaboratif.",
+  "ref": "Modul IT Enterprise hlm. 26–29"
+ },
+ {
+  "id": "IE-047",
+  "topik": "Analisis strategi bisnis",
+  "level": "C3",
+  "soal": "Tahapan analisis strategi bisnis yang berdampak pada strategi TI dimulai dari identifikasi strategi/tujuan bisnis. Tahap terakhir dari analisis tersebut adalah ...",
+  "opsi": {
+   "A": "Mengidentifikasi kebutuhan TI",
+   "B": "Menentukan model bisnis",
+   "C": "Menilai konteks bisnis",
+   "D": "Mengukur keselarasan",
+   "E": "Menyusun SLA"
+  },
+  "kunci": "A",
+  "pembahasan": "Urutannya: identifikasi strategi/tujuan bisnis → keselarasan → model bisnis → konteks bisnis → kesenjangan → kebutuhan TI.",
+  "ref": "Modul IT Enterprise hlm. 26–29"
+ },
+ {
+  "id": "IE-048",
+  "topik": "Dampak TI",
+  "level": "C3",
+  "soal": "Kebijakan pembatasan sosial memaksa sebuah instansi beralih ke layanan daring sepenuhnya, dan sistem TI yang ada membuat transisi itu dapat berjalan. Dalam konteks analisis dampak TI terhadap strategi bisnis, peran TI pada kasus ini adalah sebagai ...",
+  "opsi": {
+   "A": "Cost center",
+   "B": "Auditor",
+   "C": "Regulator",
+   "D": "Enabler",
+   "E": "Pihak ketiga"
+  },
+  "kunci": "D",
+  "pembahasan": "Modul menekankan TI sebagai enabler perubahan strategi bisnis, dengan pemicu antara lain Industri 4.0 dan Covid-19.",
+  "ref": "Modul IT Enterprise hlm. 29–33"
+ },
+ {
+  "id": "IE-049",
+  "topik": "Dampak TI",
+  "level": "C2",
+  "soal": "Dalam analisis dampak TI terhadap perubahan strategi bisnis, dampak sumber daya TI yang dianalisis menurut modul meliputi hal berikut, kecuali ...",
+  "opsi": {
+   "A": "Biaya",
+   "B": "Aplikasi dan data",
+   "C": "Infrastruktur dan teknologi",
+   "D": "SDM dan regulasi",
+   "E": "Harga saham perusahaan pesaing"
+  },
+  "kunci": "E",
+  "pembahasan": "Dampak sumber daya TI meliputi biaya, aplikasi, data, infrastruktur, teknologi, SDM, dan regulasi.",
+  "ref": "Modul IT Enterprise hlm. 29–33"
+ },
+ {
+  "id": "IE-050",
+  "topik": "Enterprise Architecture",
+  "level": "C2",
+  "soal": "Enterprise Architecture menurut modul menggambarkan tiga hal utama, yaitu ...",
+  "opsi": {
+   "A": "Visi, misi, tujuan, dan anggaran tahunan organisasi",
+   "B": "Server, jaringan, dan aplikasi",
+   "C": "Kondisi kini, kondisi target, dan rencana migrasi",
+   "D": "Risiko, dampak, dan mitigasi",
+   "E": "SLA, OLA, dan kontrak"
+  },
+  "kunci": "C",
+  "pembahasan": "EA menggambarkan kondisi kini (as-is), kondisi target (to-be), dan rencana migrasi.",
+  "ref": "Modul IT Enterprise hlm. 34–37"
+ },
+ {
+  "id": "IE-051",
+  "topik": "Manfaat EA",
+  "level": "C2",
+  "soal": "Berikut adalah manfaat Enterprise Architecture menurut modul, kecuali ...",
+  "opsi": {
+   "A": "Dasar pengambilan keputusan mengenai kondisi target organisasi",
+   "B": "Dasar perencanaan dan arsitektur proyek",
+   "C": "Pengganti seluruh prosedur operasional baku unit kerja",
+   "D": "Dasar manajemen risiko",
+   "E": "Panduan pengelolaan TI"
+  },
+  "kunci": "C",
+  "pembahasan": "Manfaat EA: keputusan kondisi target, dasar perencanaan, arsitektur proyek, dasar manajemen risiko, panduan pengelolaan TI. EA tidak menggantikan SOP.",
+  "ref": "Modul IT Enterprise hlm. 34–37"
+ },
+ {
+  "id": "IE-052",
+  "topik": "Komponen EA",
+  "level": "C2",
+  "soal": "Komponen dasar yang baku dan menjadi acuan dalam menyusun setiap domain arsitektur disebut ...",
+  "opsi": {
+   "A": "Referensi arsitektur",
+   "B": "Arsitektur transisi",
+   "C": "Roadmap arsitektur",
+   "D": "Solution architecture",
+   "E": "Technology portfolio"
+  },
+  "kunci": "A",
+  "pembahasan": "Komponen EA terdiri atas domain dan referensi; referensi arsitektur adalah komponen dasar baku acuan penyusunan domain.",
+  "ref": "Modul IT Enterprise hlm. 38–40"
+ },
+ {
+  "id": "IE-053",
+  "topik": "Domain EA",
+  "level": "C3",
+  "soal": "Tim EA menyusun daftar kandidat perangkat keras, perangkat lunak sistem, dan perangkat jaringan yang akan menjalankan aplikasi melalui sebuah katalog portofolio teknologi. Domain arsitektur yang sedang disusun adalah ...",
+  "opsi": {
+   "A": "Domain aplikasi",
+   "B": "Domain data",
+   "C": "Domain layanan",
+   "D": "Domain teknologi",
+   "E": "Domain arsitektur data"
+  },
+  "kunci": "D",
+  "pembahasan": "Domain teknologi menetapkan kandidat teknologi melalui Technology Portfolio Catalog (HW, SW, jaringan) untuk menjalankan aplikasi.",
+  "ref": "Modul IT Enterprise hlm. 40–45"
+ },
+ {
+  "id": "IE-054",
+  "topik": "Domain EA",
+  "level": "C2",
+  "soal": "Aspek kerahasiaan, keutuhan, ketersediaan, keaslian, dan nirsangkal (non-repudiation) atas data, aplikasi, dan infrastruktur dibahas dalam domain arsitektur ...",
+  "opsi": {
+   "A": "Teknologi",
+   "B": "Aplikasi",
+   "C": "Layanan",
+   "D": "Visi",
+   "E": "Keamanan"
+  },
+  "kunci": "E",
+  "pembahasan": "Domain keamanan mencakup kerahasiaan, keutuhan, ketersediaan, keaslian, dan non-repudiation.",
+  "ref": "Modul IT Enterprise hlm. 40–45"
+ },
+ {
+  "id": "IE-055",
+  "topik": "Domain EA",
+  "level": "C2",
+  "soal": "Domain EA yang merupakan fase inisiasi berisi penetapan ruang lingkup, identifikasi pemangku kepentingan, visi arsitektur, dan persetujuan untuk memulai pekerjaan arsitektur adalah domain ...",
+  "opsi": {
+   "A": "Bisnis",
+   "B": "Visi",
+   "C": "Layanan",
+   "D": "Data",
+   "E": "Teknologi"
+  },
+  "kunci": "B",
+  "pembahasan": "Domain visi adalah fase inisiasi: ruang lingkup, stakeholder, visi arsitektur, dan persetujuan mulai.",
+  "ref": "Modul IT Enterprise hlm. 40–45"
+ },
+ {
+  "id": "IE-056",
+  "topik": "Pengembangan EA",
+  "level": "C3",
+  "soal": "Sebelum memotret kondisi as-is, tim EA menetapkan ruang lingkup, memilih framework, membentuk tim, dan merumuskan prinsip-prinsip arsitektur. Tahapan ini disebut ...",
+  "opsi": {
+   "A": "Analisis kesenjangan",
+   "B": "Persiapan (preliminary)",
+   "C": "Arsitektur target",
+   "D": "Peta jalan",
+   "E": "Arsitektur transisi"
+  },
+  "kunci": "B",
+  "pembahasan": "Tahap persiapan/preliminary mencakup scope, framework, tim, dan prinsip arsitektur.",
+  "ref": "Modul IT Enterprise hlm. 46–49"
+ },
+ {
+  "id": "IE-057",
+  "topik": "Analisis kesenjangan EA",
+  "level": "C3",
+  "soal": "Saat melakukan analisis kesenjangan EA, seorang analis membandingkan arsitektur aplikasi as-is dengan arsitektur bisnis target. Kesalahan analis tersebut adalah ...",
+  "opsi": {
+   "A": "Membandingkan pada level dan domain yang berbeda",
+   "B": "Tidak memakai TOGAF sebagai satu-satunya framework EA",
+   "C": "Tidak melibatkan vendor",
+   "D": "Tidak menghitung biaya investasi",
+   "E": "Memulai dari kondisi as-is"
+  },
+  "kunci": "A",
+  "pembahasan": "Analisis kesenjangan harus membandingkan arsitektur pada level dan domain yang sama.",
+  "ref": "Modul IT Enterprise hlm. 46–49"
+ },
+ {
+  "id": "IE-058",
+  "topik": "Peta jalan EA",
+  "level": "C2",
+  "soal": "Dalam penyusunan peta jalan (roadmap) EA, work package disusun berdasarkan ...",
+  "opsi": {
+   "A": "Daftar risiko residual",
+   "B": "Katalog layanan bisnis",
+   "C": "Kontrak penyedia",
+   "D": "Solution architecture",
+   "E": "Laporan keuangan"
+  },
+  "kunci": "D",
+  "pembahasan": "Roadmap memuat work package yang berasal dari solution architecture, lengkap dengan tujuan, aksi, waktu, biaya, sumber daya, dan indikator.",
+  "ref": "Modul IT Enterprise hlm. 46–49"
+ },
+ {
+  "id": "IE-059",
+  "topik": "Kasus EA BPS",
+  "level": "C3",
+  "soal": "Roadmap EA BPS untuk mengatasi budaya silo antarkedeputian menurut modul mencakup hal berikut, kecuali ...",
+  "opsi": {
+   "A": "Rekayasa proses bisnis sesuai GSBPM",
+   "B": "Standardisasi data dan metadata statistik berbasis GSIM",
+   "C": "Integrasi aplikasi",
+   "D": "Penerapan arsitektur berbasis SOA",
+   "E": "Pembuatan aplikasi terpisah di setiap kedeputian"
+  },
+  "kunci": "E",
+  "pembahasan": "Roadmap BPS mengarah ke integrasi: GSBPM, standardisasi data & metadata (GSIM), dan integrasi aplikasi (SOA). Aplikasi terpisah per kedeputian justru memperkuat silo.",
+  "ref": "Modul IT Enterprise hlm. 50–52"
+ },
+ {
+  "id": "IE-060",
+  "topik": "Kebijakan",
+  "level": "C2",
+  "soal": "Perbedaan kebijakan dengan hukum menurut modul adalah ...",
+  "opsi": {
+   "A": "Kebijakan bersifat memaksa, sedangkan hukum bersifat sukarela",
+   "B": "Kebijakan hanya berlaku di sektor swasta",
+   "C": "Hukum memaksa/melarang, kebijakan menjadi pedoman tindakan",
+   "D": "Hukum dibuat oleh unit TI, kebijakan dibuat oleh DPR",
+   "E": "Tidak ada perbedaan antara keduanya"
+  },
+  "kunci": "C",
+  "pembahasan": "Hukum memaksa/melarang; kebijakan menjadi pedoman tindakan yang paling mungkin mencapai hasil yang diinginkan.",
+  "ref": "Modul IT Enterprise hlm. 53–55"
+ },
+ {
+  "id": "IE-061",
+  "topik": "Kebijakan TI",
+  "level": "C3",
+  "soal": "Dokumen kebijakan TI sebuah instansi menyatakan bahwa TI diposisikan untuk mengubah cara layanan diberikan secara mendasar, bukan sekadar mendukung pekerjaan administrasi. Bagian kebijakan TI yang dicerminkan pernyataan ini adalah ...",
+  "opsi": {
+   "A": "Penetapan standar password",
+   "B": "Penetapan jadwal backup",
+   "C": "Penetapan SLA",
+   "D": "Penetapan tarif layanan",
+   "E": "Penetapan peran TI"
+  },
+  "kunci": "E",
+  "pembahasan": "Kebijakan TI juga menetapkan peran TI: pendukung, enabler, driver, atau transformer.",
+  "ref": "Modul IT Enterprise hlm. 53–56"
+ },
+ {
+  "id": "IE-062",
+  "topik": "Tata kelola TI",
+  "level": "C2",
+  "soal": "Menurut Gartner sebagaimana dikutip modul, tata kelola TI bertujuan memastikan ...",
+  "opsi": {
+   "A": "Seluruh layanan TI dialihdayakan",
+   "B": "Anggaran TI selalu bertambah setiap tahun",
+   "C": "Tidak ada perubahan pada sistem produksi",
+   "D": "Penggunaan TI yang efektif dan efisien",
+   "E": "Semua pegawai memiliki hak akses administrator"
+  },
+  "kunci": "D",
+  "pembahasan": "Gartner: tata kelola TI memastikan penggunaan TI yang efektif dan efisien.",
+  "ref": "Modul IT Enterprise hlm. 55–57"
+ },
+ {
+  "id": "IE-063",
+  "topik": "Tata kelola TI",
+  "level": "C3",
+  "soal": "Setelah kebijakan TI ditetapkan, BPS menyusun pedoman tersendiri untuk pengelolaan data, aplikasi, e-learning, dan layanan TI. Hubungan yang tepat antara kebijakan TI dan pedoman-pedoman tersebut adalah ...",
+  "opsi": {
+   "A": "Kebijakan TI diturunkan menjadi tata kelola TI per area",
+   "B": "Pedoman per area menggantikan kebijakan TI",
+   "C": "Kebijakan TI disusun setelah tata kelola per area selesai",
+   "D": "Keduanya tidak berhubungan",
+   "E": "Tata kelola per area hanya berlaku untuk vendor"
+  },
+  "kunci": "A",
+  "pembahasan": "Kebijakan TI diturunkan ke tata kelola TI per area: tata kelola data, aplikasi, e-learning, dan layanan TI.",
+  "ref": "Modul IT Enterprise hlm. 55–57"
+ },
+ {
+  "id": "IE-064",
+  "topik": "Penyusunan kebijakan TI",
+  "level": "C3",
+  "soal": "Urutan tahapan menyusun kebijakan TI yang benar menurut modul adalah ...",
+  "opsi": {
+   "A": "Kebijakan → tujuan & cakupan → standar → prosedur → struktur & RACI → rencana implementasi",
+   "B": "Struktur & RACI → prosedur → standar → kebijakan → tujuan → rencana implementasi",
+   "C": "Tujuan & cakupan → struktur & RACI → kebijakan → standar → prosedur → rencana implementasi",
+   "D": "Tujuan & cakupan → prosedur → kebijakan → standar → RACI → rencana implementasi",
+   "E": "Rencana implementasi → kebijakan → standar → prosedur → RACI → tujuan"
+  },
+  "kunci": "C",
+  "pembahasan": "Tahapnya: tujuan & cakupan → struktur & RACI → kebijakan → standar → prosedur → rencana implementasi.",
+  "ref": "Modul IT Enterprise hlm. 57–59"
+ },
+ {
+  "id": "IE-065",
+  "topik": "Penyusunan tata kelola TI",
+  "level": "C2",
+  "soal": "Tahap terakhir dalam penyusunan tata kelola TI menurut modul, setelah rencana implementasi, adalah ...",
+  "opsi": {
+   "A": "Penetapan prinsip",
+   "B": "Penyusunan aturan pelanggaran",
+   "C": "Penyusunan model operasi",
+   "D": "Penetapan struktur & RACI",
+   "E": "Penetapan tujuan & cakupan"
+  },
+  "kunci": "B",
+  "pembahasan": "Tahap tata kelola TI: tujuan & cakupan → prinsip → struktur & RACI → model operasi → kebijakan → standar → prosedur → rencana implementasi → aturan pelanggaran.",
+  "ref": "Modul IT Enterprise hlm. 57–59"
+ },
+ {
+  "id": "IE-066",
+  "topik": "Pengkajian kebijakan",
+  "level": "C3",
+  "soal": "Tim mengkaji kebijakan TI yang sudah berjalan tiga tahun: mengidentifikasi kebijakan, menganalisisnya dengan acuan COBIT 5, dan mengidentifikasi perubahan yang dibutuhkan. Keluaran akhir yang diharapkan dari pengkajian ini adalah ...",
+  "opsi": {
+   "A": "Kontrak pengadaan",
+   "B": "Rekomendasi perubahan",
+   "C": "Laporan insiden",
+   "D": "Dokumen SLA baru",
+   "E": "Daftar aset TI"
+  },
+  "kunci": "B",
+  "pembahasan": "Pengkajian kebijakan maupun tata kelola: identifikasi → kaji/analisis → identifikasi perubahan → rekomendasi perubahan. Ini bentuk perbaikan berkelanjutan.",
+  "ref": "Modul IT Enterprise hlm. 58–60"
+ },
+ {
+  "id": "IE-067",
+  "topik": "Kerangka tata kelola",
+  "level": "C3",
+  "soal": "Dalam kerangka tata kelola TI, bagian yang menjelaskan apakah kontrol dan sumber daya TI dikelola secara tersentralisasi di pusat atau terdesentralisasi ke unit daerah disebut ...",
+  "opsi": {
+   "A": "Matriks pengambilan keputusan",
+   "B": "Strategi komunikasi",
+   "C": "Model operasi",
+   "D": "Skema RACI",
+   "E": "Prinsip tata kelola"
+  },
+  "kunci": "C",
+  "pembahasan": "Model operasi menjelaskan kontrol dan sumber daya yang tersentralisasi atau terdesentralisasi.",
+  "ref": "Modul IT Enterprise hlm. 58–60"
+ },
+ {
+  "id": "IE-068",
+  "topik": "Keselarasan bisnis-TI",
+  "level": "C2",
+  "soal": "Definisi keselarasan menurut Luftman (2000) adalah ...",
+  "opsi": {
+   "A": "Mengurangi anggaran TI seminimal mungkin",
+   "B": "Menyamakan struktur organisasi TI dengan organisasi bisnis",
+   "C": "Mengalihdayakan seluruh fungsi TI kepada penyedia agar organisasi dapat fokus pada strategi bisnisnya",
+   "D": "Menerapkan TI secara tepat dan tepat waktu, selaras dengan strategi dan kebutuhan bisnis",
+   "E": "Menetapkan TI sebagai unit pendukung semata"
+  },
+  "kunci": "D",
+  "pembahasan": "Luftman (2000): menerapkan TI secara tepat dan tepat waktu, selaras dengan strategi, tujuan, dan kebutuhan bisnis.",
+  "ref": "Modul IT Enterprise hlm. 61–63"
+ },
+ {
+  "id": "IE-069",
+  "topik": "Keselarasan bisnis-TI",
+  "level": "C2",
+  "soal": "Empat domain pilihan strategis dalam model keselarasan menurut modul adalah strategi bisnis, strategi TI, infrastruktur & proses organisasi, serta ...",
+  "opsi": {
+   "A": "Infrastruktur & proses TI",
+   "B": "Anggaran & pembiayaan",
+   "C": "Risiko & kepatuhan",
+   "D": "Vendor & kontrak",
+   "E": "Pelatihan & sertifikasi"
+  },
+  "kunci": "A",
+  "pembahasan": "Empat domain: strategi bisnis, strategi TI, infrastruktur & proses organisasi, infrastruktur & proses TI.",
+  "ref": "Modul IT Enterprise hlm. 61–63"
+ },
+ {
+  "id": "IE-070",
+  "topik": "SAMM",
+  "level": "C2",
+  "soal": "Alasan model SAMM paling populer dibandingkan model keselarasan lainnya menurut modul adalah ...",
+  "opsi": {
+   "A": "Hanya mengukur aspek keuangan sehingga mudah dihitung oleh unit perencanaan",
+   "B": "Tidak memerlukan keterlibatan eksekutif bisnis",
+   "C": "Merupakan standar ISO yang wajib diterapkan oleh semua instansi pemerintah di Indonesia",
+   "D": "Hanya terdiri atas dua level",
+   "E": "Punya kriteria dan level per atribut, serta dapat diintegrasikan dengan EA"
+  },
+  "kunci": "E",
+  "pembahasan": "SAMM mendefinisikan kriteria per atribut, menunjukkan level per atribut, dan dapat diintegrasikan dengan EA.",
+  "ref": "Modul IT Enterprise hlm. 63–65"
+ },
+ {
+  "id": "IE-071",
+  "topik": "SAMM",
+  "level": "C2",
+  "soal": "Model Strategic Alignment Maturity Model (SAMM) merupakan pengembangan dari model ...",
+  "opsi": {
+   "A": "MIT90's",
+   "B": "IAF",
+   "C": "SAM",
+   "D": "Unified",
+   "E": "COBIT"
+  },
+  "kunci": "C",
+  "pembahasan": "Modul menyebut SAMM sebagai pengembangan dari SAM.",
+  "ref": "Modul IT Enterprise hlm. 63–65"
+ },
+ {
+  "id": "IE-072",
+  "topik": "SAMM",
+  "level": "C3",
+  "soal": "Hasil wawancara menunjukkan staf TI kurang memahami proses bisnis statistik dan peran penghubung (liaison) antara unit TI dan unit teknis belum efektif. Kriteria SAMM yang paling relevan dengan temuan ini adalah ...",
+  "opsi": {
+   "A": "Governance",
+   "B": "Skills",
+   "C": "Scope & Architecture",
+   "D": "Communications",
+   "E": "Partnership"
+  },
+  "kunci": "D",
+  "pembahasan": "Communications mencakup atribut understanding of business by IT dan liaison effectiveness.",
+  "ref": "Modul IT Enterprise hlm. 65–67"
+ },
+ {
+  "id": "IE-073",
+  "topik": "SAMM",
+  "level": "C3",
+  "soal": "Unit bisnis menunjuk sponsor untuk setiap proyek TI dan berbagi tujuan, risiko, serta imbalan (shared goals, risk, rewards) dengan unit TI. Kriteria SAMM yang diukur dari praktik ini adalah ...",
+  "opsi": {
+   "A": "Partnership",
+   "B": "Competency/Value Measurements",
+   "C": "Communications",
+   "D": "Skills",
+   "E": "Governance"
+  },
+  "kunci": "A",
+  "pembahasan": "Partnership menilai hubungan timbal balik bisnis–TI, misalnya business sponsor dan shared goals/risk/rewards.",
+  "ref": "Modul IT Enterprise hlm. 65–67"
+ },
+ {
+  "id": "IE-074",
+  "topik": "Level SAMM",
+  "level": "C2",
+  "soal": "Pada level kematangan SAMM, tingkat ketika proses keselarasan sudah mapan dan berfokus pada tujuan bisnis disebut ...",
+  "opsi": {
+   "A": "Level 1 Initial/Ad hoc",
+   "B": "Level 2 Committed process",
+   "C": "Level 4 Improved/Managed process",
+   "D": "Level 5 Optimized",
+   "E": "Level 3 Established focused process"
+  },
+  "kunci": "E",
+  "pembahasan": "Level 3 SAMM = Established focused process, fokus pada tujuan bisnis.",
+  "ref": "Modul IT Enterprise hlm. 67–69"
+ },
+ {
+  "id": "IE-075",
+  "topik": "Level SAMM",
+  "level": "C3",
+  "soal": "Sebuah organisasi menilai bahwa TI-nya sudah berperan sebagai pencipta nilai (value center) bagi bisnis, tetapi integrasi bisnis–TI belum menyeluruh. Level SAMM yang paling sesuai adalah ...",
+  "opsi": {
+   "A": "Level 2",
+   "B": "Level 4",
+   "C": "Level 3",
+   "D": "Level 5",
+   "E": "Level 1"
+  },
+  "kunci": "B",
+  "pembahasan": "Level 4 Improved/Managed process: TI sebagai pencipta nilai. Level 5 baru tercapai bila keselarasan lengkap dan terintegrasi penuh.",
+  "ref": "Modul IT Enterprise hlm. 67–69"
+ },
+ {
+  "id": "IE-076",
+  "topik": "Kasus SAMM BPS",
+  "level": "C3",
+  "soal": "Pada kasus pengukuran keselarasan BPS 2022, kriteria dengan nilai terendah (2,20) adalah Scope & Architecture. Rekomendasi perbaikan yang paling tepat untuk kriteria ini adalah ...",
+  "opsi": {
+   "A": "Menambah frekuensi rapat sosialisasi kebijakan TI kepada seluruh pegawai",
+   "B": "Menaikkan gaji staf TI",
+   "C": "Menunjuk business sponsor baru",
+   "D": "Meningkatkan integrasi arsitektur dan transparansi dampak investasi TI",
+   "E": "Mengganti SLA dengan OLA"
+  },
+  "kunci": "D",
+  "pembahasan": "Scope & Architecture menilai dampak investasi TI baru terhadap proses bisnis (integrasi arsitektur, transparansi, fleksibilitas).",
+  "ref": "Modul IT Enterprise hlm. 68–70"
+ },
+ {
+  "id": "IE-077",
+  "topik": "Kinerja TI",
+  "level": "C2",
+  "soal": "Faktor yang memengaruhi kinerja TI menurut modul meliputi hal berikut, kecuali ...",
+  "opsi": {
+   "A": "Keselarasan strategis",
+   "B": "Penyampaian nilai",
+   "C": "Optimalisasi sumber daya",
+   "D": "Kualifikasi staf",
+   "E": "Jumlah merek perangkat yang digunakan"
+  },
+  "kunci": "E",
+  "pembahasan": "Faktor kinerja TI: keselarasan strategis, penyampaian nilai, optimalisasi sumber daya, efektivitas biaya, fleksibilitas bisnis, kualifikasi staf.",
+  "ref": "Modul IT Enterprise hlm. 72–74"
+ },
+ {
+  "id": "IE-078",
+  "topik": "Kinerja TI – perspektif",
+  "level": "C3",
+  "soal": "Dalam pengukuran kinerja TI pada pelaksanaan Susenas, jumlah dan kualitas pelatihan yang diberikan kepada petugas pengguna aplikasi termasuk perspektif ...",
+  "opsi": {
+   "A": "Proses pembelajaran",
+   "B": "Kinerja keuangan",
+   "C": "Kepuasan pelanggan",
+   "D": "Proses kinerja",
+   "E": "Kesehatan organisasi"
+  },
+  "kunci": "A",
+  "pembahasan": "Pada kasus Susenas, proses pembelajaran diwakili pelatihan petugas, sedangkan kesehatan organisasi diwakili SDM pengguna TI.",
+  "ref": "Modul IT Enterprise hlm. 74–77"
+ },
+ {
+  "id": "IE-079",
+  "topik": "IT Governance ITGI",
+  "level": "C2",
+  "soal": "Lima komponen (focus area) IT Governance menurut ITGI adalah strategic alignment, value delivery, risk management, resource management, dan ...",
+  "opsi": {
+   "A": "Incident management",
+   "B": "Change management",
+   "C": "Performance measurement",
+   "D": "Capacity management",
+   "E": "Supplier management"
+  },
+  "kunci": "C",
+  "pembahasan": "Lima area fokus ITGI: strategic alignment, value delivery, risk management, resource management, performance measurement.",
+  "ref": "Modul IT Enterprise hlm. 74–77"
+ },
+ {
+  "id": "IE-080",
+  "topik": "Pengukuran kinerja TI",
+  "level": "C2",
+  "soal": "Menurut ISACA, keberhasilan pengukuran kinerja TI bergantung pada dua hal, yaitu ...",
+  "opsi": {
+   "A": "Besarnya anggaran TI dan reputasi vendor yang dipilih organisasi",
+   "B": "Definisi tujuan kinerja yang jelas dan metrik yang efektif",
+   "C": "Jumlah server dan kapasitas jaringan",
+   "D": "Sertifikasi ISO dan audit eksternal",
+   "E": "Struktur organisasi dan jumlah pegawai"
+  },
+  "kunci": "B",
+  "pembahasan": "ISACA: pengukuran bergantung pada definisi tujuan kinerja yang jelas dan metrik yang efektif.",
+  "ref": "Modul IT Enterprise hlm. 76–78"
+ },
+ {
+  "id": "IE-081",
+  "topik": "Metrik ITIL",
+  "level": "C3",
+  "soal": "Laporan bulanan unit TI memuat utilisasi CPU server rata-rata 65%, penggunaan storage 72%, dan uptime jaringan 99,8%. Menurut tiga jenis metrik ITIL, metrik-metrik ini termasuk metrik ...",
+  "opsi": {
+   "A": "Layanan",
+   "B": "Proses",
+   "C": "Keuangan",
+   "D": "Strategis",
+   "E": "Teknologi"
+  },
+  "kunci": "E",
+  "pembahasan": "Metrik teknologi mengukur infrastruktur/peralatan seperti utilisasi CPU, storage, bandwidth, dan uptime.",
+  "ref": "Modul IT Enterprise hlm. 78–80"
+ },
+ {
+  "id": "IE-082",
+  "topik": "Metrik ITIL",
+  "level": "C2",
+  "soal": "Jenis metrik ITIL yang mengukur kinerja end-to-end dan dianggap paling penting bagi manajemen adalah metrik ...",
+  "opsi": {
+   "A": "Layanan",
+   "B": "Teknologi",
+   "C": "Proses",
+   "D": "Komponen",
+   "E": "Kapasitas"
+  },
+  "kunci": "A",
+  "pembahasan": "Metrik layanan mengukur kinerja end-to-end, misalnya survei kepuasan dan biaya per transaksi, dan paling penting bagi manajemen.",
+  "ref": "Modul IT Enterprise hlm. 78–80"
+ },
+ {
+  "id": "IE-083",
+  "topik": "COBIT 5",
+  "level": "C2",
+  "soal": "Dalam COBIT 5, domain proses tata kelola (governance) dikenal dengan singkatan ...",
+  "opsi": {
+   "A": "PBRM",
+   "B": "APO",
+   "C": "DSS",
+   "D": "EDM",
+   "E": "MEA"
+  },
+  "kunci": "D",
+  "pembahasan": "Proses tata kelola COBIT 5 = EDM (Evaluate, Direct, Monitor); proses manajemen = PBRM (Plan, Build, Run, Monitor).",
+  "ref": "Modul IT Enterprise hlm. 80–83"
+ },
+ {
+  "id": "IE-084",
+  "topik": "Kapabilitas proses COBIT 5",
+  "level": "C3",
+  "soal": "Sebuah proses manajemen insiden telah didefinisikan sebagai proses standar organisasi (process definition) dan diterapkan secara konsisten di seluruh unit (process deployment), tetapi belum diukur secara kuantitatif. Level kapabilitas proses COBIT 5 yang dicapai adalah ...",
+  "opsi": {
+   "A": "Level 1 Performed",
+   "B": "Level 3 Established",
+   "C": "Level 2 Managed",
+   "D": "Level 4 Predictable",
+   "E": "Level 5 Optimizing"
+  },
+  "kunci": "B",
+  "pembahasan": "Level 3 Established memiliki atribut PA 3.1 Process definition dan PA 3.2 Process deployment. Pengukuran dan kontrol kuantitatif merupakan level 4.",
+  "ref": "Modul IT Enterprise hlm. 81–84"
+ },
+ {
+  "id": "IE-085",
+  "topik": "Evaluasi kinerja TI",
+  "level": "C3",
+  "soal": "Seorang kepala unit TI menyalin seluruh daftar metrik kinerja TI dari instansi lain karena dianggap sudah teruji. Menurut modul, praktik ini kurang tepat karena ...",
+  "opsi": {
+   "A": "Metrik dari instansi lain pasti tidak valid untuk digunakan di instansi pemerintah",
+   "B": "Metrik hanya boleh disusun oleh auditor eksternal",
+   "C": "Tujuan tiap organisasi unik, jadi metrik harus dipetakan ke tujuan sendiri",
+   "D": "Metrik ITIL dilarang digunakan di sektor publik",
+   "E": "Metrik hanya diperlukan untuk unit keuangan"
+  },
+  "kunci": "C",
+  "pembahasan": "Metrik tidak boleh disalin begitu saja; gunakan metrik umum (ITIL/COBIT) lalu petakan ke tujuan organisasi sendiri.",
+  "ref": "Modul IT Enterprise hlm. 84–85"
+ }
+]
