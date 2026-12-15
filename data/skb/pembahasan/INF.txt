@@ -1,0 +1,671 @@
+SI-001
+A: Data Link (L2) mengurus alamat MAC dan frame dalam satu jaringan.
+B: Transport (L4) mengurus segmentasi dan keandalan end-to-end (TCP/UDP).
+D: Session (L5) mengatur sesi komunikasi.
+E: Physical (L1) mengirim bit lewat media.
+T: OSI dari bawah: Physical, Data link, Network, Transport, Session, Presentation, Application. IP + routing = L3 Network.
+
+SI-002
+A: 30 adalah host /27 (5 bit host).
+C: 64 adalah total alamat, belum dikurangi network dan broadcast.
+D: 126 adalah host /25.
+E: 254 adalah host /24.
+T: Host = 2^(32 − prefix) − 2. /26 → 2^6 − 2 = 62.
+
+SI-003
+B: TCP menambah delay akibat handshake dan retransmisi, tidak cocok untuk real time.
+C: ICMP untuk diagnosis (ping), bukan transport data aplikasi.
+D: ARP memetakan IP ke MAC, bukan protokol transport.
+E: FTP adalah protokol aplikasi transfer file di atas TCP.
+T: Real time dan toleran kehilangan → UDP. Butuh keandalan → TCP.
+
+SI-004
+A: 80 = HTTP, 21 = FTP.
+B: 23 = Telnet (tidak terenkripsi).
+C: 8080 adalah port HTTP alternatif.
+E: 53 = DNS, 25 = SMTP.
+T: HTTPS 443, SSH 22, HTTP 80, FTP 21, Telnet 23, SMTP 25, DNS 53, RDP 3389.
+
+SI-005
+A: 8 TB tanpa toleransi adalah RAID 0.
+B: 4 TB toleran 2 disk adalah RAID 6 dengan 4 disk.
+C: 2 TB toleran 3 disk menyerupai RAID 1 empat-arah, bukan RAID 5.
+D: RAID 5 hanya toleran 1 disk.
+T: RAID 5 = (n − 1) × ukuran, toleran 1 disk. RAID 6 = (n − 2), toleran 2.
+
+SI-006
+A: Pada SaaS seluruh aplikasi dikelola penyedia.
+C: Pada PaaS penyedia juga mengelola OS dan runtime.
+D: FaaS menjalankan fungsi tanpa mengelola server sama sekali.
+E: On-premise berarti seluruh infrastruktur milik sendiri.
+T: Penyedia sampai virtualisasi, pelanggan dari OS ke atas = IaaS.
+
+SI-007
+A: Incremental menyimpan perubahan sejak backup TERAKHIR apa pun; restore butuh seluruh rantai.
+B: Mirror menyalin persis kondisi terkini.
+D: Snapshot adalah salinan sesaat volume.
+E: Cold backup dilakukan saat sistem dimatikan.
+T: Differential = sejak FULL terakhir (restore: full + 1 differential). Incremental = sejak backup terakhir (restore: full + semua incremental).
+
+SI-008
+A: RTO adalah target lama pemulihan layanan.
+B: MTTR adalah rata-rata waktu perbaikan.
+C: SLA adalah kesepakatan layanan.
+E: MTD adalah batas total downtime yang dapat ditoleransi bisnis.
+T: RPO = data (Point, mundur ke backup terakhir). RTO = waktu (Time, maju sampai pulih).
+
+SI-009
+B: VLAN manajemen untuk mengelola perangkat jaringan.
+C: Intranet adalah jaringan internal yang justru dilindungi.
+D: VPN adalah terowongan terenkripsi untuk akses jarak jauh.
+E: SAN adalah jaringan penyimpanan.
+T: Server publik di antara dua firewall = DMZ.
+
+SI-010
+A: DNS menerjemahkan nama domain ke IP.
+B: NAT menerjemahkan alamat privat ke publik.
+D: SNMP untuk monitoring perangkat.
+E: NTP untuk sinkronisasi waktu.
+T: Konfigurasi IP otomatis untuk klien = DHCP.
+
+SI-011
+A: Router meneruskan paket antarjaringan berdasarkan IP (L3).
+C: Modem mengubah sinyal digital/analog.
+D: Repeater hanya memperkuat sinyal (L1).
+E: Firewall menyaring lalu lintas berdasarkan aturan.
+T: MAC + frame + satu LAN = SWITCH (L2).
+
+SI-012
+A: Proxy cache tunggal tetap satu titik kegagalan.
+B: UPS menjaga pasokan listrik, bukan membagi beban.
+C: IDS mendeteksi intrusi.
+D: Switch L2 tidak membagi beban aplikasi antar-server.
+T: Bagi beban + health check = LOAD BALANCER.
+
+SI-013
+A: Tanda tangan tidak menjamin ketersediaan.
+B: Tanda tangan tidak mengompresi.
+D: Kerahasiaan dicapai dengan enkripsi memakai kunci publik penerima.
+E: Load balancing tidak terkait kriptografi.
+T: Kunci PRIVAT pengirim → keaslian + nirsangkal. Kunci PUBLIK penerima → kerahasiaan.
+
+SI-014
+A: 32 bit adalah IPv4.
+B: 48 bit adalah alamat MAC.
+C: 64 bit adalah panjang interface ID IPv6, bukan seluruh alamat.
+E: 256 bit bukan panjang alamat IP.
+T: IPv4 32, MAC 48, IPv6 128 bit.
+
+SI-015
+B: SMTP untuk mengirim e-mail.
+C: POP3 untuk mengambil e-mail.
+D: LDAP untuk layanan direktori.
+E: RDP untuk remote desktop.
+T: Monitoring router/switch = SNMP.
+
+INF-001
+A: Session (L5) mengatur dialog dan sesi.
+C: Transport (L4) mengurus segmentasi dan keandalan.
+D: Data link (L2) mengurus frame dan MAC.
+E: Network (L3) mengurus IP dan routing.
+T: Format, enkripsi, kompresi = PRESENTATION (L6).
+
+INF-002
+A: ACK tidak bisa menjadi langkah pertama.
+B: FIN dipakai untuk menutup koneksi.
+C: FIN menutup, bukan membuka.
+E: SYN-ACK adalah balasan server, bukan langkah pertama.
+T: Buka koneksi TCP: SYN → SYN-ACK → ACK.
+
+INF-003
+A: 14 adalah host /28.
+B: 32 adalah total alamat /27, belum dikurangi 2.
+C: 62 adalah host /26.
+D: 126 adalah host /25.
+T: /27 → 2^5 − 2 = 30.
+
+INF-004
+B: .192 adalah /26.
+C: .224 adalah /27.
+D: .248 adalah /29.
+E: .252 adalah /30.
+T: Oktet terakhir: /25=128, /26=192, /27=224, /28=240, /29=248, /30=252.
+
+INF-005
+A: .63 adalah broadcast subnet sebelumnya (.0/26).
+B: .64 adalah alamat network.
+D: .126 adalah host terakhir yang dapat dipakai.
+E: .255 adalah broadcast /24.
+T: Blok /26 = 64: .64–.127 → broadcast .127.
+
+INF-006
+B: 10.0.0.0/8 adalah rentang privat.
+C: 172.16.0.0/12 (172.16–172.31) adalah rentang privat.
+D: 192.168.0.0/16 adalah rentang privat.
+E: 172.31.x masih dalam 172.16.0.0/12.
+T: Privat: 10/8, 172.16–31, 192.168/16. 8.8.8.8 = DNS publik Google.
+
+INF-007
+A: DHCP memberi alamat IP.
+B: ARP memetakan IP ke MAC.
+D: VLAN trunking membawa banyak VLAN di satu link.
+E: DNS menerjemahkan nama.
+T: Banyak IP privat → satu IP publik (dibedakan port) = NAT/PAT.
+
+INF-008
+A: A memetakan nama ke IPv4.
+B: AAAA memetakan nama ke IPv6.
+C: CNAME adalah alias.
+D: PTR untuk reverse lookup.
+T: Server surat suatu domain = MX.
+
+INF-009
+A: 25 = SMTP, 3306 = MySQL.
+B: 80 = HTTP, 22 = SSH.
+C: 110 = POP3, 443 = HTTPS.
+E: 21 = FTP, 8080 = HTTP alternatif.
+T: DNS 53, RDP 3389.
+
+INF-010
+A: Hub menyebarkan ke semua port tanpa pemisahan.
+C: Repeater hanya memperkuat sinyal.
+D: NAT menerjemahkan alamat, bukan memisahkan segmen.
+E: RAID adalah konfigurasi disk.
+T: Pemisahan logis di satu switch = VLAN.
+
+INF-011
+A: Hub bekerja di L1 tanpa alamat.
+B: Switch L2 bekerja dengan MAC dalam satu jaringan.
+D: Access point menghubungkan klien nirkabel.
+E: Repeater memperkuat sinyal.
+T: Antarjaringan berdasarkan IP = ROUTER.
+
+INF-012
+A: DNS: nama → IP.
+C: DHCP memberi konfigurasi IP.
+D: ICMP untuk diagnosis.
+E: SNMP untuk monitoring.
+T: IP → MAC di LAN = ARP.
+
+INF-013
+A: Ping hanya menguji keterjangkauan dan waktu ke tujuan akhir.
+B: Itu menampilkan cache DNS.
+C: nslookup untuk query DNS.
+E: netstat menampilkan koneksi lokal.
+T: Per hop / per router = TRACEROUTE (tracert).
+
+INF-014
+B: OSPF adalah IGP di dalam satu AS.
+C: RIP adalah IGP sederhana.
+D: EIGRP adalah IGP.
+E: STP mencegah loop di switch L2.
+T: Antar-AS (internet) = BGP.
+
+INF-015
+A: Routing dinamis tetap memerlukan router.
+B: Rute dinamis justru dapat dipalsukan bila tidak diamankan.
+C: Routing dinamis memakai CPU dan memori.
+D: Routing dinamis justru cocok untuk jaringan besar.
+T: Topologi sering berubah → DINAMIS memperbarui tabel otomatis.
+
+INF-016
+A: Bus bergantung pada kabel utama, bukan switch.
+C: Ring putus karena satu node, bukan perangkat pusat.
+D: Mesh justru tahan karena banyak jalur.
+E: Tree dapat diperluas.
+T: Semua ke perangkat pusat → STAR; pusatnya single point of failure.
+
+INF-017
+A: Fiber lebih mahal dan butuh alat sambung khusus.
+B: PoE hanya lewat kabel tembaga.
+D: Fiber tetap memakai konektor.
+E: Fiber dipakai untuk data, bukan hanya telepon.
+T: Fiber: kebal EMI, jarak jauh, bandwidth besar.
+
+INF-018
+A: WPA3 adalah standar terbaru dan aman.
+B: WPA2-Enterprise aman (dengan 802.1X).
+C: WPA2-AES masih dianggap aman.
+E: 802.1X adalah kerangka autentikasi.
+T: WEP sudah usang dan mudah dibobol.
+
+INF-019
+A: 12,5 detik lupa mengubah MB ke megabit (×8).
+B: 80 detik bukan hasil perhitungan yang benar.
+C: 800 adalah jumlah megabit, belum dibagi kecepatan.
+D: 1.000 detik tidak sesuai.
+T: Byte → bit ×8: 100 MB = 800 Mb; 800 ÷ 8 Mbps = 100 detik.
+
+INF-020
+B: Kabel koaksial justru teknologi lama.
+C: Mematikan DHCP memutus klien.
+D: VLAN tanpa aturan tidak memprioritaskan trafik.
+E: Menonaktifkan firewall membahayakan.
+T: Prioritaskan suara/video tanpa tambah bandwidth = QoS.
+
+INF-021
+B: 8 TB tanpa redundansi adalah RAID 0.
+C: Parity ganda adalah RAID 6.
+D: Parity terdistribusi adalah RAID 5.
+E: Mirroring tidak menjumlahkan kapasitas.
+T: RAID 1 = cermin; kapasitas = satu disk.
+
+INF-022
+A: 24 TB tanpa toleransi adalah RAID 0.
+B: 20 TB toleran 1 adalah RAID 5.
+D: RAID 6 memakai 2 disk parity, bukan 3.
+E: 8 TB tidak sesuai.
+T: RAID 6 = (n − 2) × ukuran = 16 TB, toleran 2 disk.
+
+INF-023
+A: RAID 1 adalah mirroring.
+B: RAID 5 memakai parity (toleran 1).
+C: RAID 6 memakai parity ganda (toleran 2).
+E: RAID 10 adalah mirror + stripe (redundan).
+T: Hanya striping tanpa redundansi = RAID 0.
+
+INF-024
+A: Keduanya bukan untuk satu fungsi sempit.
+C: SAN umumnya lebih cepat untuk beban blok.
+D: SAN adalah jaringan penyimpanan khusus.
+E: Keduanya berbeda arsitektur.
+T: NAS = FILE lewat LAN (NFS/SMB). SAN = BLOK (iSCSI/FC).
+
+INF-025
+A: Bukan tentang server dan firewall.
+B: Bukan jadwal backup.
+C: Bukan jumlah admin.
+D: Bukan retensi.
+T: 3 salinan, 2 media berbeda, 1 di luar lokasi.
+
+INF-026
+A: Full saja kehilangan perubahan Senin–Rabu.
+C: Incremental Rabu hanya berisi perubahan hari Rabu.
+D: Incremental tanpa full tidak bisa dipulihkan.
+E: Kamis–Sabtu belum ada (server rusak Kamis siang).
+T: Incremental → full + SEMUA incremental berurutan.
+
+INF-027
+B: RPO adalah batas data hilang.
+C: MTBF adalah rata-rata waktu antarkegagalan.
+D: SLA adalah kesepakatan layanan.
+E: MTBSI adalah rata-rata antarinsiden.
+T: Batas WAKTU pulih = RTO.
+
+INF-028
+A: Cold site hanya fasilitas dasar (pemulihan hari/minggu).
+B: Warm site memiliki sebagian perangkat (pemulihan jam/hari).
+D: Mobile site adalah fasilitas bergerak, belum tentu tersinkron.
+E: Test site untuk pengujian.
+T: Siap dalam menit + data tersinkron = HOT site.
+
+INF-029
+A: 0,67 adalah kebalikan rumus (TI ÷ total).
+B: PUE 1,0 berarti tanpa beban non-TI (ideal teoretis).
+C: 2,5 tidak sesuai perhitungan.
+D: 500 adalah selisih kW, bukan rasio.
+T: PUE = total ÷ TI = 1.500 ÷ 1.000 = 1,5 (makin dekat 1 makin efisien).
+
+INF-030
+A: Tier I tanpa redundansi.
+B: Tier II dengan komponen redundan, tetapi pemeliharaan masih mematikan layanan.
+C: Tier IV sudah fault tolerant.
+E: Tier 0 tidak ada.
+T: Concurrently maintainable = TIER III; fault tolerant = TIER IV.
+
+INF-031
+A: Tipe 2 berjalan di atas OS host.
+C: Container bukan hypervisor.
+D: Emulator meniru arsitektur lain.
+E: Middleware adalah perangkat lunak perantara aplikasi.
+T: Bare metal = TIPE 1.
+
+INF-032
+A: Justru VM yang membawa kernel sendiri.
+B: Container tetap memakai CPU.
+D: Container bisa berjalan di mana saja.
+E: Container justru membawa aplikasi.
+T: Container berbagi KERNEL host → ringan.
+
+INF-033
+A: IaaS: pelanggan mengelola OS ke atas.
+B: PaaS: pelanggan mengelola aplikasi.
+C: On-premise dikelola sendiri.
+E: Colocation hanya menyewa ruang data center.
+T: Aplikasi siap pakai (e-mail, dokumen) = SaaS.
+
+INF-034
+A: Private hanya untuk satu organisasi.
+B: Public hanya cloud publik.
+C: Community untuk beberapa organisasi sejenis.
+D: Edge cloud bukan model penerapan NIST.
+T: On-premise + publik yang terhubung = HYBRID.
+
+INF-035
+B: Resource pooling berbagi sumber daya untuk banyak pengguna.
+C: Measured service berarti pemakaian diukur.
+D: Broad network access berarti akses lewat jaringan.
+E: Single tenancy bukan karakteristik NIST.
+T: Tambah/kurang cepat sesuai beban = RAPID ELASTICITY.
+
+INF-036
+A: Scale up menambah kapasitas satu server.
+B: Downgrading menurunkan kapasitas.
+C: Purging menghapus data.
+E: Partisi vertikal memecah tabel.
+T: Tambah JUMLAH server = scale OUT (horizontal).
+
+INF-037
+A: Packet filter tidak memeriksa isi HTTP.
+B: Switch L2 tidak memeriksa aplikasi.
+D: DHCP memberi IP.
+E: UPS menjaga listrik.
+T: SQLi/XSS di HTTP = WAF.
+
+INF-038
+B: Terbalik.
+C: Keduanya tidak dibedakan berdasarkan media.
+D: IPS bekerja inline secara real time.
+E: Keduanya berbeda.
+T: IDS = Detect (lapor). IPS = Prevent (blokir inline).
+
+INF-039
+A: RSA bersifat asimetris.
+C: SHA-256 adalah fungsi hash.
+D: ECDSA adalah tanda tangan asimetris.
+E: Diffie-Hellman untuk pertukaran kunci.
+T: Satu kunci sama = SIMETRIS (AES).
+
+INF-040
+A: Hash tidak menyembunyikan isi.
+B: Hash tidak menjamin ketersediaan.
+C: Hash tidak memberi anonimitas.
+D: Skalabilitas bukan aspek keamanan.
+T: Hash untuk cek perubahan = INTEGRITAS.
+
+INF-041
+B: Registrar mengelola nama domain.
+C: DHCP memberi IP.
+D: ISP menyediakan koneksi.
+E: Load balancer membagi beban.
+T: Penerbit sertifikat tepercaya = CA (PKI).
+
+INF-042
+A: SSO adalah satu login untuk banyak aplikasi.
+B: Tidak ada biometrik di kasus.
+C: RBAC mengatur hak berdasarkan peran.
+D: Captcha membedakan manusia dan bot.
+T: Password + OTP ponsel = MFA (sesuatu yang diketahui + dimiliki).
+
+INF-043
+A: DDoS membanjiri trafik.
+B: Brute force menebak password berulang.
+D: MITM menyadap komunikasi.
+E: SQL injection menyerang query database.
+T: Pesan palsu minta kredensial = PHISHING.
+
+INF-044
+A: Membayar tebusan tidak menjamin data kembali.
+B: Mematikan monitor tidak berpengaruh.
+C: RAM tidak relevan.
+E: Mengganti nama file tidak memulihkan.
+T: Backup OFFLINE/IMMUTABLE terpisah.
+
+INF-045
+A: Menambah admin tidak menahan trafik.
+C: Ganti password tidak menahan DDoS.
+D: Menonaktifkan HTTPS melemahkan keamanan.
+E: Menghapus DNS justru mematikan layanan.
+T: DDoS → CDN/scrubbing + RATE LIMITING.
+
+INF-046
+A: Obscurity hanya mengandalkan kerahasiaan desain.
+B: SPOF adalah kelemahan, bukan prinsip.
+C: Fail open membuka akses saat gagal.
+D: Open by default berbahaya.
+T: Banyak lapis kontrol = DEFENSE IN DEPTH.
+
+INF-047
+A: Vulnerability scanning hanya mendeteksi kerentanan yang dikenal.
+B: Load testing menguji beban.
+C: Patching memperbaiki celah.
+E: Backup testing menguji restore.
+T: Simulasi serangan terotorisasi = PENETRATION TESTING.
+
+INF-048
+A: CMDB menyimpan CI.
+B: DHCP memberi IP.
+D: CDN menyajikan konten.
+E: ERP adalah aplikasi bisnis.
+T: Agregasi + korelasi log keamanan = SIEM.
+
+INF-049
+A: Perimeter mempercayai yang di dalam jaringan.
+C: Verifikasi sekali bertentangan dengan verifikasi terus-menerus.
+D: Open network tidak aman.
+E: DMZ adalah segmen jaringan.
+T: Never trust, always verify = ZERO TRUST.
+
+INF-050
+B: VLAN memisahkan segmen lokal.
+C: NAT menerjemahkan alamat.
+D: CDN menyajikan konten.
+E: Proxy cache menyimpan salinan konten.
+T: Terowongan terenkripsi lewat internet = VPN.
+
+INF-051
+A: Forward proxy mewakili klien internal keluar.
+B: DHCP relay meneruskan permintaan DHCP.
+D: Switch L2 tidak memproses HTTP.
+E: DNS sekunder adalah server DNS cadangan.
+T: Di depan server aplikasi + terminasi TLS = REVERSE proxy.
+
+INF-052
+A: RAID 0 tidak mengurangi latensi jarak.
+C: Mematikan cache memperlambat.
+D: Kolom tabel tidak relevan.
+E: Hub adalah perangkat lama.
+T: Konten statis dari lokasi terdekat = CDN.
+
+INF-053
+B: 52,6 menit adalah batas 99,99%.
+C: 3,65 hari adalah batas 99%.
+D: 87,6 jam adalah batas 99% (sama dengan 3,65 hari).
+E: 36,5 jam tidak sesuai perhitungan 0,1%.
+T: 0,1% × 8.760 jam = 8,76 jam.
+
+INF-054
+A: Itu 744.
+B: Itu 666.
+C: Itu 421.
+E: Itu 064.
+T: r = 4, w = 2, x = 1. 6 = rw-, 4 = r--, 0 = ---.
+
+INF-055
+A: Root dengan password sederhana sangat rentan.
+B: Membuka SSH ke semua alamat memperluas serangan.
+C: Private key harus dirahasiakan.
+D: Telnet tidak terenkripsi.
+T: SSH aman = kunci publik + matikan login root langsung.
+
+INF-056
+B: Configuration drift adalah masalah, bukan praktik.
+C: Manual provisioning kebalikannya.
+D: Cold standby adalah cadangan siaga.
+E: Purging menghapus data.
+T: Konfigurasi sebagai kode terversi = IaC.
+
+INF-057
+A: 200 = OK.
+B: 301 = dipindah permanen.
+C: 404 = tidak ditemukan.
+E: 500 = kesalahan internal server.
+T: 2xx sukses, 3xx redirect, 4xx salah klien, 5xx salah server; 503 = SERVICE UNAVAILABLE.
+
+INF-058
+A: POP3 umumnya mengunduh ke satu perangkat.
+C: SMTP untuk mengirim.
+D: SNMP untuk monitoring.
+E: FTP untuk transfer file.
+T: Sinkron banyak perangkat = IMAP.
+
+INF-059
+A: Menghapus log merusak bukti.
+B: Mematikan firewall berbahaya.
+D: Format log tidak memperbaiki waktu.
+E: Disk tidak relevan.
+T: Korelasi log butuh waktu seragam = NTP.
+
+INF-060
+A: Least connections memilih server dengan koneksi paling sedikit.
+B: IP hash memilih server berdasarkan hash IP klien.
+C: Weighted response memakai waktu respons.
+D: Failover adalah pengalihan saat gagal.
+T: Bergiliran = ROUND ROBIN.
+
+INF-061
+A: Active-active: kedua node melayani.
+C: Load sharing juga active-active.
+D: RAID 0 adalah konfigurasi disk.
+E: Sharding memecah data.
+T: Satu aktif, satu siaga = ACTIVE-PASSIVE (failover).
+
+INF-062
+B: Mainframe adalah komputasi terpusat.
+C: Cold storage untuk arsip jarang diakses.
+D: Purging menghapus data.
+E: Thin client mengandalkan server pusat.
+T: Komputasi dekat sumber data = EDGE.
+
+INF-063
+A: SDI adalah kebijakan tata kelola data.
+B: Aplikasi umum adalah aplikasi SPBE.
+C: Arsitektur instansi adalah kerangka.
+D: Portal pelayanan adalah aplikasi.
+T: Infrastruktur SPBE nasional: PDN, JIP, Sistem Penghubung Layanan.
+
+INF-064
+A: BPS untuk statistik.
+B: BKN untuk kepegawaian.
+D: LKPP untuk pengadaan.
+E: BMKG untuk meteorologi.
+T: Keamanan siber & sandi = BSSN.
+
+INF-065
+A: Tanpa uji berisiko merusak produksi.
+B: Mengabaikan patch kritis berbahaya.
+C: Menunggu serangan terlambat.
+E: Mematikan server tidak masuk akal.
+T: Patch: UJI di staging → jadwalkan → siapkan ROLLBACK → terapkan.
+
+INF-066
+A: /25 (126 host) boros.
+C: /27 hanya 30 host.
+D: /28 hanya 14 host.
+E: /29 hanya 6 host.
+T: Pilih subnet TERKECIL yang host-nya masih ≥ kebutuhan: 50 host → /26 (62 host).
+
+INF-067
+A: .160 adalah subnet sebelumnya (.160–.191).
+B: .199 bukan batas blok 32.
+C: .200 adalah alamat host itu sendiri.
+E: .224 adalah subnet berikutnya.
+T: Blok /27 = 32. 200 ÷ 32 = 6 sisa 8 → network 6 × 32 = .192.
+
+INF-068
+A: Tier I tanpa redundansi.
+B: Tier II redundan, tetapi pemeliharaan masih mematikan layanan.
+C: Tier IV fault tolerant (lebih tinggi dari kebutuhan).
+D: Tier V tidak ada dalam klasifikasi Uptime.
+T: Pemeliharaan tanpa mati = TIER III.
+
+INF-069
+B: Angkanya tertukar.
+C: RPO dan RTO bukan downtime tahunan atau retensi.
+D: Tertukar: RTO 4 jam, RPO 1 jam.
+E: Tidak sesuai makna RPO/RTO.
+T: RPO = data (1 jam). RTO = waktu pulih (4 jam).
+
+INF-070
+A: Full saja kehilangan Senin–Rabu.
+B: Differential sebelumnya tidak diperlukan.
+D: Differential butuh full.
+E: Differential Kamis malam belum ada.
+T: Differential → full + differential TERBARU.
+
+INF-071
+B: 4,3 menit adalah batas 99,99%.
+C: 7,2 jam adalah batas 99% per bulan.
+D: 8,76 jam adalah batas 99,9% per TAHUN.
+E: 72 menit tidak sesuai perhitungan.
+T: 30 × 24 × 60 = 43.200 menit × 0,1% = 43,2 menit.
+
+INF-072
+A: Pada IaaS penyedia tidak mengelola OS.
+B: ISP tidak mengelola server.
+D: Produsen HW tidak mengelola OS.
+E: BSSN tidak memasang patch instansi.
+T: IaaS: OS ke atas tanggung jawab PELANGGAN.
+
+INF-073
+A: Cold site butuh hari atau minggu.
+B: Warm site butuh jam.
+C: Mobile site tidak menjamin RTO menit.
+D: Tape vault hanya penyimpanan media.
+T: RTO menit = HOT site.
+
+INF-074
+A: Kunci privat penandatangan untuk MEMBUAT tanda tangan.
+B: Kunci privat penerima tidak terlibat.
+C: Kunci publik penerima untuk enkripsi kerahasiaan.
+E: Tanda tangan digital bersifat asimetris.
+T: Tanda tangan = privat pengirim; verifikasi = PUBLIK pengirim.
+
+INF-075
+A: IDS hanya mendeteksi.
+C: SIEM mengorelasikan log.
+D: Proxy cache menyimpan konten.
+E: Honeypot adalah umpan penyerang.
+T: In-line + blokir otomatis = IPS.
+
+INF-076
+A: Defense in depth adalah berlapis, bukan verifikasi setiap akses.
+B: Obscurity menyembunyikan.
+D: Perimeter mempercayai jaringan dalam.
+E: Air gap memutus jaringan.
+T: Verifikasi SETIAP akses termasuk dari dalam kantor = ZERO TRUST.
+
+INF-077
+A: VM per layanan berat.
+C: Server fisik per layanan boros.
+D: Emulator lambat.
+E: Dual boot tidak relevan.
+T: Ringan + berbagi kernel = CONTAINER (Docker + orkestrasi).
+
+INF-078
+A: Sertifikasi tidak menggugurkan kewajiban lokasi.
+B: Lokasi data diatur dalam PP 71/2019.
+C: Kepala unit TI tidak dapat mengecualikan aturan.
+E: Instansi boleh memakai cloud dalam negeri.
+T: PSE lingkup PUBLIK wajib menyimpan data di INDONESIA.
+
+INF-079
+B: NAS yang sama tetap terhubung dan ikut terenkripsi.
+C: RAID bukan backup.
+D: Lebih sering ke NAS yang sama tetap rentan.
+E: Folder tersembunyi tetap dapat dienkripsi.
+T: 3-2-1 + salinan OFFLINE/IMMUTABLE + uji restore.
+
+INF-080
+A: Hub tidak memisahkan broadcast.
+B: Mengganti media tidak memisahkan jaringan.
+C: IP publik untuk tamu tidak perlu dan tidak aman.
+D: Mematikan DHCP memutus klien.
+T: Pisahkan broadcast di satu switch = VLAN; antar-VLAN lewat router/L3.
+
+INF-081
+A: A memetakan nama ke IPv4, bukan penerima e-mail domain.
+C: CNAME adalah alias.
+D: PTR untuk reverse lookup.
+E: AAAA memetakan ke IPv6.
+T: Pindah server surel → perbarui MX.

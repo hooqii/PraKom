@@ -1,0 +1,671 @@
+SI-016
+A: Scrum bersifat iteratif dalam sprint.
+C: Spiral iteratif dengan analisis risiko tiap putaran.
+D: Prototyping berulang membuat dan memperbaiki prototipe.
+E: Kanban adalah alur kontinu dengan batas WIP.
+T: Linier, berurutan, sulit kembali = WATERFALL (cocok untuk kebutuhan stabil).
+
+SI-017
+B: Scrum Master memfasilitasi dan menghilangkan hambatan.
+C: Development Team membangun increment.
+D: Project Sponsor bukan peran Scrum.
+E: Stakeholder memberi masukan, bukan memprioritaskan backlog.
+T: Pemilik dan penentu prioritas backlog = PRODUCT OWNER.
+
+SI-018
+A: Unit testing dilakukan programmer pada komponen terkecil.
+B: Integration testing menguji antarmuka antarmodul.
+C: Regression testing memastikan perubahan tidak merusak fungsi lama.
+D: Load testing mengukur kinerja di bawah beban.
+T: Oleh PENGGUNA, sebelum diterima = UAT.
+
+SI-019
+A: White box melihat logika dan jalur kode.
+B: Code review memeriksa kode secara manual.
+D: Static analysis memeriksa kode tanpa menjalankannya.
+E: Path testing adalah teknik white box.
+T: Input → output tanpa melihat kode = BLACK BOX.
+
+SI-020
+A: Class diagram menggambarkan struktur kelas.
+B: Sequence diagram menggambarkan urutan pesan antarobjek.
+C: Deployment diagram menggambarkan penempatan di perangkat.
+E: State diagram menggambarkan perubahan status objek.
+T: Aktor + fungsi dari sudut pandang pengguna = USE CASE diagram.
+
+SI-021
+B: FTP untuk transfer file.
+C: SMTP untuk mengirim e-mail.
+D: CORBA adalah middleware objek terdistribusi lama, bukan berbasis metode HTTP.
+E: Telnet adalah remote terminal tanpa enkripsi.
+T: Metode HTTP + resource URL + stateless + JSON = REST.
+
+SI-022
+A: Bandwidth tidak mencegah injeksi.
+C: Menonaktifkan HTTPS melemahkan keamanan.
+D: RAM tidak mencegah injeksi.
+E: Menyembunyikan error hanya mempersulit penyerang, tidak mencegah.
+T: SQL injection → PARAMETERIZED QUERY + validasi input + least privilege.
+
+SI-023
+B: 2NF terkait ketergantungan parsial pada kunci gabungan.
+C: 3NF terkait ketergantungan transitif.
+D: BCNF terkait determinan yang bukan candidate key.
+E: Nilai ganda dalam satu sel jelas melanggar.
+T: 1NF atomik, 2NF tanpa parsial, 3NF tanpa transitif.
+
+SI-024
+A: Teks bebas memperbanyak kesalahan dan sulit divalidasi.
+B: Validasi yang tertunda membuat kesalahan terlambat diperbaiki.
+D: Dekorasi berlebihan mengganggu, tidak mencegah kesalahan.
+E: Tombol tanpa label membingungkan.
+T: Error prevention: validasi langsung + pilihan terkontrol + pesan jelas.
+
+SI-025
+A: PNG bersifat lossless.
+B: GIF lossless dengan palet 256 warna.
+C: BMP umumnya tanpa kompresi.
+D: TIFF tanpa kompresi bukan lossy.
+T: Lossy untuk foto, menimbulkan artefak di tepi tajam = JPEG.
+
+SI-026
+A: Urutannya terbalik.
+C: HSV adalah representasi warna, bukan model cetak.
+D: Urutannya tidak sesuai.
+E: YUV dipakai untuk video, bukan layar/cetak umum.
+T: Layar = RGB (aditif). Cetak = CMYK (subtraktif).
+
+SI-027
+A: JPEG raster pecah bila diperbesar.
+B: BMP raster.
+D: GIF raster dan terbatas 256 warna.
+E: PNG 72 dpi raster.
+T: Skala bebas tanpa pecah = VEKTOR (SVG).
+
+SI-028
+A: 30 adalah frame dalam 1 detik.
+B: 100 tidak sesuai perhitungan.
+C: 3.000 berarti 100 detik.
+E: 1.800 berarti 60 detik.
+T: Frame = fps × detik = 30 × 10 = 300.
+
+SI-029
+A: Spreadsheet tidak melacak isi kode.
+B: FTP tidak mendukung branch dan merge.
+C: E-mail rawan versi tertukar.
+D: Flashdisk tidak kolaboratif.
+T: Riwayat + branch + merge + review = GIT.
+
+SI-030
+A: Fungsional menyatakan apa yang dilakukan sistem.
+C: Kebutuhan bisnis strategis lebih umum.
+D: User story biasanya fungsional.
+E: Data master adalah kebutuhan data.
+T: Performa, keamanan, ketersediaan = NON-FUNGSIONAL.
+
+SIM-001
+A: Waterfall butuh kebutuhan yang jelas di awal.
+B: V-Model berurutan dengan pasangan uji.
+D: Big bang tanpa perencanaan bertahap.
+E: Spiral justru berbasis iterasi.
+T: Kebutuhan belum jelas + tiruan yang dicoba pengguna = PROTOTYPING.
+
+SIM-002
+B: Waterfall linier tanpa analisis risiko berulang.
+C: RAD fokus pada kecepatan.
+D: Prototyping fokus pada kejelasan kebutuhan.
+E: Code and fix tanpa metode.
+T: Analisis RISIKO tiap putaran = SPIRAL.
+
+SIM-003
+A: Dokumentasi kalah dari perangkat lunak yang berfungsi.
+C: Negosiasi kontrak kalah dari kolaborasi pelanggan.
+D: Proses dan alat kalah dari individu dan interaksi.
+E: Struktur organisasi tidak disebut dalam Manifesto.
+T: Responding to change > following a plan.
+
+SIM-004
+A: Sprint planning merencanakan sprint.
+B: Daily scrum adalah sinkronisasi harian.
+C: Sprint review mendemokan hasil ke pemangku kepentingan.
+D: Backlog refinement merapikan backlog.
+T: Perbaikan CARA KERJA tim = RETROSPECTIVE.
+
+SIM-005
+A: Product owner memprioritaskan backlog.
+B: Project sponsor bukan peran Scrum.
+C: Developer membangun produk.
+E: Stakeholder memberi masukan.
+T: Fasilitator + penghilang hambatan = SCRUM MASTER.
+
+SIM-006
+A: Story point adalah estimasi ukuran pekerjaan.
+C: Velocity adalah jumlah poin selesai per sprint.
+D: Burn-down adalah grafik sisa pekerjaan.
+E: Sprint goal adalah tujuan sprint.
+T: Batas pekerjaan aktif per kolom = WIP LIMIT.
+
+SIM-007
+B: Wawancara bertanya langsung.
+C: Kuesioner memakai daftar pertanyaan.
+D: Studi dokumen menelaah berkas.
+E: Brainstorming mengumpulkan ide kelompok.
+T: Mengikuti dan melihat langsung proses kerja = OBSERVASI.
+
+SIM-008
+A: Ketersediaan adalah non-fungsional.
+B: Kecepatan adalah non-fungsional.
+D: Enkripsi adalah keamanan (non-fungsional).
+E: Kompatibilitas browser adalah non-fungsional.
+T: Apa yang DILAKUKAN sistem (mencetak rekap) = fungsional.
+
+SIM-009
+A: SWOT untuk analisis strategi.
+B: RACI untuk pembagian peran.
+C: PDCA untuk siklus perbaikan.
+D: SMART untuk merumuskan sasaran.
+T: Must/Should/Could/Won't = MoSCoW.
+
+SIM-010
+A: Unit testing menguji komponen terkecil.
+B: Smoke testing hanya cek cepat fungsi utama.
+C: Usability testing menguji kemudahan pakai.
+E: Alpha testing adalah uji internal sebelum rilis.
+T: Uji ulang setelah perubahan agar fitur lama tidak rusak = REGRESSION.
+
+SIM-011
+B: Nilai tengah tidak menguji batas.
+C: Hanya di luar jauh dari batas.
+D: Satu nilai tidak cukup.
+E: Nilai ekstrem jauh dari batas.
+T: Boundary value = tepat di batas + tepat di luar batas (min−1, min, max, max+1).
+
+SIM-012
+A: 2 = E − N, lupa menambah 2.
+B: 3 tidak sesuai rumus.
+D: 9 hanya jumlah edge.
+E: 16 = E + N.
+T: V(G) = E − N + 2.
+
+SIM-013
+A: Unit menguji modul tunggal.
+B: Acceptance oleh pengguna.
+C: Penetration menguji keamanan.
+E: Static review tidak menjalankan kode.
+T: Modul digabung lalu diuji bersama = INTEGRATION.
+
+SIM-014
+A: Unit menguji komponen.
+B: UAT oleh pengguna.
+C: Regression setelah perubahan.
+D: Black box fungsional tidak mengukur beban.
+T: Simulasi banyak pengguna = LOAD/PERFORMANCE testing.
+
+SIM-015
+A: Class diagram adalah struktur statis.
+C: Use case adalah fungsi dari sudut pandang aktor.
+D: Deployment adalah penempatan fisik.
+E: Component adalah modul perangkat lunak.
+T: Urutan pesan menurut WAKTU = SEQUENCE.
+
+SIM-016
+B: Activity diagram adalah alur aktivitas.
+C: Sequence adalah urutan pesan.
+D: State adalah perubahan status.
+E: Use case adalah fungsi aktor.
+T: Kelas + atribut + metode + relasi = CLASS diagram.
+
+SIM-017
+A: Level 2 adalah rincian proses.
+B: ERD adalah model data.
+C: Flowchart adalah alur program.
+D: Diagram kelas berasal dari UML.
+T: Sistem sebagai SATU proses + entitas luar = DIAGRAM KONTEKS.
+
+SIM-018
+A: Kebalikan prinsip yang baik.
+B: High coupling membuat perubahan menjalar.
+D: Low cohesion membuat modul tidak fokus.
+E: Keduanya sangat berpengaruh.
+T: LOW coupling, HIGH cohesion.
+
+SIM-019
+A: Enkapsulasi menyembunyikan data di dalam kelas.
+C: Abstraksi menyederhanakan konsep.
+D: Polimorfisme memberi perilaku berbeda dengan nama sama.
+E: Rekursi adalah fungsi memanggil dirinya.
+T: Kelas turunan mewarisi induk = INHERITANCE.
+
+SIM-020
+A: Peer-to-peer tanpa server pusat.
+B: Client-only tanpa pemisahan lapisan.
+C: Monolit tanpa pemisahan.
+E: Batch processing adalah pola pemrosesan.
+T: Model–View–Controller = MVC.
+
+SIM-021
+A: Monolitik adalah satu kesatuan aplikasi.
+C: Client-server dua tingkat tidak memecah layanan.
+D: Mainframe terpusat.
+E: File-based adalah pendekatan penyimpanan.
+T: Layanan kecil independen lewat API = MICROSERVICES.
+
+SIM-022
+A: GET membaca.
+B: DELETE menghapus.
+C: HEAD hanya mengambil header.
+E: OPTIONS menanyakan metode yang didukung.
+T: Membuat resource baru = POST (PUT/PATCH memperbarui).
+
+SIM-023
+A: Basic auth mengirim password.
+B: FTP anonymous tidak relevan.
+C: Telnet tidak aman.
+D: Cookie tanpa enkripsi tidak aman.
+T: Akses terdelegasi tanpa password = OAuth 2.0.
+
+SIM-024
+B: REST umumnya JSON tanpa WSDL.
+C: GraphQL memakai skema query.
+D: WebSocket adalah kanal dua arah.
+E: gRPC memakai Protocol Buffers.
+T: XML + WSDL = SOAP.
+
+SIM-025
+A: WHERE tidak boleh memuat fungsi agregat.
+B: ORDER BY hanya mengurutkan.
+D: Tidak mengelompokkan per provinsi.
+E: SUM(id) tidak bermakna dan HAVING tanpa GROUP BY.
+T: Filter hasil agregat = GROUP BY ... HAVING.
+
+SIM-026
+A: INNER hanya menampilkan baris yang berpasangan.
+B: CROSS menghasilkan perkalian kartesius.
+C: SELF JOIN menggabungkan tabel dengan dirinya.
+E: NATURAL JOIN adalah inner join berdasarkan nama kolom sama.
+T: Semua baris KIRI + NULL bila tak berpasangan = LEFT JOIN.
+
+SIM-027
+A: Nilai sudah atomik.
+C: Masalahnya parsial, bukan transitif.
+D: Tidak ada multivalued.
+E: Ada ketergantungan parsial.
+T: Kunci GABUNGAN + atribut bergantung sebagian = melanggar 2NF.
+
+SIM-028
+A: Nilai atomik.
+B: Kunci tunggal tidak mungkin parsial.
+C: 4NF menyangkut multivalued dependency.
+D: Ada ketergantungan transitif.
+T: NIP → kd_unit → nama_unit = TRANSITIF (3NF).
+
+SIM-029
+A: Consistency menjaga aturan data tetap valid.
+B: Isolation memisahkan transaksi bersamaan.
+D: Durability menjamin hasil commit tersimpan permanen.
+E: Availability bukan bagian ACID.
+T: Semua atau tidak sama sekali = ATOMICITY.
+
+SIM-030
+B: Menghapus PK merusak integritas.
+C: Kolom kosong tidak membantu.
+D: BLOB memperlambat.
+E: Menonaktifkan log berisiko.
+T: Pencarian kolom lambat = buat INDEKS.
+
+SIM-031
+A: Key-value contohnya Redis.
+B: Column-family contohnya Cassandra.
+D: Graph contohnya Neo4j.
+E: MongoDB bukan relasional.
+T: Format mirip JSON = DOCUMENT store.
+
+SIM-032
+A: Terbalik.
+B: OLTP memakai basis data.
+C: OLAP untuk analisis historis.
+D: Keduanya berbeda.
+T: OLTP = Transaksi harian. OLAP = Analisis historis.
+
+SIM-033
+A: Snowflake menormalisasi dimensi.
+C: 3NF bukan skema DW berbentuk bintang.
+D: Hierarkis adalah model lama.
+E: Jaringan adalah model lama.
+T: Fakta di tengah + dimensi denormal = STAR schema.
+
+SIM-034
+A: SQL injection menyerang database.
+B: DDoS menyerang ketersediaan.
+C: Brute force menebak password.
+E: ARP spoofing memalsukan MAC.
+T: Skrip berjalan di browser pengguna lain = XSS.
+
+SIM-035
+B: Teks asli sangat berbahaya.
+C: Kunci di tabel yang sama mudah dicuri bersama data.
+D: Base64 hanya encoding.
+E: File teks tetap terbuka.
+T: Password → HASH bersalt + algoritma lambat.
+
+SIM-036
+A: Cryptographic failure menyangkut enkripsi.
+B: Logging failure menyangkut pencatatan.
+C: SSRF membuat server meminta URL internal.
+E: Vulnerable components menyangkut pustaka usang.
+T: Ganti ID → data orang lain = BROKEN ACCESS CONTROL (IDOR).
+
+SIM-037
+B: Validasi browser dapat dilewati.
+C: Semua kolom perlu divalidasi.
+D: Validasi harus setiap permintaan.
+E: Captcha tidak memvalidasi isi.
+T: Validasi SERVER tetap wajib.
+
+SIM-038
+A: Waterfall adalah model proses.
+B: Manual kebalikannya.
+D: Cold backup tidak terkait.
+E: Code freeze menghentikan perubahan.
+T: Push → build → test → deploy otomatis = CI/CD.
+
+SIM-039
+A: Fast-forward berhasil tanpa konflik.
+B: Commit kosong tidak relevan.
+C: Detached HEAD adalah status checkout.
+D: Tag menandai versi.
+T: Ubah baris sama di dua branch = MERGE CONFLICT.
+
+SIM-040
+A: Korektif memperbaiki bug.
+C: Perfektif menambah atau meningkatkan fitur.
+D: Preventif mencegah masalah mendatang.
+E: Darurat bukan kategori standar.
+T: Menyesuaikan perubahan LINGKUNGAN = ADAPTIF.
+
+SIM-041
+A: Usability adalah kemudahan pakai.
+B: Functional suitability adalah kelengkapan fungsi.
+C: Reliability adalah keandalan.
+D: Compatibility adalah kemampuan berdampingan dengan sistem lain.
+T: Mudah diubah, diperbaiki, diuji = MAINTAINABILITY.
+
+SIM-042
+A: Error prevention mencegah kesalahan.
+B: Visibility menampilkan status sistem.
+C: Help menyediakan bantuan.
+E: Flexibility menyediakan jalan pintas.
+T: Istilah dan posisi tidak seragam = CONSISTENCY & STANDARDS.
+
+SIM-043
+A: 1,5:1 terlalu rendah.
+C: 3:1 untuk teks besar.
+D: 7:1 untuk level AAA.
+E: 10:1 tidak disyaratkan.
+T: WCAG AA teks normal = 4,5:1 (besar 3:1; AAA 7:1).
+
+SIM-044
+A: Tidak bisa dipakai saat sinyal hilang.
+B: SMS tidak praktis untuk data besar.
+D: Input ulang rawan galat dan lambat.
+E: Tidak mobile.
+T: Sinyal tak stabil = OFFLINE-FIRST + sinkronisasi.
+
+SIM-045
+B: Enkripsi bukan prinsip SDI.
+C: Cloud publik tidak diwajibkan.
+D: Pengadaan bukan prinsip SDI.
+E: Lisensi tertutup bukan prinsip SDI.
+T: SDI: Standar, Metadata, Interoperabilitas, KODE REFERENSI/data induk.
+
+SIM-046
+B: Kominfo bukan pembina data statistik.
+C: Bappenas mengoordinasi SDI, bukan pembina data statistik.
+D: BSSN untuk keamanan siber.
+E: BIG adalah pembina data geospasial.
+T: Data statistik → pembina BPS. Data geospasial → BIG.
+
+SIM-047
+A: Redundansi adalah duplikasi.
+B: Isolasi adalah pemisahan.
+D: Skalabilitas menyangkut kapasitas.
+E: Enkripsi menyangkut kerahasiaan.
+T: Saling bertukar dan memakai data = INTEROPERABILITAS.
+
+SIM-048
+A: Nama adalah data umum.
+C: Jenis kelamin adalah data umum.
+D: Kewarganegaraan adalah data umum.
+E: Agama tercantum sebagai data umum dalam UU PDP.
+T: Spesifik: kesehatan, biometrik, genetika, kejahatan, anak, keuangan pribadi.
+
+SIM-049
+A: Gambar tidak dapat dibaca mesin.
+B: PDF pindaian sulit diolah.
+C: Dokumen cetak tidak digital.
+D: Video tidak terstruktur.
+T: Data terbuka = format MACHINE-READABLE (CSV/JSON).
+
+SIM-050
+A: 9 hari adalah jalur A–C–D (bukan yang terpanjang).
+B: 10 hari tidak sesuai jalur mana pun.
+C: 14 hari menjumlahkan semua aktivitas padahal B dan C paralel.
+E: 7 hari hanya sebagian jalur.
+T: Lintasan kritis = jalur TERPANJANG: A–B–D = 12.
+
+SIM-051
+B: Gantt menjadwalkan waktu.
+C: Risk register mencatat risiko.
+D: Business case adalah justifikasi.
+E: Kontrak adalah perjanjian.
+T: Dekomposisi lingkup menjadi paket kerja = WBS.
+
+SIM-052
+A: JPEG lossy tanpa transparansi.
+C: BMP besar tanpa transparansi.
+D: GIF terbatas 256 warna.
+E: RAW untuk foto kamera, tidak untuk web.
+T: Lossless + transparan = PNG.
+
+SIM-053
+A: 16 warna adalah 4 bit.
+B: 65.536 adalah 16 bit.
+C: 16,7 juta adalah 24 bit.
+D: 1 miliar adalah 30 bit.
+T: GIF 8-bit = 256 warna.
+
+SIM-054
+A: Itu 100 dpi.
+B: Itu 200 dpi.
+C: Itu 30 dpi.
+E: Itu 72 dpi.
+T: Piksel = inci × dpi: 10 × 300, 15 × 300.
+
+SIM-055
+A: 0,6 MB tidak sesuai.
+B: 2,1 MB berarti 1 byte per piksel (8 bit).
+D: 24,9 MB tidak sesuai perhitungan.
+E: 49,8 adalah jumlah megabit, lupa dibagi 8.
+T: Ukuran = lebar × tinggi × (bit ÷ 8). 24 bit = 3 byte.
+
+SIM-056
+A: 256 adalah 8 bit.
+B: 65 ribu adalah 16 bit.
+D: 4,3 miliar adalah 32 bit.
+E: 1 juta tidak sesuai pangkat dua yang dimaksud.
+T: 2^24 ≈ 16,7 juta.
+
+SIM-057
+A: Setengah frekuensi justru menimbulkan aliasing.
+B: Sama dengan frekuensi masih kurang.
+C: 80 kHz melebihi minimum.
+E: 8 kHz adalah standar telepon.
+T: Nyquist: sampling ≥ 2 × frekuensi tertinggi.
+
+SIM-058
+A: 2,6 MB adalah mono 8-bit.
+C: 5,3 MB adalah mono 16-bit (atau stereo 8-bit).
+D: 21,2 MB adalah dua kali seharusnya.
+E: 84,7 adalah jumlah megabit, lupa dibagi 8.
+T: Audio = sample rate × (bit ÷ 8) × kanal × detik.
+
+SIM-059
+B: 8 MB tidak sesuai perhitungan.
+C: 30 MB adalah untuk 1 menit.
+D: 480 adalah megabit, lupa dibagi 8.
+E: 960 MB tidak sesuai.
+T: Ukuran = bitrate × detik ÷ 8.
+
+SIM-060
+A: Terbalik.
+B: Bukan resolusi.
+C: Codec juga untuk video.
+D: Container tidak menetapkan frame rate.
+T: Codec = H.264/H.265/AAC. Container = MP4/MKV/MOV.
+
+SIM-061
+A: 4:3 contohnya 960 × 720.
+B: 21:9 adalah ultrawide.
+C: 1:1 persegi.
+D: 3:2 contohnya 1080 × 720.
+T: 1280/720 = 1,78 = 16:9.
+
+SIM-062
+A: Rotoscoping menjiplak rekaman.
+B: Stop motion memotret objek per frame.
+C: Rendering menghasilkan gambar akhir.
+E: Chroma key mengganti latar warna.
+T: Frame perantara antar-keyframe = TWEENING.
+
+SIM-063
+A: Rendering adalah pascaproduksi.
+C: Mixing adalah pascaproduksi.
+D: Mastering adalah tahap akhir.
+E: Encoding mengubah format.
+T: Sketsa adegan + narasi = STORYBOARD (praproduksi).
+
+SIM-064
+B: Contrast menonjolkan perbedaan.
+C: Repetition menjaga konsistensi.
+D: Alignment merapikan posisi.
+E: Emphasis menonjolkan fokus.
+T: Elemen terkait didekatkan = PROXIMITY.
+
+SIM-065
+A: Progressive download tidak adaptif.
+B: Penonton tidak mengompresi siaran.
+D: Chroma key adalah efek latar.
+E: Interlacing adalah teknik pemindaian.
+T: Kualitas menyesuaikan bandwidth = ADAPTIVE BITRATE (HLS/DASH).
+
+SIM-066
+A: Waterfall untuk kebutuhan stabil.
+B: V-Model berurutan.
+D: Spiral formal dan berat untuk perubahan mingguan.
+E: Big bang tanpa iterasi.
+T: Kebutuhan sering berubah + harus cepat dipakai = AGILE.
+
+SIM-067
+B: Scrum memakai sprint tetap.
+C: Waterfall berurutan.
+D: Spiral berbasis risiko.
+E: RAD berbasis prototipe cepat.
+T: Papan + WIP limit tanpa sprint = KANBAN.
+
+SIM-068
+A: Smoke testing hanya cek dasar.
+C: UAT oleh pengguna.
+D: Stress testing menguji batas beban.
+E: Unit testing menguji komponen.
+T: Uji ulang fitur lama setelah perbaikan = REGRESSION.
+
+SIM-069
+A: 2 = E − N, lupa menambah 2.
+B: 3 tidak sesuai rumus.
+C: 5 tidak sesuai rumus.
+D: 20 = E + N.
+T: V(G) = 11 − 9 + 2 = 4.
+
+SIM-070
+A: 200 berarti berhasil.
+B: 400 berarti format permintaan salah.
+C: 401 berarti belum terautentikasi.
+E: 404 berarti tidak ditemukan.
+T: Sudah login tetapi tidak berhak = 403. Belum login = 401.
+
+SIM-071
+A: Injection menyisipkan perintah.
+C: Cryptographic failure menyangkut enkripsi.
+D: Logging failure menyangkut pencatatan.
+E: SSRF memanfaatkan permintaan dari server.
+T: Ganti ID melihat data orang lain = BROKEN ACCESS CONTROL.
+
+SIM-072
+B: Teks asli berbahaya walau hanya admin yang bisa membaca.
+C: Enkripsi dapat dibalik bila kunci bocor.
+D: MD5 tanpa salt mudah diretas.
+E: Base64 hanya encoding.
+T: Hash LAMBAT + salt UNIK.
+
+SIM-073
+A: WHERE tidak boleh memuat agregat.
+B: ORDER BY hanya mengurutkan.
+D: WHERE setelah GROUP BY salah sintaks.
+E: Kondisi atas kode, bukan jumlah.
+T: Agregat difilter dengan HAVING.
+
+SIM-074
+A: Tidak ada grup berulang.
+B: Kunci tunggal tidak mungkin parsial.
+C: NIP adalah kunci kandidat.
+D: Ada ketergantungan transitif.
+T: Transitif → melanggar 3NF.
+
+SIM-075
+A: 800 KB berarti 1 byte per piksel.
+B: 1,92 MB tidak sesuai perhitungan.
+C: 19,2 adalah jumlah megabit, lupa dibagi 8.
+E: 24 MB adalah sepuluh kali hasil sebenarnya.
+T: 1000 × 800 × 3 byte = 2,4 MB.
+
+SIM-076
+B: 2,88 MB adalah mono 8-bit.
+C: 5,76 MB adalah mono 16-bit.
+D: 46,08 MB adalah empat kali hasil sebenarnya.
+E: 92,16 adalah jumlah megabit, lupa dibagi 8.
+T: 48.000 × 2 byte × 2 kanal × 60 = 11,52 MB.
+
+SIM-077
+A: Terbalik.
+B: Keduanya adalah codec.
+D: MP4 dapat berisi audio.
+E: H.265 bersifat lossy.
+T: MP4 = wadah; H.265 dan AAC = codec.
+
+SIM-078
+A: JPEG raster.
+B: GIF raster dan terbatas warna.
+C: PNG 72 ppi raster.
+E: BMP raster.
+T: Satu berkas untuk ikon dan spanduk = VEKTOR.
+
+SIM-079
+A: Operable menyangkut navigasi dan kontrol.
+B: Understandable menyangkut kejelasan isi.
+C: Robust menyangkut kompatibilitas teknologi bantu.
+D: Responsive bukan prinsip WCAG (POUR).
+T: Alt text dan takarir = PERCEIVABLE (POUR).
+
+SIM-080
+A: Tidak ada bug yang diperbaiki.
+C: Tidak ada fitur baru.
+D: Bukan pencegahan.
+E: Bukan kategori standar.
+T: Menyesuaikan regulasi dan kode referensi = ADAPTIF.
+
+SIM-081
+B: Produksi adalah pengambilan gambar.
+C: Pascaproduksi adalah editing dan mixing.
+D: Distribusi adalah penayangan.
+E: Evaluasi dilakukan setelah tayang.
+T: Konsep, naskah, storyboard, jadwal, anggaran = PRA-PRODUKSI.

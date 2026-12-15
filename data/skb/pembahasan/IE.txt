@@ -1,0 +1,713 @@
+IE-001
+A: Efisiensi biaya hanya salah satu sasaran; strategi TI yang murah tetapi tidak mendukung bisnis tetap gagal.
+C: Adopsi teknologi terbaru tanpa kebutuhan bisnis justru bertentangan dengan prinsip keselarasan.
+D: Sentralisasi adalah pilihan model operasi, bukan prinsip dasar penyusunan strategi TI.
+E: Outsourcing adalah opsi sourcing di tahap implementasi, bukan prinsip utama strategi.
+T: Kata kunci strategi TI = ALIGNMENT: VMOSA organisasi selalu menjadi acuan VMOS TI.
+
+IE-002
+A: Ini unsur VMOSA organisasi (Vision, Mission, Objectives, Strategies, Actions), bukan komponen strategi TI.
+B: Ini empat tahap siklus layanan ITIL (Manajemen Layanan TI), bukan komponen strategi TI.
+C: Identify, Align, Define, Implement adalah tahapan kerangka penyusunan strategi, bukan komponennya.
+E: Ini domain-domain di dalam EA, padahal EA sendiri hanya satu dari empat komponen.
+T: Hafalkan "EA–TK–MLT–Org": Enterprise Architecture, Tata Kelola, Manajemen Layanan TI, Organisasi TI.
+
+IE-003
+B: Architecture tidak termasuk huruf VMOSA; EA adalah komponen strategi TI yang terpisah.
+C: S = Strategies, dan huruf ini tetap ada di VMOS TI.
+D: O = Objectives/Goals (tujuan), bukan Operations, dan tetap ada di VMOS TI.
+E: Alignment adalah nama tahap kerangka, bukan huruf dalam VMOSA.
+T: VMOSA − A = VMOS TI. Huruf "Actions" pindah ke Rencana Program & Roadmap TI.
+
+IE-004
+A: Rencana Belanja TI adalah keluaran gap analysis, bukan penyedia prinsip dan standar.
+B: VMOS TI memberi arah (visi–strategi), bukan kebijakan dan standar teknis acuan.
+D: Roadmap TI adalah rencana waktu program, hasil analisis kesenjangan.
+E: Konteks bisnis adalah masukan analisis strategi bisnis, bukan komponen pengatur standar.
+T: "Prinsip, kebijakan, standar" = ciri khas Tata Kelola TI; ia menjadi rujukan tiga komponen lainnya.
+
+IE-005
+A: Identify hanya mengidentifikasi VMOSA dan arah kebijakan bisnis, belum memetakan ke TI.
+B: Define merumuskan VMOS TI setelah pemetaan dilakukan.
+C: Design & Analyze menyusun rancangan konseptual EA (as-is, target, gap).
+D: Operate menyusun operating model (tata kelola, kebijakan, organisasi TI).
+T: Kata "memetakan ... untuk menjamin keselarasan" = Align. Urutan: Identify → Align → Define → Design & Analyze → Operate → Implement → Communicate.
+
+IE-006
+B: Implement mengubah roadmap menjadi anggaran, proyek, dan prioritas.
+C: Communicate menyampaikan inisiatif ke IT Steering Committee dan manajemen perubahan.
+D: Define merumuskan VMOS TI.
+E: Align memetakan VMOSA organisasi ke VMOS TI.
+T: Operating model (tata kelola, kebijakan, SOP, struktur organisasi TI) = tahap Operate.
+
+IE-007
+A: Implement fokus pada investasi, anggaran, manajemen proyek, dan prioritas, bukan sosialisasi.
+C: Operate menyusun operating model, bukan menyampaikan manfaat ke pimpinan.
+D: Identify adalah tahap awal identifikasi VMOSA.
+E: Design & Analyze menghasilkan rancangan EA, bukan komunikasi inisiatif.
+T: Steering Committee + value delivery + manajemen perubahan/sosialisasi = Communicate (tahap terakhir).
+
+IE-008
+A: Pengkajian justru wajib menelaah strategi dan evaluasi sebelumnya; menyusun ulang dari nol bukan pengkajian.
+B: Realisasi anggaran hanya satu aspek (proyeksi pembiayaan), bukan satu-satunya dasar revisi.
+D: Mengadopsi strategi instansi lain mengabaikan keselarasan dengan strategi bisnis BPS sendiri.
+E: Audit keamanan aplikasi berada di luar ruang lingkup pengkajian strategi TI.
+T: Soal "paling tepat" di kasus: pilih opsi yang paling LENGKAP sesuai ruang lingkup modul (komponen, keselarasan, prioritas, roadmap, biaya, evaluasi → rekomendasi).
+
+IE-009
+A: Pengurangan pegawai dan anggaran bukan alasan yang disebut modul untuk memperhatikan tren.
+B: Kepatuhan audit bukan motivasi utama mengikuti tren teknologi.
+D: Mengikuti roadmap vendor berarti TI didorong vendor, bukan kebutuhan organisasi.
+E: Keamanan dan risiko hukum penting, tetapi bukan dua alasan yang disebut modul.
+T: Dua alasan peduli tren: VISIBILITAS ke pengguna + PELUANG ide/usaha baru.
+
+IE-010
+A: Pengadaan sebelum opsi dan implikasinya dikaji melompati tahapan kajian.
+B: Kajian tidak menghentikan inisiatif; hasil kajian inisiatif justru menjadi masukan opsi.
+C: SLA dan katalog layanan adalah ranah manajemen layanan, bukan kajian tren teknologi.
+E: Audit kepatuhan bukan bagian tahapan kajian tren teknologi.
+T: Kajian tren: identifikasi teknologi → kaji inisiatif berjalan → ajukan opsi & usulan → kaji implikasi.
+
+IE-011
+B: Memandang TI sekadar pusat biaya bertentangan dengan peran TI sebagai enabler.
+C: Dampak TI justru wajib dianalisis terhadap perubahan strategi bisnis.
+D: TI mendukung strategi bisnis, bukan menggantikannya.
+E: TI memengaruhi perubahan strategi bisnis, terbukti dari pergeseran ke CAPI.
+T: Covid-19 / Industri 4.0 dalam soal = pemicu; jawaban hampir selalu "TI sebagai enabler".
+
+IE-012
+A: Mempercepat pengadaan bukan tujuan EA; EA justru mencegah pengadaan yang duplikatif.
+B: EA tidak menggantikan audit internal.
+C: Memusatkan pengembangan ke vendor tidak disebut sebagai tujuan EA.
+D: Penyusunan SLA adalah ranah manajemen layanan TI.
+T: Gejala "aplikasi berfungsi sama di unit berbeda" = budaya silo; obatnya EA.
+
+IE-013
+A: TOGAF adalah framework EA (dipakai BPS).
+B: Zachman adalah framework EA klasik.
+C: FEAF (Federal EA Framework) adalah framework EA.
+E: DoDAF (Department of Defense AF) adalah framework EA.
+T: Daftar framework EA: Zachman, DoDAF, MODAF, ArchiMate, FEAF, TOGAF, EABOK, SABSA. ITIL = layanan, COBIT = tata kelola.
+
+IE-014
+B: As-is dan to-be adalah kondisi yang digambarkan EA, bukan komponennya.
+C: Aplikasi dan infrastruktur hanya contoh domain arsitektur.
+D: Kebijakan dan prosedur adalah produk tata kelola TI.
+E: Visi adalah salah satu domain; roadmap adalah hasil pengembangan EA.
+T: Komponen EA = DOMAIN (substansi) + REFERENSI (acuan baku).
+
+IE-015
+A: Modul tidak mensyaratkan domain data menunggu domain teknologi; urutannya dari bisnis ke data.
+C: Domain data justru diturunkan dari proses bisnis (input/output), bukan dari kebutuhan aplikasi.
+D: Rancangan fisik basis data bukan bagian domain keamanan.
+E: Domain data berisi entitas dan aliran data, bukan sekadar daftar aplikasi.
+T: Arsitektur data EA = entitas data yang bergerak antarproses bisnis, BUKAN desain tabel/database.
+
+IE-016
+A: Justru sebaliknya: domain aplikasi sengaja tidak merujuk teknologi tertentu.
+B: Server, jaringan, dan storage adalah domain teknologi/infrastruktur.
+D: Domain aplikasi berelasi dengan domain bisnis dan data, bukan hanya visi.
+E: Desain antarmuka detail adalah perancangan sistem, bukan arsitektur.
+T: Aplikasi di EA = "grup logik kemampuan", teknologi-netral; aplikasi stabil, teknologi berubah.
+
+IE-017
+A: Domain teknologi dan keamanan tidak disebut sebagai domain yang terhubung langsung dengan layanan.
+B: Keamanan bukan satu-satunya hubungan domain layanan.
+C: Layanan terhubung ke visi, tetapi juga ke proses bisnis, data, dan aplikasi.
+E: Infrastruktur, teknologi, dan keamanan tidak disebut terhubung langsung ke domain layanan.
+T: Layanan berada di tengah: Visi–Proses bisnis–Data–Aplikasi (empat tetangga langsung).
+
+IE-018
+B: Brainstorming menggali ide dari dalam tim, bukan belajar dari pihak luar.
+C: Gap analysis membandingkan as-is dan target, bukan sumber ide target.
+D: Preliminary adalah tahap persiapan, bukan pendekatan menyusun target.
+E: Roadmapping menyusun peta jalan setelah gap diketahui.
+T: Belajar dari pihak luar = BENCHMARKING; ide dari dalam = BRAINSTORMING.
+
+IE-019
+A: As-is tidak bisa disusun sebelum persiapan (ruang lingkup, framework, tim).
+B: Target disusun setelah memahami kondisi kini, bukan pertama.
+C: Target sebelum as-is dan roadmap sebelum gap analysis membalik logika.
+D: Analisis kesenjangan butuh as-is dan target terlebih dahulu.
+T: Logika urutan: Siapkan → potret kini → tetapkan target → ukur selisih → rencanakan jalan (P–A–T–G–R).
+
+IE-020
+A: COBIT (tata kelola), ITIL (layanan), dan TOGAF (kerangka EA) bukan referensi per domain BPS.
+B: Urutan GSIM dan GSBPM tertukar: GSIM untuk data, GSBPM untuk bisnis.
+D: Urutannya terbalik: SOA untuk aplikasi, bukan bisnis.
+E: TOGAF adalah kerangka keseluruhan dan COBIT kerangka tata kelola, bukan referensi domain.
+T: Bisnis = GSBPM (Process), Data = GSIM (Information), Aplikasi = SOA (Service).
+
+IE-021
+A: Itu ciri hukum; kebijakan tidak memaksa dengan sanksi.
+C: Spesifikasi teknis perangkat adalah standar teknis, turunan kebijakan.
+D: Daftar layanan dan target tingkat layanan adalah katalog layanan/SLA.
+E: Rencana anggaran adalah rencana belanja TI.
+T: Kebijakan TI = kontrol & pedoman dari merencanakan sampai memonitor TI. Hukum memaksa, kebijakan memandu.
+
+IE-022
+A: Manajemen insiden memulihkan layanan, bukan menjamin nilai investasi.
+B: Pengadaan perangkat baru tidak menjamin nilai bisnis.
+C: Pelatihan programmer meningkatkan kapabilitas teknis, bukan mengarahkan investasi.
+E: Bandwidth adalah kapasitas teknis, bukan mekanisme pengendalian nilai dan risiko.
+T: "Investasi menghasilkan nilai + risiko termitigasi" = tujuan tata kelola TI.
+
+IE-023
+A: Tujuan, cakupan, dan rencana implementasi ada di kedua tahapan.
+B: Struktur, RACI, dan dokumen kebijakan ada di kedua tahapan.
+C: Standar ada di keduanya; identifikasi kebijakan adalah langkah pengkajian.
+D: Prosedur ada di keduanya; rekomendasi perubahan adalah langkah pengkajian.
+T: Tata kelola = tahapan kebijakan + PRINSIP + MODEL OPERASI + ATURAN PELANGGARAN.
+
+IE-024
+A: Model operasi menjelaskan sentralisasi atau desentralisasi kontrol dan sumber daya.
+B: Strategi komunikasi mengatur sosialisasi, bukan pembagian peran keputusan.
+C: Prinsip tata kelola adalah pernyataan nilai dasar, bukan matriks peran.
+E: Rencana pembiayaan tidak memetakan peran keputusan.
+T: Responsible–Accountable–Consulted–Informed = skema RACI (level otoritas TI).
+
+IE-025
+B: Pengurangan biaya bukan definisi alignment.
+C: Audit investasi terhadap anggaran adalah pengendalian, bukan keselarasan.
+D: Mengadopsi teknologi lebih dulu adalah strategi bersaing, bukan alignment.
+E: Outsourcing adalah opsi sourcing.
+T: Luftman 1993: TI "supports AND is supported by" strategi bisnis (dua arah).
+
+IE-026
+A: Communications menilai saling pengertian dan efektivitas liaison bisnis–TI.
+B: Governance menilai mekanisme keputusan, prioritas, dan anggaran TI.
+D: Partnership menilai hubungan dan kepercayaan bisnis–TI.
+E: Skills menilai kesiapan SDM menghadapi perubahan.
+T: Kata "nilai/ukuran kontribusi" = Competency/Value Measurements (SLA, metrik, benchmarking).
+
+IE-027
+B: Skills menyangkut SDM, bukan forum keputusan dan anggaran.
+C: Scope & Architecture menyangkut dampak investasi TI pada proses bisnis.
+D: Communications menyangkut saling pengertian, bukan mekanisme keputusan formal.
+E: Partnership menyangkut sponsor dan berbagi risiko, bukan steering committee.
+T: Steering committee, prioritas proyek, kontrol anggaran = Governance.
+
+IE-028
+A: Partnership menilai hubungan timbal balik bisnis–TI.
+B: Scope & Architecture fokus pada dampak investasi terhadap proses bisnis, bukan SDM.
+C: Competency/Value mengukur kontribusi TI.
+D: Communications menilai pertukaran pemahaman bisnis–TI.
+T: SDM (rekrutmen, retensi, pelatihan, kesiapan berubah) = Skills.
+
+IE-029
+A: Optimized adalah level 5 (nilai mendekati 5).
+C: Initial/Ad hoc adalah level 1, di bawah 2.
+D: Improved/Managed adalah level 4.
+E: Established focused adalah level 3; nilai 2,7 belum mencapainya.
+T: Bulatkan ke bawah: 2,x = level 2 Committed (menuju level 3).
+
+IE-030
+A: Itu evaluasi realisasi anggaran, bukan kesenjangan keselarasan.
+B: Rasio aplikasi per unit kerja bukan ukuran keselarasan.
+D: Membandingkan dengan instansi lain adalah benchmarking.
+E: Itu pengukuran kinerja layanan terhadap SLA.
+T: Gap keselarasan = kematangan HARAPAN − kematangan REALISASI (per kriteria SAMM).
+
+IE-031
+A: Proses kinerja mengukur proses dan output TI.
+B: Kinerja keuangan mengukur biaya dan anggaran.
+C: Kepuasan pelanggan mengukur persepsi pengguna.
+D: Proses pembelajaran pada kasus Susenas diwakili pelatihan petugas.
+T: Kasus Susenas: SDM (jumlah, beban, kapasitas) = kesehatan organisasi; pelatihan = proses pembelajaran.
+
+IE-032
+A: Metrik teknologi mengukur komponen seperti CPU, storage, dan uptime.
+C: Metrik layanan bersifat end-to-end, misalnya kepuasan pengguna dan biaya per transaksi.
+D: ITIL tidak mendefinisikan "metrik keuangan" sebagai salah satu dari tiga jenis.
+E: Balanced scorecard adalah kerangka pengukuran lain, bukan jenis metrik ITIL.
+T: ITIL tiga metrik: Teknologi (komponen), Proses (waktu respons, perubahan gagal), Layanan (end-to-end).
+
+IE-033
+A: Level 2 Managed: proses direncanakan dan hasilnya dikelola (PA 2.1–2.2).
+B: Level 3 Established: proses terdefinisi dan dideploy (PA 3.1–3.2).
+D: Level 5 Optimizing: inovasi dan optimasi berkelanjutan (PA 5.1–5.2).
+E: Level 1 Performed: proses hanya mencapai tujuannya.
+T: Kata "measurement + control" = level 4 Predictable. Urutan: 0 Incomplete, 1 Performed, 2 Managed, 3 Established, 4 Predictable, 5 Optimizing.
+
+IE-034
+A: Modul menegaskan metrik tidak boleh disalin dari organisasi lain.
+C: Ruang lingkup harus dibatasi sesuai tujuan; mengukur semuanya tidak efisien.
+D: Rekomendasi baru disusun setelah data dikumpulkan dan dianalisis.
+E: Survei kepuasan tidak relevan untuk tujuan menurunkan biaya penyimpanan.
+T: Evaluasi kinerja: tujuan → RUANG LINGKUP → data/KPI → analisis → rekomendasi.
+
+IE-035
+A: Atributnya tertukar: SI yang demand/application, TI yang supply/technology.
+B: Terbalik: SI menjawab "what is required", TI menjawab "how it can be delivered".
+C: Strategi bisnis menentukan arah organisasi; fokus aplikasi milik strategi SI.
+E: SI dan TI berbeda fokus, karena itu modul membedakannya.
+T: SI = What (demand, aplikasi). TI = How (supply, teknologi).
+
+IE-036
+A: Define merumuskan VMOS TI; Align memetakan VMOSA ke VMOS TI.
+B: Operate menyusun operating model; Implement mengurus anggaran dan proyek.
+C: Implement menerjemahkan roadmap menjadi investasi, bukan menyusun EA.
+D: Align memetakan VMOSA, belum merancang arsitektur.
+T: As-is, target, gap, arsitektur transisi = rancangan EA = Design & Analyze.
+
+IE-037
+B: Operate menyusun operating model, bukan anggaran dan proyek.
+C: Communicate menyosialisasikan inisiatif ke Steering Committee.
+D: Design & Analyze menyusun rancangan EA, sebelum roadmap disetujui.
+E: Identify adalah tahap paling awal.
+T: Roadmap → anggaran, prioritas, manajemen proyek = Implement.
+
+IE-038
+A: Align adalah tahap kedua (memetakan).
+C: Define adalah tahap ketiga (merumuskan VMOS TI).
+D: Operate adalah tahap kelima.
+E: Communicate adalah tahap terakhir.
+T: Tahap pertama selalu "Identify" (kenali dulu VMOSA bisnis).
+
+IE-039
+A: KPI TI yang terpisah dari bisnis justru melanggar prinsip keselarasan.
+B: Benchmark boleh menjadi pembanding, tetapi KPI harus diturunkan dari tujuan sendiri.
+D: KPI TI tidak terbatas pada aspek teknis.
+E: KPI ditetapkan saat menyusun strategi, bukan setelah roadmap selesai.
+T: Setiap kali KPI TI dikaitkan dengan IKU organisasi = prinsip "KPI TI selaras KPI bisnis".
+
+IE-040
+A: Pilot project adalah uji coba terbatas, bukan kategori waktu implementasi.
+B: Proof of concept membuktikan kelayakan teknis.
+C: Retired initiative adalah inisiatif yang dihentikan.
+E: Baseline project bukan istilah pembagian rencana implementasi modul.
+T: Cepat selesai + manfaat terlihat = QUICK WINS (lalu jangka menengah, jangka panjang).
+
+IE-041
+A: 1 tahun adalah horizon rencana kerja/anggaran tahunan.
+B: Modul tidak menyebut horizon 2 tahun.
+D: 3 tahun bukan horizon yang disebut modul.
+E: 10 tahun terlalu panjang untuk roadmap TI menurut modul.
+T: Roadmap TI = 5 tahun, sejalan dengan siklus Renstra.
+
+IE-042
+A: VMOS TI termasuk komponen strategi TI.
+B: Rencana belanja TI termasuk komponen.
+C: Organisasi/SDM TI termasuk komponen.
+E: Rencana program dan roadmap termasuk komponen.
+T: Delapan komponen: VMOSA, VMOS TI, EA, Tata Kelola, MLTI, SDM/Organisasi, Program & Roadmap, Belanja TI.
+
+IE-043
+A: VMOSA adalah masukan awal, bukan penerima hasil gap.
+B: Fase visi arsitektur menerima VMOS TI, bukan hasil gap.
+C: Struktur organisasi BPS bukan keluaran strategi TI.
+D: Kebijakan kepegawaian di luar lingkup strategi TI.
+T: Gap analysis empat komponen → Program, Roadmap, Belanja TI.
+
+IE-044
+A: Incident management adalah proses operasional, tidak memakai VMOS TI sebagai kunci.
+C: SLA disusun di manajemen tingkat layanan.
+D: Penetapan konteks risiko memakai sasaran organisasi, bukan khusus VMOS TI.
+E: Rencana belanja adalah hasil gap analysis.
+T: VMOS TI → fase Visi Arsitektur (EA).
+
+IE-045
+B: Tren tidak berarti wajib diadopsi semua organisasi.
+C: Volume penjualan bukan definisi tren teknologi.
+D: Standardisasi ISO tidak menjadikan teknologi sebuah tren.
+E: Biaya murah bukan definisi tren.
+T: Tren = perkembangan teknologi yang pemanfaatannya TERARAH dan MUDAH DITERIMA.
+
+IE-046
+A: Strategi yang kaku menghambat perbaikan berkelanjutan.
+C: Sifat tertutup dan top-down tidak kolaboratif.
+D: Strategi statis tidak dapat diperbaiki terus-menerus.
+E: Strategi bisnis tidak boleh berbasis teknologi semata.
+T: Strategi bisnis ideal: Adaptif, Agile, Kolaboratif (AAK).
+
+IE-047
+B: Model bisnis berada di tengah urutan analisis.
+C: Konteks bisnis dinilai sebelum kesenjangan dan kebutuhan TI.
+D: Keselarasan dinilai di awal, setelah identifikasi strategi bisnis.
+E: SLA bukan bagian analisis strategi bisnis.
+T: Analisis bisnis berakhir pada output untuk TI: KEBUTUHAN TI.
+
+IE-048
+A: Cost center memandang TI sebagai beban biaya, bertentangan dengan kasus.
+B: TI tidak bertindak sebagai auditor.
+C: TI bukan regulator.
+E: TI di sini internal, bukan pihak ketiga.
+T: TI memungkinkan perubahan strategi berjalan = ENABLER.
+
+IE-049
+A: Biaya termasuk dampak sumber daya TI.
+B: Aplikasi dan data termasuk dampak sumber daya TI.
+C: Infrastruktur dan teknologi termasuk dampak sumber daya TI.
+D: SDM dan regulasi termasuk dampak sumber daya TI.
+T: Pada soal KECUALI, cari opsi di luar konteks: "harga saham pesaing" bukan sumber daya TI.
+
+IE-050
+A: Visi dan anggaran tahunan bukan tiga hal yang digambarkan EA.
+B: Server, jaringan, dan aplikasi hanyalah sebagian domain.
+D: Risiko, dampak, dan mitigasi adalah manajemen risiko.
+E: SLA, OLA, dan kontrak adalah manajemen layanan.
+T: EA = KINI, TARGET, MIGRASI (as-is, to-be, jalan menuju).
+
+IE-051
+A: Dasar keputusan kondisi target termasuk manfaat EA.
+B: Dasar perencanaan dan arsitektur proyek termasuk manfaat EA.
+D: Dasar manajemen risiko termasuk manfaat EA.
+E: Panduan pengelolaan TI termasuk manfaat EA.
+T: Waspadai kata ekstrem seperti "pengganti SELURUH": EA memandu, tidak menggantikan SOP.
+
+IE-052
+B: Arsitektur transisi adalah tahap antara as-is dan target.
+C: Roadmap adalah rencana kerja menuju target.
+D: Solution architecture adalah dasar work package roadmap.
+E: Technology portfolio adalah katalog di domain teknologi.
+T: "Komponen dasar BAKU sebagai ACUAN" = referensi arsitektur.
+
+IE-053
+A: Domain aplikasi berisi grup kemampuan aplikasi, bukan perangkat keras.
+B: Domain data berisi entitas dan aliran data.
+C: Domain layanan berisi layanan bisnis/publik.
+E: "Domain arsitektur data" sama dengan domain data, bukan perangkat.
+T: HW, SW sistem, jaringan, Technology Portfolio Catalog = domain teknologi.
+
+IE-054
+A: Domain teknologi berisi perangkat, bukan aspek CIA dan nirsangkal.
+B: Domain aplikasi berisi kemampuan aplikasi.
+C: Domain layanan berisi layanan.
+D: Domain visi adalah fase inisiasi.
+T: CIA + keaslian + non-repudiation = domain KEAMANAN.
+
+IE-055
+A: Domain bisnis berisi proses bisnis.
+C: Domain layanan berisi layanan.
+D: Domain data berisi entitas data.
+E: Domain teknologi berisi infrastruktur.
+T: "Fase inisiasi, ruang lingkup, stakeholder, persetujuan" = domain VISI.
+
+IE-056
+A: Analisis kesenjangan dilakukan setelah as-is dan target ada.
+C: Arsitektur target dibuat setelah as-is.
+D: Peta jalan adalah tahap terakhir.
+E: Arsitektur transisi muncul saat merencanakan migrasi.
+T: Sebelum as-is → Persiapan/Preliminary (scope, framework, tim, prinsip).
+
+IE-057
+B: Modul tidak mewajibkan TOGAF sebagai satu-satunya framework.
+C: Keterlibatan vendor tidak disyaratkan dalam gap analysis.
+D: Biaya dihitung saat roadmap, bukan syarat analisis kesenjangan.
+E: Memulai dari as-is justru benar.
+T: Gap analysis valid hanya bila apel dibanding apel: domain dan level yang SAMA.
+
+IE-058
+A: Risiko residual tidak menjadi dasar work package.
+B: Katalog layanan bisnis bukan sumber work package.
+C: Kontrak penyedia adalah hasil pengadaan.
+E: Laporan keuangan tidak menentukan work package.
+T: Work package roadmap EA ← Solution Architecture.
+
+IE-059
+A: Rekayasa proses bisnis (GSBPM) termasuk roadmap integrasi BPS.
+B: Standardisasi data dan metadata (GSIM) termasuk roadmap.
+C: Integrasi aplikasi termasuk roadmap.
+D: Arsitektur berbasis SOA termasuk roadmap.
+T: Roadmap anti-silo = INTEGRASI. Opsi yang menambah silo pasti jawaban soal KECUALI.
+
+IE-060
+A: Terbalik: hukum yang memaksa.
+B: Kebijakan berlaku di sektor publik dan swasta.
+D: Pembuat kebijakan dan hukum tertukar dan tidak akurat.
+E: Modul justru membedakan keduanya.
+T: Hukum = memaksa/melarang. Kebijakan = pedoman tindakan.
+
+IE-061
+A: Standar password adalah standar keamanan, bukan posisi TI.
+B: Jadwal backup adalah prosedur operasional.
+C: SLA adalah kesepakatan tingkat layanan.
+D: Tarif layanan bukan muatan kebijakan peran TI.
+T: Peran TI: pendukung → enabler → driver → transformer; "mengubah secara mendasar" = transformer.
+
+IE-062
+A: Alih daya total bukan tujuan tata kelola.
+B: Tata kelola tidak bertujuan menaikkan anggaran.
+C: Tata kelola tidak melarang perubahan; perubahan dikelola.
+E: Hak admin untuk semua melanggar prinsip least privilege.
+T: Gartner: tata kelola TI = penggunaan TI yang EFEKTIF dan EFISIEN.
+
+IE-063
+B: Pedoman per area tidak menggantikan kebijakan induk.
+C: Urutannya terbalik: kebijakan dulu, lalu tata kelola per area.
+D: Keduanya berhubungan hierarkis.
+E: Tata kelola per area berlaku untuk organisasi, bukan hanya vendor.
+T: Kebijakan TI (induk) → diturunkan ke tata kelola per area (data, aplikasi, e-learning, layanan).
+
+IE-064
+A: Kebijakan tidak mendahului tujuan & cakupan.
+B: Urutan terbalik; tujuan harus di awal.
+D: Prosedur tidak mendahului kebijakan dan standar.
+E: Rencana implementasi selalu terakhir.
+T: Dari umum ke rinci: Tujuan → RACI → Kebijakan → Standar → Prosedur → Rencana implementasi.
+
+IE-065
+A: Prinsip ditetapkan di awal (setelah tujuan).
+C: Model operasi disusun di tengah.
+D: Struktur & RACI disusun di awal.
+E: Tujuan & cakupan adalah tahap pertama.
+T: Tata kelola ditutup dengan ATURAN PELANGGARAN (setelah rencana implementasi).
+
+IE-066
+A: Kontrak pengadaan bukan keluaran pengkajian kebijakan.
+C: Laporan insiden adalah keluaran manajemen insiden.
+D: SLA adalah keluaran manajemen tingkat layanan.
+E: Daftar aset adalah keluaran SACM.
+T: Semua "pengkajian" di modul IE berakhir pada REKOMENDASI perubahan/perbaikan.
+
+IE-067
+A: Matriks keputusan memetakan otoritas, bukan sentralisasi.
+B: Strategi komunikasi mengatur sosialisasi.
+D: RACI memetakan peran per aktivitas.
+E: Prinsip adalah pernyataan nilai dasar.
+T: Sentralisasi vs desentralisasi kontrol dan sumber daya = MODEL OPERASI.
+
+IE-068
+A: Menekan anggaran bukan definisi keselarasan.
+B: Menyamakan struktur organisasi bukan keselarasan strategis.
+C: Alih daya bukan definisi Luftman.
+E: TI sekadar pendukung bertentangan dengan keselarasan.
+T: Luftman 2000: TI diterapkan TEPAT dan TEPAT WAKTU sesuai strategi bisnis.
+
+IE-069
+B: Anggaran bukan salah satu dari empat domain.
+C: Risiko dan kepatuhan bukan domain model keselarasan.
+D: Vendor dan kontrak bukan domain.
+E: Pelatihan bukan domain.
+T: Empat domain = 2 strategi (bisnis, TI) + 2 infrastruktur & proses (organisasi, TI).
+
+IE-070
+A: SAMM tidak hanya mengukur aspek keuangan (ada 6 kriteria).
+B: SAMM justru melibatkan eksekutif bisnis dan TI.
+C: SAMM bukan standar ISO wajib.
+D: SAMM memiliki lima level.
+T: Keunggulan SAMM: kriteria + level per atribut + dapat diintegrasikan dengan EA.
+
+IE-071
+A: MIT90's adalah model keselarasan lain.
+B: IAF adalah Integrated Architecture Framework.
+D: Unified adalah model keselarasan lain.
+E: COBIT adalah kerangka tata kelola.
+T: SAMM = pengembangan dari SAM (tambah "Maturity").
+
+IE-072
+A: Governance menyangkut keputusan dan prioritas.
+B: Skills menyangkut kesiapan SDM menghadapi perubahan, bukan pemahaman bisnis.
+C: Scope & Architecture menyangkut dampak investasi.
+E: Partnership menyangkut sponsor dan berbagi risiko.
+T: "IT memahami bisnis" + "liaison" = Communications.
+
+IE-073
+B: Competency/Value mengukur kontribusi.
+C: Communications mengukur saling pengertian.
+D: Skills mengukur SDM.
+E: Governance mengukur forum keputusan dan anggaran.
+T: Business sponsor + shared goals/risk/rewards = Partnership.
+
+IE-074
+A: Level 1 adalah ad hoc.
+B: Level 2 berkomitmen memulai.
+C: Level 4 sudah menjadikan TI pencipta nilai.
+D: Level 5 terintegrasi penuh.
+T: SAMM: 1 Initial, 2 Committed, 3 Established focused, 4 Improved/Managed, 5 Optimized.
+
+IE-075
+A: Level 2 baru berkomitmen.
+C: Level 3 fokus tujuan bisnis, belum menjadi value center.
+D: Level 5 sudah terintegrasi penuh.
+E: Level 1 masih ad hoc.
+T: "Value center tetapi belum terintegrasi penuh" = level 4.
+
+IE-076
+A: Sosialisasi kebijakan lebih terkait Communications.
+B: Gaji staf terkait Skills.
+C: Business sponsor terkait Partnership.
+E: Mengganti SLA dengan OLA tidak relevan dan tidak tepat.
+T: Scope & Architecture → integrasi arsitektur, transparansi, fleksibilitas.
+
+IE-077
+A: Keselarasan strategis memengaruhi kinerja TI.
+B: Penyampaian nilai memengaruhi kinerja TI.
+C: Optimalisasi sumber daya memengaruhi kinerja TI.
+D: Kualifikasi staf memengaruhi kinerja TI.
+T: Soal KECUALI: opsi remeh atau teknis yang tidak strategis biasanya jawabannya.
+
+IE-078
+B: Kinerja keuangan mengukur biaya.
+C: Kepuasan pelanggan mengukur persepsi pengguna.
+D: Proses kinerja mengukur proses TI.
+E: Kesehatan organisasi pada kasus Susenas diwakili jumlah, beban, dan kapasitas SDM.
+T: Pelatihan = proses PEMBELAJARAN.
+
+IE-079
+A: Incident management adalah proses ITIL, bukan area fokus ITGI.
+B: Change management adalah proses ITIL.
+D: Capacity management adalah proses ITIL.
+E: Supplier management adalah proses ITIL.
+T: Lima area ITGI: Alignment, Value, Risk, Resource, Performance (AVRRP).
+
+IE-080
+A: Anggaran besar dan vendor ternama tidak menjamin pengukuran yang berhasil.
+C: Jumlah server dan kapasitas jaringan adalah objek ukur, bukan syarat keberhasilan pengukuran.
+D: Sertifikasi dan audit bukan dua syarat yang disebut ISACA.
+E: Struktur organisasi bukan faktor penentu yang disebut ISACA.
+T: ISACA: TUJUAN kinerja yang jelas + METRIK yang efektif.
+
+IE-081
+A: Metrik layanan bersifat end-to-end (kepuasan, biaya per transaksi).
+B: Metrik proses mengukur aktivitas proses seperti waktu respons insiden.
+C: Keuangan bukan salah satu dari tiga jenis metrik ITIL.
+D: Strategis bukan jenis metrik ITIL.
+T: CPU, storage, bandwidth, uptime = metrik TEKNOLOGI (komponen).
+
+IE-082
+B: Metrik teknologi mengukur komponen, bukan end-to-end.
+C: Metrik proses mengukur satu proses tertentu.
+D: "Komponen" adalah sasaran metrik teknologi, bukan nama jenis metrik.
+E: Kapasitas adalah proses ITIL, bukan jenis metrik.
+T: End-to-end + paling penting bagi manajemen = metrik LAYANAN.
+
+IE-083
+A: PBRM (Plan–Build–Run–Monitor) adalah area manajemen, bukan tata kelola.
+B: APO (Align, Plan, Organise) adalah domain manajemen.
+C: DSS (Deliver, Service, Support) adalah domain manajemen.
+E: MEA (Monitor, Evaluate, Assess) adalah domain manajemen.
+T: Tata kelola (dewan/pimpinan) = EDM. Manajemen = APO, BAI, DSS, MEA (PBRM).
+
+IE-084
+A: Level 1 hanya berarti proses mencapai tujuannya.
+C: Level 2 berarti proses direncanakan dan dikelola, belum dibakukan organisasi.
+D: Level 4 mensyaratkan pengukuran kuantitatif, yang belum ada.
+E: Level 5 mensyaratkan inovasi dan optimasi berkelanjutan.
+T: Definition + Deployment = level 3. Measurement + Control = level 4.
+
+IE-085
+A: Metrik instansi lain tidak "pasti tidak valid"; masalahnya tidak dipetakan ke tujuan sendiri.
+B: Metrik tidak harus disusun auditor eksternal.
+D: Metrik ITIL boleh dipakai sektor publik.
+E: Metrik diperlukan seluruh unit, termasuk TI.
+T: Pakai metrik umum (ITIL/COBIT) → petakan ke TUJUAN SENDIRI. Jangan menyalin.
+
+IE-086
+A: Communications menyangkut saling pengertian bisnis–TI.
+B: Partnership menyangkut sponsor dan berbagi risiko.
+C: Skills menyangkut SDM.
+D: Scope & Architecture menyangkut dampak investasi pada proses bisnis.
+T: Steering committee + prioritas proyek + anggaran = GOVERNANCE.
+
+IE-087
+B: Nilai tertinggi justru gapnya terkecil (sudah melampaui target).
+C: Governance (2,6) gapnya 0,4, lebih kecil dari Scope & Architecture.
+D: Tidak ada aturan bahwa SDM selalu didahulukan; prioritas berbasis gap.
+E: Partnership (2,9) gapnya hanya 0,1.
+T: Prioritas = gap terbesar (target − realisasi). Hitung tiap kriteria dulu.
+
+IE-088
+A: Level 1 hanya berarti proses dijalankan.
+C: Level 2 belum berupa proses standar organisasi.
+D: Level 4 butuh pengukuran kuantitatif, yang belum ada.
+E: Level 5 butuh optimasi berkelanjutan.
+T: "Dibakukan sebagai standar + diterapkan di seluruh unit" = level 3 Established.
+
+IE-089
+A: Strategi bisnis menetapkan arah organisasi, bukan kebutuhan aplikasi.
+B: Strategi TI menjawab bagaimana teknologi menyediakannya (supply).
+D: Strategi jaringan adalah bagian strategi TI (supply side).
+E: Pengadaan perangkat adalah turunan strategi TI.
+T: "Aplikasi apa yang DIBUTUHKAN" (demand) = strategi SI.
+
+IE-090
+A: Arsitektur aplikasi EA justru tidak merujuk teknologi spesifik.
+B: Domain layanan tidak berisi rincian teknis aplikasi.
+C: Pilihan DBMS adalah teknologi, bukan domain data.
+E: Domain aplikasi tetap diperlukan dan berbeda dari domain teknologi.
+T: Versi DBMS, bahasa, dan UI → bukan untuk EA aplikasi; tempat teknologi di domain teknologi.
+
+IE-091
+A: Proses Bisnis adalah domain Arsitektur SPBE.
+B: Data dan Informasi adalah domain Arsitektur SPBE.
+D: Keamanan SPBE adalah domain Arsitektur SPBE.
+E: Layanan SPBE adalah domain Arsitektur SPBE.
+T: Domain Arsitektur SPBE: Proses Bisnis, Data & Informasi, Infrastruktur, Aplikasi, Keamanan, Layanan. SDM masuk Manajemen SPBE.
+
+IE-092
+A: Kewenangan instansi dibatasi kewajiban memakai aplikasi umum yang tersedia.
+B: Aplikasi khusus hanya untuk kebutuhan khas yang tidak dibutuhkan instansi lain.
+C: Menunda keputusan tidak sesuai kewajiban yang sudah jelas.
+E: Menyewa aplikasi sejenis tetap menduplikasi aplikasi umum.
+T: Perpres 95/2018: aplikasi umum tersedia → WAJIB dipakai, dilarang membangun sejenis.
+
+IE-093
+A: Persiapan dilakukan di awal.
+B: As-is adalah pemotretan kondisi kini.
+C: Target sudah ditetapkan sebelum gap.
+D: Analisis kesenjangan sudah selesai (daftar gap sudah ada).
+T: Work package dari solution architecture + waktu, biaya, indikator = ROADMAP.
+
+IE-094
+A: Strategic alignment menyelaraskan rencana bisnis dan TI.
+C: Risk management mengelola risiko TI.
+D: Resource management mengoptimalkan sumber daya (SDM, infrastruktur).
+E: Performance measurement memantau pelaksanaan strategi dan kinerja.
+T: "Manfaat yang dijanjikan + bukti nilai TI" = VALUE DELIVERY.
+
+IE-095
+B: Metrik teknologi mengukur komponen (CPU, uptime).
+C: Metrik proses mengukur satu proses, misalnya waktu respons.
+D: Infrastruktur bukan nama jenis metrik ITIL.
+E: Kapasitas bukan jenis metrik ITIL.
+T: Kepuasan pengguna + biaya per transaksi/tiket = metrik LAYANAN.
+
+IE-096
+A: Proses kinerja mengukur proses dan output TI.
+C: Kinerja keuangan mengukur biaya.
+D: Kesehatan organisasi diwakili jumlah, beban, dan kapasitas SDM.
+E: Kepuasan pelanggan mengukur persepsi pengguna.
+T: Pelatihan petugas = PROSES PEMBELAJARAN.
+
+IE-097
+B: KPI yang teruji di tempat lain tetap belum tentu sesuai tujuan instansi sendiri.
+C: Menurunkan target tidak memperbaiki masalah ketidaksesuaian tujuan.
+D: KPI tidak harus disusun konsultan eksternal.
+E: ISO tidak menetapkan KPI TI yang baku untuk semua instansi.
+T: Setiap soal "menyalin KPI/metrik" → jawabannya "kurang tepat, turunkan dari tujuan sendiri".
+
+IE-098
+A: Perencanaan terjadi saat anggaran disusun.
+B: Pelaksanaan menjadikan anggaran pedoman kerja.
+C: Penganggaran ulang bukan salah satu dari tiga fungsi anggaran.
+E: Akuntansi biaya bukan fungsi anggaran yang disebut modul.
+T: Bandingkan realisasi vs rencana lalu koreksi = PENGAWASAN.
+
+IE-099
+A: Business case menimbang manfaat-biaya investasi, bukan uraian 5W1H pelaksanaan.
+B: SLA adalah kesepakatan tingkat layanan.
+C: Renstra TI adalah rencana strategis lima tahunan.
+D: RKT berisi rencana kerja tahunan unit, bukan satu rencana pengadaan.
+T: Apa–mengapa–siapa–kapan–di mana–bagaimana–berapa = KAK (Kerangka Acuan Kerja).
+
+IE-100
+A: PBRM adalah area manajemen (eksekusi), bukan pimpinan yang menetapkan arah.
+B: Operasional ITIL menjalankan layanan sehari-hari.
+D: Domain teknologi EA tidak berkaitan dengan siklus keputusan pimpinan.
+E: Service desk adalah fungsi operasional.
+T: Pimpinan menilai, mengarahkan, memantau = Evaluate–Direct–Monitor (EDM).
+
+IE-101
+A: Design merancang output, kuesioner, dan metodologi, belum membangun.
+B: Collect adalah pengumpulan data di lapangan.
+D: Process mengolah data hasil pengumpulan.
+E: Evaluate mengevaluasi seluruh siklus.
+T: GSBPM: Specify Needs → Design → BUILD → Collect → Process → Analyse → Disseminate → Evaluate. Membangun dan menguji instrumen = Build.
+
+IE-102
+B: EA justru salah satu komponen yang membutuhkan acuan prinsip.
+C: Manajemen layanan TI juga pengguna prinsip, bukan penyedianya.
+D: Organisasi TI juga pengguna prinsip.
+E: Rencana belanja adalah keluaran gap analysis.
+T: Sumber prinsip, kebijakan, dan standar bersama = TATA KELOLA TI.

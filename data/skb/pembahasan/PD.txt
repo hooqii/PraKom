@@ -1,0 +1,713 @@
+PD-001
+A: Jumlah data tidak otomatis menambah nilai; data tak terkelola justru menjadi beban.
+C: Penghapusan berkala hanya satu aktivitas pemeliharaan, bukan ide inti.
+D: Enkripsi adalah kontrol keamanan, bukan ide inti manajemen data.
+E: Perangkat keras cepat adalah teknologi, bukan filosofi pengelolaan.
+T: Manajemen data = data sebagai ASET untuk keputusan.
+
+PD-002
+A: Administrasi database menjaga ketersediaan data, bukan menggabungkan sumber.
+B: Manajemen kualitas menjaga mutu (lengkap, konsisten, akurat).
+C: Pemodelan data menciptakan entitas yang bermakna.
+E: Tata kelola menjamin penggunaan data yang konsisten.
+T: ETL dan "satu tampilan" dari banyak aplikasi = integrasi & interoperabilitas.
+
+PD-003
+B: Menarik wawasan adalah analisis data dan BI.
+C: Entitas bermakna adalah pemodelan data.
+D: Menyelaraskan teknologi dengan bisnis adalah arsitektur data.
+E: Penggunaan konsisten adalah tata kelola data.
+T: DBA = menjaga KETERSEDIAAN data.
+
+PD-004
+A: Pernyataan lingkup memuat sasaran periode tertentu (±3 tahun) dan aktornya.
+B: Peta jalan memuat program, proyek, dan capaian.
+D: Katalog layanan data bukan hasil perencanaan strategis.
+E: Kebijakan keamanan adalah dokumen tersendiri.
+T: Visi + kasus bisnis + prinsip + ukuran + risiko + model operasi = KERANGKA KERJA manajemen data.
+
+PD-005
+A: Isinya tertukar: kebijakan itu umum, standar itu rinci.
+B: Ketiganya berbeda tingkat rincian dan fungsi.
+C: Urutannya terbalik: kebijakan menjadi dasar, bukan prosedur.
+D: Kebijakan selalu diperlukan, bukan hanya saat pelanggaran.
+T: Kebijakan = APA boleh/tidak. Standar = BAGAIMANA rinci. Prosedur = LANGKAH + input/output.
+
+PD-006
+A: Ishikawa menganalisis akar masalah.
+C: Matriks risiko 5×5 menilai besaran risiko.
+D: ERD memodelkan entitas data.
+E: SWOT menganalisis posisi strategis.
+T: Responsible–Accountable–Consulted–Informed = bagan RACI.
+
+PD-007
+A: Menambah storage tidak membuat file lebih mudah dicari.
+B: Konversi ke teks merusak data asli dan tidak praktis.
+C: Purging menghapus data, bukan solusi pencarian.
+E: Enkripsi melindungi, bukan memudahkan pencarian.
+T: Sulit mencari file multimedia → METADATA (pembuat, tanggal, lokasi, kata kunci) dengan standar.
+
+PD-008
+A: Enhance berada sebelum Dispose of.
+B: Use berada di tengah siklus.
+C: Store/Maintain berada sebelum Use.
+D: Monitor bukan fase siklus hidup data DAMA.
+T: Plan → Design & Enable → Create/Obtain → Store/Maintain → Use → Enhance → DISPOSE OF.
+
+PD-009
+B: Purging adalah pemeliharaan database.
+C: Prosedur pengujian validasi adalah aktivitas validasi kebutuhan, bukan analisis.
+D: Klasifikasi aset adalah aktivitas keamanan data.
+E: Pengumpulan informasi dilakukan setelah sumber dan kegiatan diusulkan.
+T: Identifikasi → cek ketersediaan → INVENTARISASI sumber → usulkan kegiatan.
+
+PD-010
+A: Validasi tidak dilakukan sebelum prosedurnya disusun.
+B: Evaluasi tidak bisa mendahului penyusunan prosedur.
+D: Evaluasi prosedur dilakukan sebelum validasi.
+E: Itu urutan analisis kebutuhan informasi, bukan validasi.
+T: Susun prosedur → evaluasi prosedur → baru validasi.
+
+PD-011
+A: Publik boleh diakses siapa saja; gaji dan password jelas tidak.
+B: Terbatas untuk informasi yang lebih ringan dari kasus ini.
+D: Penggunaan internal terlalu longgar untuk password dan gaji.
+E: Terbuka setara publik.
+T: Contoh RAHASIA: IP address, password, anggaran, gaji, kinerja, kesehatan (pihak ketiga wajib NDA).
+
+PD-012
+B: Arsitektur data mencakup juga integrasi, perpindahan, dan distribusi.
+C: Tidak wajib memuat semua data di luar organisasi.
+D: Arsitektur data harus melihat arsitektur bisnis.
+E: Arsitektur data bukan rancangan fisik database.
+T: EA = 4 arsitektur: bisnis, DATA, aplikasi, teknologi.
+
+PD-013
+A: Integrasi justru menggabungkan data berbeda tipe.
+B: Integrasi dapat mencakup data eksternal.
+C: Transformasi format justru inti ETL.
+E: Asesmen kualitas sumber dilakukan saat identifikasi sumber.
+T: Integrasi = internal + eksternal; format beragam → ETL ke format standar.
+
+PD-014
+A: Requirement gathering menggali kebutuhan dan aturan pakai.
+B: Business rule dirancang setelah profiling.
+C: Identifikasi keterkaitan sumber adalah langkah lain.
+D: Desain solusi dan orkestrasi dilakukan belakangan.
+T: Null, blank, default, invalid, pola, kardinalitas = DATA PROFILING.
+
+PD-015
+B: Arsitektur bisnis berisi proses bisnis.
+C: Model conceptual adalah model data tingkat tinggi.
+D: Arsitektur integrasi mengatur aliran antarsumber.
+E: Kebijakan data berisi aturan apa yang boleh dilakukan.
+T: Lingkungan deployment (HA, server, concurrent user, sizing) = arsitektur TEKNOLOGI data.
+
+PD-016
+A: Katalog layanan berisi daftar layanan, bukan solusi masalah.
+B: SLA berisi target layanan.
+D: Data warehouse menyimpan data analitik.
+E: Log transaksi untuk recovery.
+T: Solusi berulang agar tidak "menemukan ulang roda" → KNOWLEDGE MANAGEMENT.
+
+PD-017
+A: Menyusun kebijakan bukan supervisi.
+B: Menyebarluaskan pengetahuan adalah sosialisasi.
+C: Menilai kinerja satu periode adalah evaluasi.
+E: Memulihkan database adalah recovery.
+T: Supervisi = cek KESESUAIAN SOP dengan pelaksanaan petugas.
+
+PD-018
+A: Who berisi orang atau organisasi.
+B: What berisi produk atau layanan.
+D: How berisi dokumen kejadian (kontrak, invoice).
+E: Measure berisi ukuran agregat.
+T: Kejadian/transaksi (Order, Return, Complaint) = WHY.
+
+PD-019
+A: Conceptual tidak memuat atribut rinci dan normalisasi.
+C: Physical disesuaikan dengan DBMS tertentu.
+D: Dimensional adalah model fakta–dimensi untuk analitik.
+E: Ontologi adalah representasi pengetahuan, bukan level model data.
+T: + atribut + normalisasi, belum ke DBMS = LOGICAL.
+
+PD-020
+A: Dimension table berisi objek bisnis bertipe teks (negara, komoditas).
+B: Lookup table hanya tabel referensi kode.
+D: Junction table menghubungkan relasi banyak-ke-banyak.
+E: Metadata table menyimpan deskripsi data.
+T: Angka hasil pengukuran (nilai, volume) = FACT table.
+
+PD-021
+A: Association mencari item yang muncul bersamaan.
+B: Cluster mengelompokkan objek mirip.
+C: Trend menganalisis perubahan dari waktu ke waktu.
+D: Characterization merangkum karakteristik kelas.
+T: Menyimpang dari pola umum / pemalsuan = OUTLIER analysis.
+
+PD-022
+A: Decision Tree, Naive Bayes, dan k-NN adalah klasifikasi.
+B: FP-Growth dan Apriori adalah asosiasi.
+D: Regresi, NN, dan SVM untuk estimasi/prediksi.
+E: Logistic, LDA, dan k-NN adalah klasifikasi.
+T: Clustering = K-Means, Fuzzy C-Means, K-Medoids (semua "Means/Medoids").
+
+PD-023
+B: Operational untuk data real time dan tindakan segera.
+C: Tactical untuk analisis mendalam data historis.
+D: Technical dashboard bukan jenis yang disebut modul.
+E: Monitoring real time adalah operational.
+T: Pimpinan + sasaran strategis per periode = STRATEGIC.
+
+PD-024
+B: Biaya, merek, dan vendor bukan aspek evaluasi pemanfaatan.
+C: VMTS adalah unsur strategi.
+D: Itu aspek keamanan informasi.
+E: Itu kriteria evaluasi model data mining.
+T: Evaluasi teknologi data = FUNGSI, PERFORMA, KEAMANAN, AVAILABILITY.
+
+PD-025
+A: Tidak ada data yang bocor.
+C: Tidak ada data yang berubah.
+D: Authenticity bukan bagian CIA triad.
+E: Non-repudiation bukan bagian CIA triad.
+T: Tidak bisa diakses = AVAILABILITY.
+
+PD-026
+A: Kalimatnya mudah dimengerti.
+B: Masalahnya bukan pada keterterapan.
+C: Bertahap menyangkut peninjauan berkala.
+E: Tegas berbeda dengan kejam; pernyataan itu justru melanggar kebijaksanaan.
+T: Sanksi kaku tanpa peringatan melanggar kriteria DIPLOMATIS & BIJAKSANA.
+
+PD-027
+A: Kebijakan memuat persyaratan high-level.
+B: Prosedur berisi langkah demi langkah.
+D: Standar bersifat wajib, bukan pedoman sukarela.
+E: Metadata adalah deskripsi data.
+T: Kriteria teknis wajib yang rinci (panjang password, komposisi) = STANDAR.
+
+PD-028
+A: Hak akses resmi tidak membuat perilaku anomali boleh diabaikan.
+B: Menghapus data adalah reaksi berlebihan dan merusak.
+C: Menaikkan kuota justru memperbesar risiko.
+E: Menunggu audit tahunan terlalu lambat.
+T: Lonjakan dari pola normal → ANOMALI → eskalasi segera (peringatkan pengguna, beri tahu penanggung jawab).
+
+PD-029
+A: Duplikasi berarti data yang sama disimpan berulang.
+B: Format tidak kompatibel menyangkut format berkas yang berbeda.
+C: Keamanan rentan menyangkut kontrol akses.
+D: Terisolasi berarti data sulit diakses lintas aplikasi.
+T: Struktur file berubah → aplikasi lain ikut berubah = DEPENDENSI data.
+
+PD-030
+A: ERD dibuat di conceptual design.
+C: Normalisasi dan validasi transaksi dilakukan di logical design.
+D: Kebutuhan pengguna digali sebelum desain.
+E: Strategi manajemen data di luar desain database.
+T: Conceptual (ERD) → Logical (normalisasi) → PHYSICAL (tabel, file, indeks untuk DBMS).
+
+PD-031
+A: Terbalik.
+B: DCL mengatur hak akses, TCL mengatur transaksi.
+D: Perintah CRUD baris bukan DCL.
+E: Membuat tabel bukan TCL.
+T: DDL = struktur (CREATE, ALTER, DROP). DML = isi (INSERT, SELECT, UPDATE, DELETE).
+
+PD-032
+A: Terbalik: ontologi yang dapat menyimpulkan relasi baru.
+C: Ontologi kaya relasi, bukan daftar datar.
+D: Keduanya memakai controlled vocabulary.
+E: Pembagian berdasarkan jenis data tidak benar.
+T: Taksonomi = dunia TERTUTUP. Ontologi = dapat MENYIMPULKAN.
+
+PD-033
+A: Purging menghapus total dan tidak bisa dikembalikan.
+B: CDC mendeteksi perubahan data untuk replikasi.
+D: Replikasi menyalin untuk ketersediaan.
+E: Retensi menetapkan lama simpan.
+T: Dipindah ke media sekunder dan BISA dikembalikan = PENGARSIPAN.
+
+PD-034
+B: Undo diperlukan pada immediate update, bukan deferred.
+C: Shadow paging adalah teknik recovery lain.
+D: Backup penuh tidak diperlukan untuk transaksi yang belum commit.
+E: Log tidak dihapus.
+T: Deferred = belum ditulis sebelum commit → tidak perlu UNDO (paling banyak REDO).
+
+PD-035
+A: Terbalik: mirroring (mahal) seharusnya untuk transaksi tinggi.
+B: Tanpa replikasi melemahkan ketersediaan.
+C: Anggaran hanya cukup untuk satu teknik mahal.
+D: Purging sistem B merusak data dan tidak relevan.
+T: Mirroring (mahal, real time) → sistem SIBUK. Log shipping (murah, berkala) → sistem jarang diakses.
+
+PD-036
+A: Menambah server justru memperbanyak salinan.
+B: Menambah aplikasi tidak mengatasi duplikasi.
+C: Menghapus data lama tidak menyelesaikan duplikasi.
+D: Alih daya tidak menghilangkan salinan ganda.
+T: Tiga salinan data sama → manfaat MENGHINDARI DUPLIKASI dan menghemat biaya.
+
+PD-037
+A: Strategi data lebih luas dari pengadaan perangkat.
+B: Preferensi pribadi bukan acuan strategi.
+D: Standar vendor bukan acuan keselarasan.
+E: Jadwal backup adalah prosedur operasional.
+T: Strategi data harus selaras dengan strategi TI dan strategi BISNIS.
+
+PD-038
+B: Arsitek data merancang arsitektur, bukan memantau kualitas isian.
+C: DBA menjaga ketersediaan database.
+D: Pengembang ETL membangun integrasi.
+E: Analis BI menarik wawasan.
+T: Lengkap, konsisten, akurat + aturan pemeriksaan = MANAJEMEN KUALITAS data.
+
+PD-039
+A: Menghapus data yang jarang dipakai bukan langkah yang disebut.
+C: Alih daya bukan langkah pengelolaan data.
+D: Membeli DBMS baru bukan langkah inti.
+E: Membuka semua data melanggar akses berbasis peran.
+T: Langkah terakhir: DOKUMENTASIKAN setiap kegiatan.
+
+PD-040
+A: Kerangka kerja memuat visi, prinsip, dan model operasi.
+B: Peta jalan memuat program dan proyek.
+C: Katalog layanan bukan hasil perencanaan strategis.
+E: Kebijakan data adalah dokumen tata kelola.
+T: Sasaran periode tertentu (±3 tahun) + aktor = PERNYATAAN LINGKUP.
+
+PD-041
+A: Kebijakan bersifat umum, bukan format kolom.
+C: Prosedur berisi langkah kerja.
+D: Selera risiko adalah konsep manajemen risiko.
+E: SLA adalah kesepakatan layanan.
+T: Penamaan dan format rinci = STANDAR data.
+
+PD-042
+B: Keamanan tetap dibutuhkan.
+C: Standar mendukung kebijakan, tidak menggantikannya.
+D: Pengadaan server tidak terkait standar data.
+E: Metadata justru dimanfaatkan ulang.
+T: Standar data → elemen dan metadata DIPAKAI ULANG → redundansi turun.
+
+PD-043
+A: Profiling memeriksa isi data.
+B: Purging menghapus data.
+C: Otorisasi perubahan adalah manajemen perubahan.
+D: Validasi transaksi adalah desain logical.
+T: Pakai apa adanya atau disesuaikan = analisis ADAPT/ADOPT.
+
+PD-044
+A: Membangun ulang sistem lama mahal dan berisiko.
+B: Menghapus data merusak.
+C: Input manual tidak efisien dan rawan galat.
+E: Membiarkan terpisah mempertahankan silo.
+T: Sistem baru ikut standar sistem lama, atau METADATA sebagai jembatan.
+
+PD-045
+A: Manajemen konten menyangkut dokumen dan konten.
+B: Inventarisasi mendata aset data.
+D: Manajemen catatan menyangkut siklus rekam data.
+E: Kualitas menyangkut mutu data.
+T: Identitas responden (nama, alamat, telepon) = faktor KEAMANAN.
+
+PD-046
+A: Store/Maintain berada sebelum Use.
+B: Dispose of adalah fase terakhir, setelah Enhance.
+C: Create/Obtain berada di awal.
+E: Design & Enable berada di awal.
+T: ... Use → ENHANCE → Dispose of.
+
+PD-047
+A: Menghapus data bukan aktivitas analisis kebutuhan.
+B: Dashboard di luar analisis kebutuhan.
+C: SLA di luar analisis kebutuhan.
+D: Purging di luar analisis kebutuhan.
+T: Aktivitas keempat = MENGUSULKAN kegiatan pemenuhan.
+
+PD-048
+A: Merek perangkat tidak relevan.
+B: Preferensi vendor tidak relevan.
+D: Jumlah pegawai TI tidak relevan.
+E: Warna antarmuka tidak relevan.
+T: Metode pengumpulan disesuaikan dengan SKALA kebutuhan.
+
+PD-049
+A: Publik terlalu terbuka.
+C: Terbatas terlalu longgar untuk password admin.
+D: Terbuka setara publik.
+E: Internal umum terlalu longgar.
+T: IP + password = RAHASIA.
+
+PD-050
+B: Kebocoran data publik tidak berdampak hukum.
+C: Terbatas berdampak lebih kecil.
+D: "Rahasia terbatas" bukan kelas di contoh modul.
+E: Terbuka setara publik.
+T: Dampak hukum + kehilangan kepercayaan publik = SANGAT RAHASIA.
+
+PD-051
+A: Menghapus data publik tidak disebut.
+C: Business case adalah dokumen keuangan layanan.
+D: Dashboard bukan tindak lanjut klasifikasi.
+E: Selera risiko adalah manajemen risiko.
+T: Setelah klasifikasi → PEMETAAN data pada infrastruktur jaringan.
+
+PD-052
+A: Arsitektur data tidak harus disusun vendor.
+B: Arsitektur bisnis justru menjadi dasar.
+C: Dokumentasi tetap diperlukan.
+D: Proses bisnis adalah bagian EA.
+T: Arsitektur data menjembatani bisnis dan teknologi, jadi mulai dari ARSITEKTUR BISNIS.
+
+PD-053
+A: Purging menghapus data.
+B: Shadow paging adalah teknik recovery.
+D: Data mart lokal adalah subset, bukan konsolidasi integrasi.
+E: Log shipping adalah teknik replikasi.
+T: Konsolidasi fisik/virtual untuk BI = DATA HUBS.
+
+PD-054
+B: Profiling memeriksa kualitas dan struktur, belum menetapkan aturan gabung.
+C: Requirement gathering menggali kebutuhan.
+D: Asesmen kualitas menilai sumber.
+E: Orkestrasi mengatur aliran dan jadwal.
+T: Kunci penanda record sama + aturan memilih nilai = BUSINESS RULE matching & merging.
+
+PD-055
+A: Retensi menyangkut lama simpan.
+B: Taksonomi adalah klasifikasi konten.
+C: Klasifikasi aset adalah keamanan.
+E: Selera risiko adalah manajemen risiko.
+T: Baca >> tulis = faktor READ/WRITE RATIO.
+
+PD-056
+B: Teknologi baru tidak selalu diperlukan.
+C: Menghentikan layanan merugikan.
+D: Spreadsheet adalah kemunduran.
+E: Keputusan tetap milik instansi.
+T: Masih mampu bila dioptimalkan → OPTIMALKAN yang ada.
+
+PD-057
+A: Password tidak relevan.
+B: Kontrak adalah hasil pengadaan.
+D: Laporan insiden adalah operasional.
+E: Klasifikasi aset adalah keamanan.
+T: Rencana layanan pengelolaan data = STUDI KELAYAKAN (waktu, tenaga, biaya).
+
+PD-058
+A: Brosur vendor bukan sumber masalah.
+B: Media sosial pesaing tidak relevan.
+C: Laporan keuangan swasta tidak relevan.
+E: Daftar harga bukan sumber masalah.
+T: Sumber masalah = PENGADUAN pengguna, BEST PRACTICE, EXPERT JUDGEMENT.
+
+PD-059
+A: Itu dokumen pengadaan.
+C: Itu struktur karya ilmiah.
+D: Itu alur manajemen perubahan.
+E: Itu alur insiden.
+T: Dokumen evaluasi = pendahuluan → pembahasan → penutup (rekomendasi).
+
+PD-060
+A: Who berisi orang atau organisasi.
+B: What berisi produk atau layanan.
+C: Why berisi kejadian/transaksi itu sendiri.
+D: Measure berisi ukuran numerik.
+T: DOKUMEN kejadian (Contract, Invoice, PO) = HOW.
+
+PD-061
+A: Who berisi orang atau organisasi.
+B: When berisi waktu.
+D: Where berisi lokasi.
+E: What berisi produk atau layanan.
+T: Angka agregat (count, sales, balance) = MEASURE.
+
+PD-062
+A: Atribut adalah karakteristik entitas.
+B: Kardinalitas adalah jumlah relasi (1:1, 1:N), bukan kolom penghubung.
+C: Domain adalah himpunan nilai yang sah.
+D: Taksonomi adalah klasifikasi.
+T: Kolom yang merujuk tabel lain = FOREIGN KEY.
+
+PD-063
+A: Conceptual tidak menyentuh performa.
+C: Logical justru menerapkan normalisasi.
+D: Enterprise bukan level yang dimaksud.
+E: Taksonomi bukan level model.
+T: Denormalisasi demi kecepatan = PHYSICAL.
+
+PD-064
+B: Logical sudah memuat atribut dan normalisasi.
+C: Physical bergantung DBMS.
+D: Dimensional adalah model analitik.
+E: Fact-based bukan level yang dimaksud.
+T: Tingkat tinggi dan teknologi-netral = CONCEPTUAL.
+
+PD-065
+A: K-Means mengelompokkan objek, bukan item yang dibeli bersama.
+B: Regresi memprediksi nilai numerik.
+C: Naive Bayes mengklasifikasikan.
+E: Outlier mencari data menyimpang.
+T: "Sering dibeli bersamaan" = ASSOCIATION (Apriori, FP-Growth).
+
+PD-066
+A: K-Means untuk clustering tanpa label.
+C: Fuzzy C-Means untuk clustering.
+D: FP-Growth untuk asosiasi.
+E: K-Medoids untuk clustering.
+T: Prediksi kelas berlabel (miskin/tidak) = KLASIFIKASI (decision tree, NB, k-NN).
+
+PD-067
+A: Akurasi adalah ketepatan prediksi pada data uji.
+B: Kegunaan menilai manfaat bagi pengguna.
+D: Kompleksitas bukan kriteria modul.
+E: Kecepatan bukan kriteria modul.
+T: Pola SAMA pada dataset BERBEDA = KEHANDALAN.
+
+PD-068
+A: Warna adalah detail visualisasi.
+B: Penamaan sepele.
+C: Filter bagian visualisasi.
+E: Logo sepele.
+T: Tahap BI terlama = DATA PREPARATION.
+
+PD-069
+A: Strategic untuk sasaran per periode.
+B: Tactical untuk analisis historis.
+C: Analytical historis bukan real time.
+D: Executive tahunan tidak real time.
+T: Real time + tindak segera = OPERATIONAL.
+
+PD-070
+B: Operational untuk real time.
+C: Strategic untuk progres sasaran pimpinan.
+D: Real time tidak cocok untuk data lima tahun.
+E: Event dashboard bukan jenis di modul.
+T: Analisis mendalam data historis/pola = TACTICAL.
+
+PD-071
+A: ETL untuk integrasi data, bukan login.
+B: Data warehouse untuk analitik.
+C: BI tool untuk analisis.
+E: Shadow paging adalah teknik recovery.
+T: Login memakai akun jaringan kantor = LDAP/ACTIVE DIRECTORY.
+
+PD-072
+A: Brosur vendor bukan sumber masalah.
+B: Forum dan berita tidak disebut modul.
+D: Bukan hanya audit eksternal.
+E: Bukan hanya laporan keuangan.
+T: Keluhan pengguna, TOP management, AUDIT, INDIKATOR kinerja.
+
+PD-073
+A: Confidentiality dilanggar bila data dibaca pihak tak berhak.
+B: Data tetap tersedia.
+C: Non-repudiation menyangkut penyangkalan transaksi.
+D: Skalabilitas bukan aspek keamanan.
+T: Data DIUBAH tanpa wewenang = INTEGRITY.
+
+PD-074
+B: ITIL untuk manajemen layanan.
+C: TOGAF untuk EA.
+D: COBIT untuk tata kelola.
+E: ISO 9001 untuk manajemen mutu.
+T: Sistem elektronik andal & aman (UU ITE) → SNI ISO/IEC 27001.
+
+PD-075
+A: 27001 adalah persyaratan ISMS.
+C: 27002 adalah code of practice kontrol.
+D: 20000 adalah manajemen layanan TI.
+E: 15504 adalah kapabilitas proses.
+T: 27001 persyaratan, 27002 kontrol, 27005 RISIKO.
+
+PD-076
+A: Bertahap menyangkut peninjauan.
+C: Tegas menyangkut kejelasan sanksi.
+D: Mudah dimengerti menyangkut bahasa.
+E: Dapat diterapkan menyangkut kepraktisan.
+T: Hanya larangan tanpa arahan → belum PROAKTIF.
+
+PD-077
+A: DAC: pemilik data menentukan akses, bukan jabatan.
+B: SSO adalah satu login untuk banyak sistem.
+C: Shadow access bukan istilah kontrol akses.
+E: Purging akses bukan istilah kontrol akses.
+T: Hak berdasarkan JABATAN/peran = RBAC.
+
+PD-078
+B: Otentikasi dan otorisasi memverifikasi identitas dan hak.
+C: Perlindungan data adalah enkripsi dan backup.
+D: Audit mencatat aktivitas.
+E: Klasifikasi aset bukan domain repositori.
+T: VPN / segmentasi = ISOLASI JARINGAN.
+
+PD-079
+A: Isolasi jaringan menyangkut VPN dan segmentasi.
+B: Audit mencatat aktivitas.
+D: Otentikasi memverifikasi identitas.
+E: Klasifikasi aset bukan domain repositori.
+T: Enkripsi at rest/in transit + backup + penghapusan aman = PERLINDUNGAN DATA.
+
+PD-080
+A: 1 hari bukan batas di contoh modul.
+B: 14 hari terlalu lama.
+C: 30 hari terlalu lama (review hak akses tiap 1 bulan).
+D: 90 hari terlalu lama.
+T: Mutasi → nonaktif ≤ 7 HARI; review akses tiap 1 BULAN.
+
+PD-081
+A: Status pegawai tetap tidak cukup.
+B: Atasan langsung tidak cukup; dibutuhkan minimal Eselon 2 dan pengalaman ≥ 3 tahun.
+D: Akses sementara tetap melanggar syarat kompetensi.
+E: Root tidak hanya untuk vendor.
+T: Root/admin: kompeten + pengalaman TI ≥ 3 tahun + persetujuan ≥ Eselon 2 (least privilege).
+
+PD-082
+A: Data terisolasi adalah kelemahan file-based.
+B: Duplikasi adalah kelemahan file-based.
+C: Dependensi data adalah kelemahan file-based.
+E: Format tidak kompatibel adalah kelemahan file-based.
+T: Akses bersama TERKONTROL adalah keunggulan DBMS, bukan kelemahan file-based.
+
+PD-083
+B: Jumlah objek bukan ukuran efisiensi.
+C: Itu aspek tampilan.
+D: Jumlah orang bukan ukuran efisiensi.
+E: Itu ukuran kontinuitas dan keandalan.
+T: Efisiensi DB = THROUGHPUT, WAKTU RESPONS, DISK STORAGE.
+
+PD-084
+A: Flat hanya daftar tanpa hierarki.
+B: Hierarchical: satu anak hanya punya satu induk.
+C: Facet mengklasifikasikan dari beberapa sisi atribut.
+D: Network berupa relasi asosiatif bebas.
+T: Satu anak dengan DUA+ induk = POLYHIERARCHY.
+
+PD-085
+A: Purging menghapus data.
+C: Pengarsipan memindahkan data lama.
+D: Retensi menetapkan lama simpan.
+E: Replikasi penuh mengirim semua data, bukan hanya yang berubah.
+T: Hanya kirim yang BERUBAH = CDC.
+
+PD-086
+A: Requirement gathering menggali kebutuhan pengguna.
+B: Business rule disusun setelah profiling.
+C: Orkestrasi mengatur alur integrasi.
+D: Purging menghapus, bukan memeriksa.
+T: Format, null/default, pola, kardinalitas = DATA PROFILING.
+
+PD-087
+A: Purging tidak bisa dikembalikan.
+B: Replikasi menyalin untuk ketersediaan.
+D: CDC mendeteksi perubahan.
+E: Retensi menetapkan durasi simpan.
+T: Dipindah ke tape, bisa dikembalikan = PENGARSIPAN.
+
+PD-088
+B: Pada deferred update, perubahan belum tertulis sebelum commit.
+C: Undo tidak diperlukan.
+D: Shadow page adalah teknik lain.
+E: Backup penuh tidak diperlukan.
+T: Deferred + belum commit → TIDAK perlu undo.
+
+PD-089
+A: Mirroring mahal; tidak sesuai anggaran terbatas.
+C: Shadow paging adalah teknik recovery, bukan replikasi.
+D: Purging menghapus data.
+E: Clustering aktif-aktif paling mahal.
+T: Murah + toleran kehilangan beberapa menit = LOG SHIPPING.
+
+PD-090
+A: Akurasi adalah ketepatan pada satu data uji.
+B: Kegunaan adalah manfaat.
+C: Skalabilitas bukan kriteria modul.
+E: Interpretabilitas bukan kriteria modul.
+T: Stabil di data tahun berbeda = KEHANDALAN.
+
+PD-091
+A: Association mencari kemunculan bersama.
+C: Classification memberi label kelas.
+D: Trend menganalisis waktu.
+E: Characterization merangkum ciri.
+T: Nilai ekstrem / menyimpang = OUTLIER.
+
+PD-092
+B: Regresi memprediksi angka.
+C: Naive Bayes butuh label.
+D: Apriori untuk asosiasi.
+E: Decision tree butuh label.
+T: Tanpa label + kemiripan = CLUSTERING (K-Means).
+
+PD-093
+A: Conceptual tidak menyentuh indeks.
+B: Logical justru normalisasi.
+C: Business model bukan level model data.
+D: ERD adalah conceptual.
+T: Denormalisasi + indeks = PHYSICAL.
+
+PD-094
+A: Who berisi orang atau organisasi.
+B: What berisi produk atau layanan.
+C: Where berisi lokasi.
+E: How berisi dokumen kejadian.
+T: Kejadian keluhan (Complaint) = WHY.
+
+PD-095
+A: Publik terlalu terbuka.
+B: Terbatas terlalu longgar.
+D: Internal umum terlalu longgar.
+E: Terbuka bersyarat tidak sesuai.
+T: Gaji & kinerja = RAHASIA + NDA.
+
+PD-096
+A: Kebijakan berisi apa yang boleh/tidak.
+B: Prosedur berisi langkah.
+C: Strategi berisi arah.
+E: Pernyataan lingkup berisi sasaran periode.
+T: Aturan penamaan = STANDAR data.
+
+PD-097
+A: 1 hari bukan contoh modul.
+B: 3 hari bukan contoh modul.
+C: 14 hari terlalu lama.
+D: 30 hari terlalu lama.
+T: Mutasi → ≤ 7 hari.
+
+PD-098
+A: Pengarsipan memindahkan data, bukan menetapkan durasi.
+B: CDC mendeteksi perubahan.
+D: Replikasi menyalin.
+E: Resiliency adalah daya tahan sistem.
+T: Berapa LAMA disimpan lalu dihapus = RETENSI.
+
+PD-099
+A: Metadata menjelaskan data, bukan menyeragamkan kode.
+C: Data terbuka menyangkut akses publik.
+D: Lokasi penyimpanan tidak menyeragamkan kode.
+E: SDI tidak menetapkan satu walidata nasional untuk semua data.
+T: Kode wilayah seragam = KODE REFERENSI / data induk.
+
+PD-100
+B: Pembina data menetapkan standar (mis. BPS).
+C: Produsen data menghasilkan data.
+D: Forum Satu Data adalah wadah koordinasi.
+E: Pengguna data memanfaatkan data.
+T: Kumpulkan, periksa, kelola, sebarluaskan = WALIDATA.
+
+PD-101
+A: Tanpa nama pun kombinasi atribut dapat mengidentifikasi responden.
+C: Mengirim kunci bersama berkas meniadakan enkripsi dan tidak menyamarkan identitas.
+D: Menghapus satu kolom tidak cukup; tanggal lahir dan desa tetap mengidentifikasi.
+E: Format PDF tidak melindungi kerahasiaan.
+T: Quasi-identifier → GENERALISASI (umur dikelompokkan, wilayah dinaikkan).
+
+PD-102
+A: Shadow paging adalah teknik recovery tanpa log.
+B: Incremental backup adalah jenis cadangan.
+C: CDC untuk replikasi.
+D: Two-phase commit untuk transaksi terdistribusi.
+T: Titik sinkronisasi DB–log = CHECKPOINT.

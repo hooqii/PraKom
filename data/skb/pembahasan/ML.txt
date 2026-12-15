@@ -1,0 +1,713 @@
+ML-001
+A: Perspective berisi visi, misi, tujuan, dan sasaran layanan.
+C: Plans berisi rencana jangka panjang mencapai tujuan.
+D: Patterns berisi pola pemberian layanan dari waktu ke waktu.
+E: Portfolio bukan unsur 4P; ia adalah kumpulan layanan (pipeline, katalog, retired).
+T: 4P = Perspective (visi), Position (diferensiasi & target), Plans (rencana), Patterns (pola).
+
+ML-002
+A: Pipeline berisi layanan yang masih diusulkan atau dikembangkan (dashboard eksekutif).
+B: Retired berisi layanan yang sudah dihentikan.
+C: Katalog teknis hanya satu aspek katalog dan tidak membedakan status siap dijalankan.
+E: KEDB berisi known error dan workaround, bukan daftar layanan.
+T: Katalog = berjalan + DISETUJUI & SIAP jalan. Pipeline = usulan/dikembangkan. Retired = dihentikan.
+
+ML-003
+B: Pipeline bersifat internal (layanan belum siap).
+C: Retired services tidak ditampilkan ke pelanggan.
+D: Pipeline tidak terlihat oleh pelanggan.
+E: Hanya satu bagian yang terlihat oleh pelanggan.
+T: Pelanggan hanya melihat SERVICE CATALOGUE. Portfolio lengkap disimpan di SKMS.
+
+ML-004
+A: User profile mencatat pola kebutuhan kelompok pengguna, bukan taktik mengatur beban.
+B: Dokumen referensi (mis. kalender akademik) dipakai untuk memprediksi, bukan mengatur jadwal.
+C: Formulasi paket layanan menyusun paket untuk portfolio.
+D: Manajemen berbasis aktivitas memahami pola aktivitas bisnis (PBA), bukan memengaruhi permintaan.
+T: Taktik memengaruhi permintaan (jadwal berbeda, diskon di luar jam sibuk) = manajemen permintaan OPERASIONAL.
+
+ML-005
+A: User Profile adalah wadah yang berisi PBA, bukan istilah pola aktivitasnya.
+B: Business case adalah justifikasi biaya-manfaat layanan.
+D: SLR adalah kebutuhan tingkat layanan pelanggan.
+E: Known error adalah problem dengan akar masalah diketahui.
+T: Pola kapan dan apa yang diakses = PBA (Patterns of Business Activity), disimpan dalam User Profile.
+
+ML-006
+B: SLA dan OLA disusun setelah layanan dirancang.
+C: RFC dan change proposal adalah alat manajemen perubahan.
+D: KEDB dan workaround adalah alat problem management.
+E: CMIS dan AMIS adalah sistem informasi kapasitas dan ketersediaan.
+T: Usulan paket layanan = kebutuhan pengguna (PBA) + analisis keuangan.
+
+ML-007
+A: Server khusus satu layanan bukan biaya tidak langsung; pembelian aset bukan biaya operasional.
+B: Pembelian aset di muka adalah biaya modal, bukan operasional.
+C: Server hanya untuk e-mail, jadi biaya langsung.
+E: Charging adalah aktivitas penagihan, bukan kategori biaya.
+T: Khusus satu layanan = DIRECT. Aset jangka panjang dibayar di muka = CAPITAL.
+
+ML-008
+A: Budgeting wajib (perencanaan dana).
+C: Accounting wajib (mencatat penggunaan biaya).
+D: Keduanya wajib.
+E: Modul menyebut satu yang opsional.
+T: Budgeting dan Accounting wajib; CHARGING opsional (penyedia internal pemerintah sering tidak menagih).
+
+ML-009
+A: SLA memuat target layanan, bukan analisis keuntungan dan biaya.
+B: Modul menegaskan business case bukan proposal teknis.
+C: RFC adalah permintaan perubahan atas CI, bukan justifikasi finansial layanan baru.
+D: Katalog teknis memuat komponen pendukung layanan yang sudah ada.
+T: Struktur Introduction → Methods & assumptions → Business impacts → Recommendations = BUSINESS CASE.
+
+ML-010
+A: Analyse membutuhkan inventaris dan business case dari tahap Define.
+B: Approve tidak bisa mendahului Analyse.
+D: Charter adalah tahap terakhir (komunikasi dan alokasi sumber daya).
+E: Charter dilakukan setelah Approve.
+T: SPM = D-A-A-C: Define → Analyse → Approve → Charter.
+
+ML-011
+B: Demand management mengelola pola permintaan, bukan hubungan dengan pimpinan unit.
+C: Supplier management mengelola penyedia eksternal.
+D: SLM merundingkan target layanan (SLA), bukan memahami utility dan warranty secara strategis.
+E: Strategy management menyusun strategi layanan (analisis dan 4P).
+T: Account manager + utility & warranty + mewakili penyedia = BRM.
+
+ML-012
+A: Desain juga mencakup perubahan layanan yang sudah ada.
+B: Tidak semua perubahan; hanya yang signifikan bagi organisasi.
+C: Terbalik: perubahan yang TIDAK signifikan tidak melalui desain layanan.
+E: Menguji terhadap spesifikasi adalah tahap transisi (validasi dan pengujian).
+T: Desain layanan = layanan BARU + perubahan yang SIGNIFIKAN.
+
+ML-013
+A: Seluruh aspek layanan (lima aspek desain) wajib dipertimbangkan.
+B: Penilaian dan manajemen risiko adalah persyaratan utama desain.
+C: Peran yang jelas di setiap proses wajib dipertimbangkan.
+D: Metode pengukuran dan metrik termasuk lima aspek desain.
+T: Soal KECUALI: "audit TI atas laporan keuangan" adalah kegiatan pengawasan, bukan desain.
+
+ML-014
+A: Katalog bisnis terlihat oleh pengguna dan dikaitkan dengan proses bisnis.
+C: Pipeline berisi layanan yang belum berjalan.
+D: CMDB menyimpan data CI, bukan katalog layanan.
+E: SLR adalah kebutuhan tingkat layanan pelanggan.
+T: Komponen + konfigurasi + akses terbatas = katalog layanan TEKNIS.
+
+ML-015
+A: MTRS adalah ukuran ketersediaan dan pemulihan layanan.
+B: Ketersediaan server adalah KPI manajemen ketersediaan.
+D: Jumlah RFC terotorisasi adalah KPI manajemen perubahan.
+E: Insiden prioritas 1 adalah KPI manajemen insiden.
+T: KPI katalog = jumlah layanan dalam katalog + jumlah KETIDAKSESUAIAN katalog dengan kondisi nyata.
+
+ML-016
+B: Customer-based adalah satu SLA untuk satu kelompok pengguna yang mencakup semua layanannya.
+C: Multi-level tingkat corporate berisi ketentuan umum organisasi, bukan SLA satu layanan.
+D: OLA adalah kesepakatan internal antarunit penyedia, bukan dengan pengguna.
+E: Underpinning contract adalah kontrak dengan penyedia eksternal.
+T: SATU layanan untuk SEMUA pengguna = service-based. SATU kelompok untuk SEMUA layanannya = customer-based.
+
+ML-017
+A: Service-based berarti satu layanan untuk semua pengguna.
+B: Tingkat service dalam multi-level berisi ketentuan per layanan, bukan per pelanggan.
+D: OLA adalah kesepakatan internal penyedia.
+E: SLR adalah dokumen kebutuhan, bukan kesepakatan.
+T: Satu direktorat dengan semua layanannya dalam satu dokumen = customer-based SLA.
+
+ML-018
+A: SLR adalah kebutuhan pelanggan sebelum SLA disepakati.
+B: Underpinning contract dibuat dengan penyedia EKSTERNAL.
+C: Customer-based SLA dibuat dengan pelanggan, bukan antartim internal.
+E: Business case adalah justifikasi finansial.
+T: Kesepakatan dengan unit INTERNAL = OLA. Dengan penyedia EKSTERNAL = underpinning contract.
+
+ML-019
+A: Deskripsi layanan termasuk isi SLA.
+B: Glosarium termasuk isi SLA.
+C: Dukungan pengguna termasuk isi SLA.
+D: Lembar amandemen termasuk isi SLA.
+T: Kontrak penyedia milik manajemen penyedia (supplier management), bukan isi SLA.
+
+ML-020
+A: Manajemen ketersediaan menangani keandalan dan pemulihan, bukan perencanaan penambahan kapasitas.
+C: Tidak ada gangguan yang diselidiki akar masalahnya; ini perencanaan berdasarkan tren.
+D: Event management mendeteksi kejadian, bukan merencanakan pengadaan berdasarkan tren.
+E: Pengadaan disk hanya tindak lanjut; keputusan inti adalah kapan dan berapa kapasitas.
+T: Tren pemakaian → kapan & berapa biaya tambah kapasitas = manajemen kapasitas PROAKTIF.
+
+ML-021
+A: 96% berarti downtime 8 jam (2× yang terjadi).
+B: 97% berarti downtime 6 jam.
+D: 99% berarti downtime 2 jam.
+E: 99,5% berarti downtime 1 jam.
+T: Availability = (AST − downtime) ÷ AST × 100%. Cek cepat: 4/200 = 2% hilang → 98%.
+
+ML-022
+B: 40 jam adalah MTBSI (120/3), bukan MTBF yang mengurangi downtime.
+C: MTRS = 6/3 = 2 jam, bukan 3.
+D: 6 jam adalah total downtime, belum dibagi jumlah gangguan.
+E: 114 jam adalah total uptime, belum dibagi 3.
+T: MTRS = downtime/n. MTBF = (tersedia − downtime)/n. MTBSI = tersedia/n.
+
+ML-023
+A: Modul menegaskan manajemen ketersediaan TIDAK mencakup BCM.
+B: Manajemen ketersediaan berlangsung di setiap fase siklus layanan.
+C: Manajemen ketersediaan proaktif sekaligus reaktif.
+E: Tujuannya memenuhi target ketersediaan secara efektif biaya, bukan mengorbankan SLA.
+T: BCM didukung oleh IT Service Continuity Management, bukan manajemen ketersediaan.
+
+ML-024
+A: Continuous availability berarti tanpa downtime sama sekali.
+B: Maintainability adalah kecepatan memulihkan layanan setelah gagal.
+D: Serviceability adalah kemampuan penyedia eksternal memenuhi kontrak.
+E: Capacity planning adalah aktivitas manajemen kapasitas.
+T: Tetap beroperasi walau komponen gagal (power supply/disk ganda) = FAULT TOLERANCE.
+
+ML-025
+A: Syarat dan ketentuan dasar adalah isi minimal kontrak.
+B: Definisi dan cakupan layanan adalah isi minimal kontrak.
+C: Standar layanan adalah isi minimal kontrak.
+D: Rentang beban kerja adalah isi minimal kontrak.
+T: Known error dikelola di KEDB (problem management), bukan isi kontrak penyedia.
+
+ML-026
+A: Raised menanyakan siapa yang mengajukan.
+B: Reason menanyakan alasan perubahan.
+C: Return menanyakan manfaat yang diharapkan.
+E: Responsible menanyakan siapa yang membangun, menguji, dan mengimplementasikan.
+T: "Berkaitan dengan perubahan lain" = RELATIONSHIP. 7R: Raised, Reason, Return, Risks, Resources, Responsible, Relationship.
+
+ML-027
+A: Perubahan besar tanpa otorisasi berisiko merusak layanan.
+B: Service desk tidak berwenang mengotorisasi perubahan.
+C: Perubahan bukan insiden.
+D: Middle management hanya untuk perubahan berdampak kecil.
+T: Dampak besar atau finansial → CHANGE PROPOSAL disetujui TOP management.
+
+ML-028
+A: Create & record RFC adalah langkah pertama.
+B: Review RFC termasuk aktivitas.
+D: Plan updates termasuk aktivitas (setelah otorisasi).
+E: Review & close adalah langkah terakhir.
+T: Alur perubahan: Create → Review → Assess → Authorize → Plan → Coordinate → Review & close. "Escalate" milik insiden.
+
+ML-029
+A: Identifikasi menentukan kriteria dan memilih CI.
+C: Pengendalian memastikan perubahan CI tercatat dan terotorisasi.
+D: Status accounting mencatat status dan riwayat CI.
+E: Management & planning menyusun rencana SACM.
+T: Mencocokkan catatan CMS dengan kondisi AKTUAL = verifikasi & audit.
+
+ML-030
+A: Piranti lunak dapat menjadi CI.
+B: Perangkat keras dapat menjadi CI.
+D: Dokumen formal layanan dapat menjadi CI.
+E: Komponen jaringan dapat menjadi CI.
+T: RFC adalah permintaan perubahan ATAS CI, bukan CI itu sendiri.
+
+ML-031
+A: Kecepatan tanpa pengujian membahayakan produksi.
+C: Rilis dilakukan tim rilis, bukan pengguna.
+D: Pengujian harus sebelum rilis.
+E: Setelah penerapan ada early life support.
+T: Integritas produksi = hanya rilis yang LULUS UJI.
+
+ML-032
+A: Exception adalah galat yang sudah terjadi (server tak terjangkau, malware).
+B: Incident event bukan salah satu kategori event ITIL di modul.
+C: Error event bukan istilah kategori di modul (padanannya exception).
+D: Informational hanya catatan status untuk audit, tidak mengindikasikan masalah.
+T: Belum gagal tetapi menuju gagal (memori 90%, storage 85%) = WARNING.
+
+ML-033
+B: Prioritas 2 untuk kombinasi tinggi–sedang.
+C: Prioritas 3 untuk kombinasi tinggi–rendah atau sedang–sedang.
+D: Prioritas 4 untuk sedang–rendah.
+E: Prioritas 5 untuk rendah–rendah.
+T: Matriks 3×3: H/H=1; H/M=2; H/L, M/M, L/H=3; M/L, L/M=4; L/L=5. Gaji akhir bulan = dampak H, urgensi H.
+
+ML-034
+A: Konfirmasi ke pengguna dilakukan service desk, bukan tim teknis.
+B: Tiket tidak dihapus; riwayat diperlukan untuk analisis.
+C: Satu insiden yang pulih tidak otomatis menjadi problem.
+E: Pengguna tidak perlu membuat tiket baru.
+T: Closure lewat SERVICE DESK: status resolved 2–3 hari, tanpa respons → tutup otomatis.
+
+ML-035
+B: Gangguan berulang bukan event informasional.
+C: Restart darurat bukan permintaan layanan normal di katalog.
+D: Restart hanya workaround, bukan solusi permanen.
+E: Insiden berulang justru harus dicatat sebagai problem.
+T: Akar diketahui + solusi permanen belum ada = KNOWN ERROR; workaround dicatat di KEDB.
+
+ML-036
+A: Terbalik: strategi menjelaskan apa dan mengapa, taktik menjelaskan cara.
+B: Penyusun bukan pembeda strategi dan taktik.
+C: Keduanya berlaku di sektor swasta dan pemerintah.
+D: Modul membedakan keduanya.
+T: Strategi = APA & MENGAPA (jangka panjang). Taktik = BAGAIMANA (spesifik).
+
+ML-037
+A: Position berisi diferensiasi dan target market.
+C: Plans berisi rencana pencapaian.
+D: Patterns berisi pola layanan.
+E: Proposition bukan unsur 4P.
+T: Visi, misi, tujuan, sasaran = PERSPECTIVE.
+
+ML-038
+A: TI sebagai aset strategis adalah manfaat.
+B: Berpikir sistematis dan strategis adalah manfaat.
+C: Keterhubungan dengan luaran pelanggan adalah manfaat.
+E: Cepat merespons perubahan adalah manfaat.
+T: Pernyataan yang menghilangkan kebutuhan memahami pelanggan selalu salah dalam ITSM.
+
+ML-039
+A: CMDB menyimpan data CI.
+B: KEDB menyimpan known error.
+D: CMIS menyimpan data kapasitas.
+E: SLA adalah dokumen kesepakatan.
+T: Service portfolio disimpan di SKMS (Service Knowledge Management System).
+
+ML-040
+B: Retired services tidak terlihat oleh pelanggan.
+C: Layanan yang dihentikan tidak ditagihkan.
+D: Pencatatan bukan untuk kepentingan vendor.
+E: Tidak ada aturan seperti itu di modul.
+T: Retired dicatat untuk ANTISIPASI dipakai lagi.
+
+ML-041
+A: Merumuskan strategi (4P) dilakukan setelah analisis.
+B: Charter adalah tahap service portfolio management.
+D: Demand forecasting adalah ranah demand management.
+E: Service validation adalah tahap transisi.
+T: SWOT dan target pasar = ANALYSIS strategy; baru kemudian perumusan (4P).
+
+ML-042
+B: Password dan hak akses adalah ranah manajemen akses.
+C: Kontrak penyedia adalah ranah supplier management.
+D: Daftar insiden adalah ranah incident management.
+E: Data gaji tidak relevan dengan demand management.
+T: User Profile berisi PBA.
+
+ML-043
+A: Kalender akademik bukan kesepakatan tingkat layanan.
+B: Kalender bukan komponen konfigurasi layanan.
+C: Kalender bukan justifikasi biaya-manfaat.
+D: Known error adalah problem dengan akar diketahui.
+T: Sumber prediksi lonjakan (rencana bisnis, kalender) = DOKUMEN REFERENSI prediksi permintaan.
+
+ML-044
+A: Charging tidak wajib, dan ini taktik tarif, bukan kewajiban menagih.
+B: Layanan tidak dihapus dari katalog.
+C: Analisis risiko residual adalah ranah manajemen risiko.
+E: OLA adalah kesepakatan internal antarunit.
+T: Diskon di luar jam sibuk = taktik memengaruhi permintaan (operasional).
+
+ML-045
+A: Direct cost hanya untuk satu layanan; helpdesk dipakai bersama.
+C: Helpdesk bukan aset modal khusus.
+D: Charging adalah penagihan, bukan jenis biaya.
+E: Retired cost bukan kategori cost model.
+T: Dipakai BERSAMA beberapa layanan = INDIRECT cost.
+
+ML-046
+A: Capital cost untuk aset jangka panjang dibayar di muka.
+B: Ini biaya rutin, bukan investasi.
+C: Pengadaan aset adalah capital.
+D: Charging bukan kategori biaya.
+T: Rutin harian/bulanan (gaji, listrik, pemeliharaan) = OPERATIONAL cost.
+
+ML-047
+A: Tidak ada kegagalan layanan, jadi bukan insiden.
+B: Problem adalah akar penyebab insiden.
+C: Instalasi aplikasi yang tercantum di katalog bukan perubahan darurat.
+E: Known error terkait problem.
+T: Permintaan normal yang tercantum di KATALOG = service request.
+
+ML-048
+A: Business case tidak harus disusun atau ditandatangani vendor.
+B: Business case justru memuat rekomendasi.
+D: Business case bukan hanya daftar risiko.
+E: Kontrak penyedia bukan isi business case.
+T: Business case = analisis KEUANGAN (cost-benefit), bukan spesifikasi teknis.
+
+ML-049
+B: Define menyusun inventaris dan business case.
+C: Approve memberi otorisasi.
+D: Charter mengomunikasikan dan mengalokasikan sumber daya.
+E: Retire bukan tahap SPM.
+T: Value proposition + prioritas = ANALYSE.
+
+ML-050
+A: Statistik insiden bukan masukan utama SPM.
+C: CMDB dan KEDB adalah data operasional.
+D: Jadwal rilis dan pengujian adalah ranah transisi.
+E: Kontrak dan OLA adalah ranah desain dan penyedia.
+T: SPM = investasi (financial mgmt) + tujuan bisnis (strategy mgmt).
+
+ML-051
+B: Hardware dan software adalah komponen, bukan sudut pandang kebutuhan pelanggan.
+C: CAPEX dan OPEX adalah klasifikasi biaya.
+D: Incident dan problem adalah proses operasional.
+E: RTO dan RPO adalah parameter kontinuitas.
+T: Utility = fungsi (fit for purpose). Warranty = jaminan (fit for use).
+
+ML-052
+A: Reaktif adalah yang ingin dihindari.
+B: Statis bertentangan dengan iteratif.
+D: Tertutup tidak disebut modul.
+E: Alih daya bukan tujuan desain.
+T: Desain iteratif dan bertahap → layanan ADAPTIF, bukan reaktif.
+
+ML-053
+A: Cloud publik bukan persyaratan desain.
+C: ISO 9001 tidak disyaratkan.
+D: Metode pengadaan bukan persyaratan desain.
+E: Bahasa pemrograman tidak disyaratkan.
+T: Persyaratan di SEMUA aktivitas desain: penilaian & manajemen RISIKO (plus dokumentasi dan peran).
+
+ML-054
+A: Katalog teknis hanya untuk pihak tertentu.
+B: Pipeline belum dapat dipesan pengguna.
+C: KEDB adalah basis known error.
+E: CMDB menyimpan CI.
+T: Terlihat oleh pengguna + dikaitkan dengan unit/proses bisnis = katalog layanan BISNIS.
+
+ML-055
+A: Katalog akurat adalah CSF.
+B: Kesadaran pengguna bisnis adalah CSF.
+C: Kesadaran staf TI terhadap teknologi pendukung adalah CSF.
+D: Satu sumber informasi layanan termasuk CSF.
+T: Jumlah tiket insiden adalah ukuran manajemen insiden, bukan CSF katalog.
+
+ML-056
+A: OLA adalah kesepakatan internal.
+C: Underpinning contract dengan penyedia eksternal.
+D: RFC adalah permintaan perubahan.
+E: KEDB adalah basis known error.
+T: Kebutuhan pelanggan SEBELUM SLA = SLR (Service Level Requirement).
+
+ML-057
+A: Tingkat service berisi ketentuan spesifik per layanan.
+B: Tingkat customer berisi ketentuan per kelompok pengguna.
+C: Operational bukan tingkat SLA multi-level.
+E: Technical bukan tingkat SLA multi-level.
+T: Multi-level: CORPORATE (umum, jarang berubah) → Customer → Service.
+
+ML-058
+A: Target 95% wajar; masalahnya pada bentuk ukuran.
+B: SLA boleh memuat waktu penyelesaian.
+D: Target tidak harus 100%.
+E: SLA tidak hanya memuat biaya.
+T: Pengguna sedikit → persentase menyesatkan (1 dari 4 = 25%). Gunakan ukuran absolut.
+
+ML-059
+B: Tidak ada aturan "dua kali kebutuhan".
+C: Menunggu insiden adalah pendekatan reaktif murni.
+D: Kapasitas tidak dikelola service desk.
+E: Biaya justru dipertimbangkan.
+T: Kapasitas: APA, KAPAN (tidak terlalu cepat atau lambat), BERAPA biaya.
+
+ML-060
+A: PDCA adalah siklus perbaikan umum.
+B: Itu alur pencatatan insiden.
+C: Itu alur service portfolio management.
+D: Itu alur rilis dan penerapan.
+T: Siklus kapasitas: Monitoring → Analysis → Tuning → Implementation (didukung CMIS).
+
+ML-061
+A: Proaktif berbasis prediksi tren, bukan respons setelah lambat.
+B: Strategis bukan kategori aktivitas kapasitas di modul.
+D: Preventif berbasis tren sama dengan proaktif.
+E: Charging adalah penagihan.
+T: Masalah sudah terjadi lalu diatasi = REAKTIF.
+
+ML-062
+B: 1 jam tidak sesuai rumus 9/3.
+C: 6 jam = 9 − 3, operasi yang salah.
+D: 9 jam adalah total downtime, belum dibagi.
+E: 27 jam = 9 × 3, operasi yang salah.
+T: MTRS = total downtime ÷ jumlah gangguan.
+
+ML-063
+A: 15 jam tidak sesuai rumus 300 ÷ 5.
+C: 50 jam tidak sesuai rumus MTBSI.
+D: 295 = 300 − 5, operasi yang salah.
+E: 1.500 = 300 × 5, operasi yang salah.
+T: MTBSI = waktu tersedia ÷ jumlah gangguan (downtime tidak dikurangi).
+
+ML-064
+A: 95% berarti downtime 25 jam.
+B: 97% berarti downtime 15 jam.
+C: 99% berarti downtime 5 jam.
+E: 99,5% berarti downtime 2,5 jam.
+T: 10/500 = 2% hilang → 98%.
+
+ML-065
+A: Continuous availability berarti tanpa downtime sama sekali.
+B: Charging adalah penagihan.
+C: Capacity tuning adalah aktivitas kapasitas.
+D: Early life support adalah tahap rilis.
+T: Kegagalan DISAMARKAN dari pengguna = HIGH availability.
+
+ML-066
+A: High availability menyamarkan kegagalan, tetapi tidak menjamin nol downtime.
+B: Fault tolerance tetap berjalan saat komponen gagal.
+D: Continuous operation hanya menghilangkan downtime terencana.
+E: Reliability engineering bukan istilah VBF di modul.
+T: NOL downtime (terencana dan tidak) = CONTINUOUS AVAILABILITY.
+
+ML-067
+A: Bergantian membuat akuntabilitas kabur.
+B: Penyedia tidak menunjuk pengawasnya sendiri.
+C: Penanggung jawab bukan Inspektorat.
+D: Penanggung jawab diperlukan.
+T: Satu penyedia = SATU penanggung jawab di organisasi.
+
+ML-068
+A: Evaluasi tidak mendahului identifikasi kebutuhan.
+B: Menetapkan tidak bisa sebelum kebutuhan dan evaluasi.
+C: Mengategorikan dilakukan setelah kontrak ditetapkan.
+E: Mengelola performa harus sebelum kontrak berakhir.
+T: Butuh → evaluasi/pengadaan → tetapkan → kategorikan → kelola performa → berakhir.
+
+ML-069
+A: Reason adalah alasan perubahan.
+C: Resources adalah sumber daya.
+D: Relationship adalah keterkaitan dengan perubahan lain.
+E: Raised adalah pengusul.
+T: Manfaat/outcome = RETURN.
+
+ML-070
+B: RACI memetakan peran, bukan syarat mulai dan selesai.
+C: Baseline as-is adalah data konfigurasi.
+D: Pipeline ada di service portfolio.
+E: Early life support adalah tahap setelah penerapan.
+T: Syarat mulai dan selesai transisi = ENTRY & EXIT criteria.
+
+ML-071
+B: Review dilakukan sebelum otorisasi.
+C: Review & close adalah langkah terakhir.
+D: Create & record adalah langkah pertama.
+E: Assess & evaluate dilakukan sebelum otorisasi.
+T: Setelah AUTHORIZE → PLAN UPDATES → coordinate implementation.
+
+ML-072
+A: Top management untuk perubahan besar atau berimplikasi finansial.
+C: Kepala BPS tidak perlu menangani perubahan kecil.
+D: Komite audit tidak mengotorisasi perubahan.
+E: Vendor tidak berwenang mengotorisasi.
+T: Dampak kecil tanpa biaya = MIDDLE management.
+
+ML-073
+A: Management & planning menyusun rencana SACM.
+B: Pengendalian mengelola perubahan CI.
+C: Status accounting mencatat status CI.
+D: Verifikasi mencocokkan dengan kondisi aktual.
+T: Menentukan KRITERIA dan memilih CI = IDENTIFIKASI konfigurasi.
+
+ML-074
+A: Identifikasi memilih CI.
+B: Pengendalian mengontrol perubahan.
+C: Verifikasi mencocokkan dengan kondisi aktual.
+E: Management & planning menyusun rencana.
+T: Laporan STATUS dan riwayat CI = status accounting & reporting.
+
+ML-075
+A: Piloting dilakukan sebelum penerapan.
+B: Build & test sebelum penerapan.
+D: Review & close adalah penutupan setelah ELS.
+E: Rencana rilis adalah tahap awal.
+T: Pendampingan intensif SETELAH go-live = EARLY LIFE SUPPORT.
+
+ML-076
+A: Membandingkan harga vendor adalah pengadaan.
+C: Insiden dan problem bukan objek evaluasi transisi.
+D: SLA dan OLA adalah kesepakatan, bukan kinerja aktual.
+E: Kapasitas dan anggaran adalah perencanaan.
+T: Evaluasi = kinerja AKTUAL vs PREDIKSI. Validasi = sesuai desain dan kebutuhan.
+
+ML-077
+B: Pengetahuan di kepala staf justru harus didokumentasikan.
+C: Manajemen pengetahuan tidak menggantikan service desk.
+D: Tujuannya bukan menaikkan biaya.
+E: Pengujian tetap diperlukan.
+T: Knowledge management → tidak perlu MENCARI ULANG pengetahuan.
+
+ML-078
+A: Exception adalah galat yang perlu ditindak.
+B: Warning adalah kondisi menuju gagal.
+D: Akses sah dengan kartu bukan insiden keamanan.
+E: Problem adalah akar penyebab insiden.
+T: Dicatat untuk AUDIT, tanpa masalah = INFORMATIONAL.
+
+ML-079
+A: Informational hanya catatan normal.
+B: Malware sudah terdeteksi, bukan sekadar peringatan.
+C: Change bukan kategori event modul.
+D: Request bukan kategori event.
+T: Galat yang harus SEGERA ditangani (malware, server mati, password salah) = EXCEPTION.
+
+ML-080
+A: Kategori bisa dikoreksi saat analisis.
+B: Prioritas bisa disesuaikan.
+C: Penugasan teknisi bisa berubah.
+E: Status tiket berubah sepanjang siklus.
+T: Waktu pencatatan insiden tidak boleh diubah; ia adalah dasar pengukuran SLA.
+
+ML-081
+A: Biaya tidak dihitung dari kategori insiden.
+C: Penutupan dikonfirmasi service desk.
+D: Tidak ada sanksi bagi pelapor.
+E: RFC dibuat di manajemen perubahan.
+T: Kategorisasi → menentukan TIM yang menangani (routing).
+
+ML-082
+A: Prioritas 1 butuh dampak tinggi DAN urgensi tinggi.
+B: Prioritas 3 untuk tinggi–rendah atau sedang–sedang.
+C: Prioritas 4 untuk sedang–rendah.
+D: Prioritas 5 untuk rendah–rendah.
+T: Dampak H × urgensi M = 2.
+
+ML-083
+A: Prioritas 1 butuh dampak tinggi.
+B: Prioritas 2 untuk tinggi–sedang atau sedang–tinggi.
+C: Prioritas 4 untuk sedang–rendah.
+E: Prioritas 5 untuk rendah–rendah.
+T: Dampak L × urgensi H = 3. Status VIP tidak menaikkan dampak organisasi.
+
+ML-084
+B: Workaround adalah cara sementara mengurangi dampak.
+C: RCA adalah teknik mencari akar masalah.
+D: Major incident adalah insiden berdampak sangat besar.
+E: Permanent solution belum tersedia.
+T: Akar DIKETAHUI + solusi permanen BELUM ada = known error.
+
+ML-085
+A: Problem identification mendeteksi adanya problem, belum menganalisis akar.
+B: Error control menangani known error setelah akar ditemukan.
+D: Incident closure menutup insiden.
+E: Change authorization adalah ranah perubahan.
+T: Fishbone/5-Why/brainstorming mencari akar = PROBLEM CONTROL.
+
+ML-086
+A: Prioritas 1 butuh urgensi tinggi.
+B: Prioritas 3 untuk tinggi–rendah atau sedang–sedang.
+C: Prioritas 4 untuk sedang–rendah.
+D: Prioritas 5 untuk rendah–rendah.
+T: Dampak H × urgensi M = 2. Tenggat masih lama menurunkan urgensi, bukan dampak.
+
+ML-087
+A: Restart berulang tanpa analisis tidak mencegah insiden.
+C: Mengganti server tanpa analisis bisa tidak menyelesaikan akar masalah.
+D: Menyembunyikan insiden melanggar praktik.
+E: Menghentikan layanan berlebihan.
+T: Insiden BERULANG → PROBLEM; restart = workaround di KEDB.
+
+ML-088
+A: 99,9% berarti downtime 0,72 jam.
+B: 99,5% berarti downtime 3,6 jam.
+C: 98% berarti downtime 14,4 jam.
+E: 90% berarti downtime 72 jam.
+T: 7,2/720 = 1% → 99%.
+
+ML-089
+A: SLM merundingkan target SLA.
+B: Demand management mengelola pola permintaan.
+D: Supplier management mengelola penyedia.
+E: Katalog mengelola informasi layanan.
+T: Account manager + utility/warranty = BRM.
+
+ML-090
+B: Service-based adalah satu layanan untuk semua pengguna.
+C: Corporate-level berisi ketentuan umum organisasi.
+D: OLA adalah kesepakatan internal antartim TI.
+E: Underpinning contract dengan penyedia eksternal.
+T: Satu bidang dengan semua layanannya = customer-based.
+
+ML-091
+A: Exception adalah galat yang sudah terjadi.
+B: Informational tidak menandakan masalah.
+D: Belum ada gangguan layanan.
+E: Problem adalah akar insiden.
+T: Ambang menuju penuh/gagal = WARNING.
+
+ML-092
+B: Katalog bisnis terlihat oleh pengguna.
+C: Pipeline berisi layanan belum jalan.
+D: Portfolio adalah keseluruhan, bukan katalog teknis.
+E: Retired berisi layanan dihentikan.
+T: Komponen + konfigurasi + akses terbatas = katalog TEKNIS.
+
+ML-093
+A: Middle management hanya untuk dampak kecil.
+B: Service desk tidak berwenang.
+C: Standard change untuk perubahan rutin berisiko rendah.
+D: Vendor tidak mengotorisasi perubahan organisasi.
+T: Dampak besar + anggaran besar → change proposal ke TOP management.
+
+ML-094
+A: Raised adalah siapa pengusul.
+B: Reason adalah alasan.
+C: Return adalah manfaat.
+E: Resources adalah sumber daya.
+T: Bergantung atau berbenturan dengan perubahan lain = RELATIONSHIP.
+
+ML-095
+A: Piloting dilakukan sebelum penerapan penuh.
+C: Build & test sebelum rilis.
+D: Change evaluation menilai perubahan.
+E: Service validation membuktikan kesesuaian desain.
+T: Pendampingan SETELAH go-live = early life support.
+
+ML-096
+A: Ketersediaan reaktif menangani gangguan setelah terjadi.
+B: Demand operasional memengaruhi permintaan.
+C: ITSCM menangani bencana dan kontinuitas.
+D: Insiden menangani gangguan.
+T: Tren 12 bulan untuk prediksi = kapasitas PROAKTIF.
+
+ML-097
+A: Katalog berisi layanan berjalan atau siap jalan.
+B: Retired berisi layanan dihentikan.
+C: Business catalogue adalah bagian katalog.
+E: Technical catalogue adalah bagian katalog.
+T: Disetujui untuk DIKEMBANGKAN tetapi masih dirancang = PIPELINE.
+
+ML-098
+A: Server khusus surel adalah biaya langsung; pembelian aset adalah biaya modal.
+B: Biaya khusus satu layanan bukan tidak langsung.
+D: Aset 5 tahun bukan biaya operasional.
+E: Charging bukan kategori biaya.
+T: Khusus 1 layanan + aset jangka panjang = LANGSUNG + MODAL.
+
+ML-099
+B: Kapasitas reaktif menangani performa setelah bermasalah.
+C: SLM merundingkan target.
+D: BRM membangun hubungan.
+E: Manajemen ketersediaan mengelola keandalan.
+T: Jadwal berbeda per kelompok = taktik memengaruhi PERMINTAAN.
+
+ML-100
+A: Konfirmasi dilakukan service desk, bukan teknisi.
+C: CAB untuk perubahan.
+D: Penutupan otomatis setelah 2–3 hari tanpa respons, bukan segera.
+E: Manajer problem tidak menutup insiden.
+T: Closure = konfirmasi SERVICE DESK ke pengguna.
+
+ML-101
+B: Identifikasi memilih CI.
+C: Pengendalian mengontrol perubahan.
+D: Status accounting mencatat status.
+E: Planning menyusun rencana SACM.
+T: Catatan ≠ fisik → VERIFIKASI & AUDIT.
+
+ML-102
+A: 5-Why adalah teknik lain; problem identification belum menganalisis akar.
+B: Error control setelah akar ditemukan.
+D: Analisis tren untuk mendeteksi problem proaktif.
+E: Pareto tidak memakai kategori 6M; incident management tidak mencari akar.
+T: 6M fishbone = Ishikawa pada PROBLEM CONTROL.

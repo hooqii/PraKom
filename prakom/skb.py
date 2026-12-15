@@ -254,6 +254,172 @@ def load_materi():
     return res
 
 
+# ---------------------------------------------------------------- pembahasan & review
+# data/skb/pembahasan/<MODUL>.txt, satu blok per soal (dipisah baris kosong):
+#   IE-001
+#   A: kenapa opsi A salah        <- satu baris per opsi pengecoh (huruf asli di file soal, bukan huruf setelah diacak)
+#   T: tips / kunci ingat
+# Disimpan terpisah dari file soal agar bank soal tetap ringkas dan alat patch_* tidak perlu diubah.
+PEMBAHASAN_DIR = SKB / "pembahasan"
+
+# Strategi per jenis soal (diklasifikasi otomatis dari teks soal oleh jenis_soal()).
+JENIS = {
+    "konsep": {"nama": "Konsep / definisi",
+               "tips": "Cari kata kunci di soal (\"disebut\", \"tujuan utama\", \"fokus\") lalu cocokkan dengan istilah baku "
+                       "modul. Pengecoh biasanya istilah dari proses tetangga: tanyakan \"ini proses/tahap apa?\" sebelum melihat opsi."},
+    "kasus": {"nama": "Kasus / penerapan",
+              "tips": "Baca kalimat pertanyaan terakhir dulu, lalu tandai fakta kunci skenario (peran, masalah, batasan). Pilih "
+                      "tindakan yang sesuai prosedur dan kewenangan pada tahap itu, bukan yang paling teknis atau paling drastis."},
+    "negasi": {"nama": "Negasi (KECUALI / BUKAN)",
+               "tips": "Ubah menjadi 5 pernyataan benar/salah; jawabannya satu-satunya yang SALAH. Kesalahan paling umum: lupa "
+                       "kata negasinya dan memilih pernyataan yang benar. Lingkari kata KECUALI/BUKAN begitu membaca soal."},
+    "hitung": {"nama": "Hitungan",
+               "tips": "Tulis rumus dulu, baru masukkan angka. Cek satuan (jam/menit, bit/byte, 1000 vs 1024). Pengecoh hitungan "
+                       "adalah hasil salah langkah yang umum, jadi angka yang \"terlihat wajar\" belum tentu benar."},
+    "urutan": {"nama": "Urutan / langkah",
+               "tips": "Susun urutan proses dari ingatan sebelum melihat opsi (mis. identifikasi → analisis → evaluasi → "
+                       "penanganan), lalu cari posisi yang ditanya. Waspadai opsi yang benar tetapi untuk tahap sesudahnya."},
+}
+_RX_NEG = re.compile(r"\b(kecuali|bukan(?:lah)? (?:merupakan|termasuk|bagian|contoh|tujuan|ciri|manfaat|prinsip|fungsi)|"
+                     r"tidak termasuk|tidak tepat|tidak benar|tidak sesuai|kurang tepat|yang salah)\b", re.I)
+_RX_URUT = re.compile(r"\b(urutan|langkah (?:pertama|awal|selanjutnya|berikutnya)|tahap(?:an)? (?:pertama|awal|"
+                      r"selanjutnya|berikutnya)|terlebih dahulu|paling awal|sebelum)\b", re.I)
+_RX_HIT = re.compile(r"\b(hitung|berapa|besarnya|hasil perhitungan|jumlah host|ukuran berkas|kapasitas efektif)\b", re.I)
+_RX_KASUS = re.compile(r"\b(sebuah|suatu|seorang|tim|anda|bps (?:provinsi|kabupaten|kota)|kepala|unit kerja|instansi|"
+                       r"pegawai|organisasi x|kantor)\b", re.I)
+
+
+def jenis_soal(q):
+    s = q["soal"]
+    if _RX_NEG.search(s):
+        return "negasi"
+    numeric = sum(1 for v in q["opsi"].values() if re.match(r"^\s*[\d.,]+\s*(%|[a-zA-Z/]{0,6})?\s*$", v))
+    if re.search(r"\d", s) and (numeric >= 3 or _RX_HIT.search(s)):
+        return "hitung"
+    if _RX_URUT.search(s):
+        return "urutan"
+    if q.get("level") == "C4" or len(s) > 170 or (q.get("level") == "C3" and _RX_KASUS.search(s)):
+        return "kasus"
+    return "konsep"
+
+
+def load_pembahasan():
+    out = {}
+    if not PEMBAHASAN_DIR.exists():
+        return out
+    for p in sorted(PEMBAHASAN_DIR.glob("*.txt")):
+        for blk in re.split(r"\n\s*\n", p.read_text(encoding="utf-8").strip()):
+            lines = [ln.strip() for ln in blk.splitlines() if ln.strip() and not ln.startswith("#")]
+            if not lines:
+                continue
+            e = {"opsi": {}, "tips": "", "_file": p.name}
+            for ln in lines[1:]:
+                k, _, v = ln.partition(":")
+                if k in ("A", "B", "C", "D", "E"):
+                    e["opsi"][k] = v.strip()
+                elif k == "T":
+                    e["tips"] = v.strip()
+                else:
+                    e.setdefault("_bad", []).append(ln[:40])
+            if lines[0] in out:
+                e.setdefault("_bad", []).append("duplikat")
+            out[lines[0]] = e
+    return out
+
+
+def validate_pembahasan(bank, extra):
+    """Galat bila overlay salah bentuk; cakupan dilaporkan terpisah (soal tanpa overlay tetap punya pembahasan dasar)."""
+    errs, byid = [], {q["id"]: q for q in bank}
+    for qid, e in extra.items():
+        q = byid.get(qid)
+        if not q:
+            errs.append("pembahasan untuk soal yang tidak ada: %s" % qid)
+            continue
+        want = set("ABCDE") - {q["kunci"]}
+        got = set((e.get("opsi") or {}).keys())
+        if got != want:
+            errs.append("pembahasan %s: alasan opsi %s, seharusnya %s" % (qid, "".join(sorted(got)), "".join(sorted(want))))
+        if not str(e.get("tips") or "").strip():
+            errs.append("pembahasan %s: tips kosong" % qid)
+        if e.get("_bad"):
+            errs.append("pembahasan %s (%s): baris tidak dikenal %s" % (qid, e.get("_file"), e["_bad"]))
+    return errs
+
+
+_STOP = set("dan atau yang di ke dari untuk pada dengan dalam ini itu adalah sebagai oleh atas juga suplemen modul hlm bab "
+            "the of and to in for vs umum pengetahuan dasar ti it".split())
+
+
+def _tok(s):
+    return {w for w in re.findall(r"[a-z0-9]+", s.lower()) if len(w) >= 3 and w not in _STOP}
+
+
+def materi_index():
+    """Bagian-bagian materi (h2/h3) beserta rentang halaman modul dan kata kuncinya, untuk tautan 'baca materi'."""
+    idx = []
+    for m in MATERI:
+        if not m["mod"] and m["key"] != "REG":
+            continue
+        path = SKB / "materi" / (m["file"] + ".md")
+        if not path.exists():
+            continue
+        lines = path.read_text(encoding="utf-8").splitlines()[1:]
+        cur_h2 = None
+        for i, ln in enumerate(lines):
+            h = re.match(r"^(##+) (.*)", ln)
+            if not h or h.group(2).startswith("Jebakan"):
+                continue
+            body = []
+            for ln2 in lines[i + 1:]:
+                if re.match(r"^##+ ", ln2):
+                    break
+                body.append(ln2)
+            text = h.group(2)
+            pg = re.search(r"hlm\. (\d+)[–-](\d+)", text)
+            if len(h.group(1)) == 2:
+                cur_h2 = (int(pg.group(1)), int(pg.group(2))) if pg else None
+            idx.append({"key": m["key"], "mod": m["mod"], "lvl": len(h.group(1)),
+                        "anchor": re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-"),
+                        "label": re.sub(r"\s*\(hlm\.[^)]*\)", "", text), "pages": cur_h2,
+                        "head": _tok(text), "body": _tok(" ".join(body))})
+    return idx
+
+
+def link_materi(q, idx):
+    """Pilih bagian materi yang paling relevan: halaman rujukan modul (bila ada) + kecocokan kata kunci topik/rujukan."""
+    words = _tok(q["topik"] + " " + q["ref"])
+    pg = re.search(r"hlm\.\s*(\d+)", q["ref"])
+    page = int(pg.group(1)) if pg else None
+    best, best_s = None, 0.0
+    for s in idx:
+        if s["mod"] != q["modul"] and s["key"] != "REG":
+            continue
+        sc = 3.0 * len(words & s["head"]) + 1.0 * len(words & s["body"])
+        if page and s["pages"] and s["pages"][0] <= page <= s["pages"][1]:
+            sc += 6
+        if s["key"] == "REG":
+            sc -= 2  # modul sendiri didahulukan; regulasi hanya bila jelas lebih cocok
+        sc += 0.5 * (s["lvl"] == 3)  # bagian yang lebih spesifik menang bila seri
+        if sc > best_s:
+            best, best_s = s, sc
+    if not best or best_s < 3:
+        key = next((m["key"] for m in MATERI if m["mod"] == q["modul"]), None)
+        return {"key": key, "anchor": "", "label": "Ringkasan modul"} if key else None
+    return {"key": best["key"], "anchor": best["anchor"], "label": best["label"]}
+
+
+def enrich_bank(bank):
+    """Tambahkan alasan per opsi, tips, jenis soal, dan tautan materi ke tiap soal (untuk halaman Tryout)."""
+    extra, idx = load_pembahasan(), materi_index()
+    for q in bank:
+        e = extra.get(q["id"]) or {}
+        q["alasan"] = e.get("opsi") or {}
+        q["tips"] = e.get("tips") or ""
+        q["jenis"] = jenis_soal(q)
+        q["materi"] = link_materi(q, idx)
+    return bank, extra
+
+
 # ---------------------------------------------------------------- penyimpanan
 def now():
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")

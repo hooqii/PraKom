@@ -93,6 +93,25 @@ python3 run.py skb        # validasi bank soal + bangun ulang out/belajar.html &
   **belum diverifikasi**. Setelah semua paket selesai tersedia *simulasi acak* dari seluruh bank.
 - **Latihan per modul** dengan umpan balik langsung dan **ulangi soal yang salah**. Opsi *jaga paket tetap segar* (default)
   hanya memakai soal dari paket yang sudah dikerjakan.
+- **Review setelah submit** (tryout, simulasi, dan latihan):
+  - **Diagnosis jawaban**:
+    - Kalibrasi benar/salah × yakin/ragu, memakai tanda ragu-ragu.
+    - Akurasi per jenis soal: konsep, kasus, negasi, hitung, urutan.
+    - Akurasi per level C2/C3/C4.
+    - Topik terlemah, dengan tautan ke materinya.
+    - Tempo dibanding target ±54 dtk/soal, dan jawaban yang diganti.
+  - **Rencana tindak lanjut** berurutan, dengan tombol filter, latihan modul, atau ulangi soal yang salah.
+  - **Pembahasan per soal** untuk SEMUA soal, benar maupun salah, dengan filter. Tiap soal memuat:
+    - alasan tiap opsi pengecoh salah;
+    - pembahasan kunci;
+    - tips (kata kunci, strategi jenis soal, saran sesuai status jawaban);
+    - tautan ke bagian materi yang relevan.
+  - Review 30 sesi terakhir disimpan di browser dan dapat dibuka lagi lewat tombol **Bahas** di tabel riwayat.
+  - Pada latihan, alasan per opsi langsung muncul setelah menjawab.
+- **Overlay pembahasan** (`data/skb/pembahasan/<MODUL>.txt`): alasan per opsi + tips, dipisah dari bank soal.
+  - Format: blok-blok dipisah baris kosong. Baris pertama ID soal, lalu `X: alasan` untuk tiap opsi selain kunci, lalu `T: tips`. Baris `#` adalah komentar.
+  - `python3 run.py skb` menolak build bila ada soal yang tanpa overlay, opsi yang tidak lengkap, atau ID yang tidak dikenal.
+  - Jenis soal dan tautan materi ditentukan otomatis (`skb.enrich_bank`). Tautan materi dipilih dari halaman rujukan dan kecocokan kata.
 - Menambah soal: tulis batch format ringkas lalu `python3 data/skb/tools/merge_batch.py DIR [--write]` (cek kemiripan & bias panjang opsi).
 - **Dashboard → "Kesiapan SKD + SKB"**: tren skor tryout berlabel paket, status 6 paket, akurasi per modul (modul terlemah ditandai), dan proyeksi
   nilai akhir = SKD/5,5×40% + SKB×60%.

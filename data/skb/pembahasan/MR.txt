@@ -1,0 +1,713 @@
+MR-001
+A: Risiko bersifat tidak pasti; kejadian yang pasti terjadi adalah isu.
+C: Itu definisi Williams & Richard.
+D: Itu definisi ISO 31000:2018.
+E: Itu definisi KBBI (berorientasi kerugian).
+T: PermenPAN-RB 5/2020: risiko = PELUANG terjadinya peristiwa yang memengaruhi keberhasilan pencapaian tujuan.
+
+MR-002
+A: Risiko positif tetap dikelola sebagai risiko; contoh ini disebut eksplisit di modul.
+B: Platform yang mempercepat integrasi tidak menambah beban.
+D: Residual adalah sisa setelah penanganan, bukan jenis peluang.
+E: Risiko tidak selalu negatif.
+T: Peristiwa yang MENINGKATKAN keberhasilan = risiko POSITIF.
+
+MR-003
+A: Manajemen risiko tidak menjamin kinerja naik.
+B: Ukuran portofolio tidak mengubah konsep "bukan alat sulap".
+C: Manajemen risiko justru harus sistematis tetapi TIDAK kaku.
+D: Manajemen risiko berlaku juga untuk TI, bukan hanya finansial.
+T: Essinger & Rosen: manajemen risiko BUKAN ALAT SULAP; bisa menimbulkan risiko baru (kewaspadaan turun).
+
+MR-004
+B: Itu langkah penilaian dan penanganan, bukan definisi utuh.
+C: Itu fungsi manajemen umum (POAC).
+D: Itu dokumen keamanan informasi.
+E: Itu unsur akuntabilitas, bukan definisi manajemen risiko.
+T: Definisi resmi: PROSES, PENGUKURAN, STRUKTUR, BUDAYA → tindakan terbaik.
+
+MR-005
+A: Tidak ada inovasi layanan dalam kasus.
+C: Pengendalian intern menyangkut kecurangan dan kesalahan.
+D: Tidak ada kesepakatan internasional.
+E: Reputasi media tidak disebut.
+T: Anggaran dialihkan ke area berisiko tinggi = EFISIENSI sumber daya.
+
+MR-006
+A: Itu langkah penilaian risiko dalam proses.
+B: Itu struktur tata kelola.
+C: Itu dokumen kebijakan, bukan komponen dasar kerangka.
+E: Itu siklus dalam komponen kepemimpinan & komitmen.
+T: Kerangka = PRINSIP + KEPEMIMPINAN & KOMITMEN + PROSES & TATA KELOLA.
+
+MR-007
+A: Dinamis merespons perubahan konteks.
+B: Dapat disesuaikan menyesuaikan konteks organisasi.
+D: Terintegrasi menyatu dengan tugas sehari-hari.
+E: Perbaikan berkelanjutan memperbaiki melalui pembelajaran.
+T: Melibatkan banyak pihak + budaya sadar risiko = INKLUSIF.
+
+MR-008
+B: Terstruktur menyangkut pendekatan yang konsisten.
+C: Informasi terbaik menyangkut sumber data.
+D: Faktor manusia menyangkut budaya.
+E: Inklusif menyangkut pelibatan.
+T: Merespons perubahan konteks TEPAT WAKTU = DINAMIS.
+
+MR-009
+A: Integrasi menyatukan manajemen risiko dengan tugas organisasi.
+B: Implementasi menjalankan rencana.
+C: Pemantauan & evaluasi mengukur hasil.
+D: Perbaikan memperbaiki kerangka.
+T: Kebijakan + peran/akuntabilitas + sumber daya = tahap DESAIN.
+
+MR-010
+A: Komite Pengarah menetapkan kebijakan strategis.
+B: UPR melaksanakan manajemen risiko.
+C: Koordinator ada dalam struktur pelaksana.
+E: Pengelola ada dalam struktur pelaksana.
+T: Pengawas (dapat diperankan Inspektorat) = UNIT KEPATUHAN RISIKO.
+
+MR-011
+B: Komite Pengarah menetapkan kebijakan.
+C: UKR mengawasi.
+D: Auditor eksternal tidak menjalankan identifikasi dan penanganan.
+E: Komite audit mengawasi.
+T: Pelaksana sehari-hari = UNIT PEMILIK RISIKO (UPR).
+
+MR-012
+A: Analisis butuh risiko yang sudah diidentifikasi.
+C: Penanganan bukan bagian penilaian.
+D: Pelaporan bukan bagian penilaian.
+E: Mitigasi dan reviu bukan bagian penilaian.
+T: Penilaian risiko = IDENTIFIKASI → ANALISIS → EVALUASI.
+
+MR-013
+B: Komunikasi bertujuan meningkatkan kesadaran, bukan mencari masukan.
+C: FGD bukan pelaporan.
+D: Reviu kematangan menilai tingkat penerapan.
+E: Komunikasi dan konsultasi berkelanjutan, bukan sekali.
+T: Mencari UMPAN BALIK untuk keputusan = KONSULTASI.
+
+MR-014
+A: Itu identifikasi sasaran TI.
+B: Itu kriteria risiko.
+D: Itu struktur pelaksana.
+E: Itu identifikasi peraturan.
+T: Informasi umum = nama, tugas, fungsi UPR + PERIODE.
+
+MR-015
+A: Pemilik risiko = Deputi MIS.
+B: Pengelola = Koordinator Fungsi Integrasi SIS.
+C: UKR adalah unit pengawas (Inspektorat).
+D: Komite Pengarah adalah komite kebijakan.
+T: Deputi = Pemilik, DIREKTUR = KOORDINATOR, Koordinator Fungsi = Pengelola.
+
+MR-016
+A: Terbalik.
+C: Level adalah hasil analisis, bukan dasar kategori.
+D: Selera dan besaran dipakai di evaluasi.
+E: Kategori tidak didasarkan pada kejadian.
+T: Kategori ← PENYEBAB. Area dampak ← DAMPAK.
+
+MR-017
+A: Layanan menyangkut penyampaian layanan.
+B: Infrastruktur menyangkut perangkat dan jaringan.
+C: Proses bisnis menyangkut alur kerja.
+D: Kepatuhan menyangkut peraturan.
+T: CIA + keaslian + nirsangkal = KEAMANAN SPBE.
+
+MR-018
+B: Tidak ada kerugian uang yang disebut.
+C: Tidak ada pelanggaran hukum.
+D: Tidak ada pemberitaan atau citra.
+E: Bukan kerusakan aset atau operasional TIK.
+T: Fisik dan mental pegawai = area SDM.
+
+MR-019
+A: Level 1 < 2 kali.
+B: Level 2 = 2–5 kali.
+D: Level 4 = 10–12 kali.
+E: Level 5 > 12 kali.
+T: 6–9 kali/tahun = level 3 KADANG-KADANG.
+
+MR-020
+A: Level 1 < 20%.
+B: Level 2 = 20–<40%.
+C: Level 3 = 40–<60%.
+E: Level 5 ≥ 80%.
+T: 60–<80% = level 4 SIGNIFIKAN.
+
+MR-021
+A: 8 adalah hasil 2×4 (matriks perkalian), bukan matriks PermenPAN-RB.
+B: 11 adalah sel kemungkinan 2 × dampak 3.
+D: 16 adalah sel kemungkinan 4 × dampak 3.
+E: 19 adalah sel kemungkinan 4 × dampak 4.
+T: Matriks PermenPAN-RB bukan perkalian. Baris kemungkinan 2 = 2, 7, 11, 13, 21.
+
+MR-022
+A: Biru untuk 1–5.
+B: Hijau untuk 6–10.
+C: Jingga untuk 16–20.
+E: Merah untuk 21–25.
+T: Biru 1–5, Hijau 6–10, KUNING 11–15, Jingga 16–20, Merah 21–25.
+
+MR-023
+B: Selera risiko bukan daftar risiko yang diabaikan.
+C: Bukan nilai kerugian finansial.
+D: Bukan skor kematangan.
+E: Bukan kuota jumlah risiko.
+T: Selera risiko = AMBANG MINIMUM besaran yang WAJIB ditangani per kategori.
+
+MR-024
+A: P (10) di bawah selera, jadi tidak wajib ditangani.
+B: Terbalik: yang di bawah selera tidak ditangani.
+D: Prioritas bukan urutan pencatatan.
+E: Ambang mengacu selera risiko, bukan level Tinggi.
+T: Besaran ≥ selera → ditangani. Besaran sama → EXPERT JUDGEMENT.
+
+MR-025
+A: Mitigasi menurunkan kemungkinan atau dampak oleh unit sendiri.
+B: Eskalasi menaikkan ke unit lebih tinggi karena wewenang.
+C: Penghindaran mengubah rencana kegiatan.
+D: Penerimaan membiarkan risiko.
+T: Kurang SUMBER DAYA → alihkan kepemilikan ke pihak lain = TRANSFER.
+
+MR-026
+B: Tidak ada pengalihan ke pihak lain.
+C: Eksploitasi untuk risiko positif.
+D: Pembagian untuk risiko positif.
+E: Penerimaan tidak menyiapkan langkah apa pun.
+T: Programmer cadangan + dokumentasi = MITIGASI (turunkan kemungkinan/dampak).
+
+MR-027
+A: Penerimaan membiarkan risiko.
+B: Tidak ada pengalihan kepemilikan.
+D: Tidak ada masalah kewenangan.
+E: Peningkatan untuk risiko positif.
+T: MENGUBAH rencana/kegiatan = PENGHINDARAN.
+
+MR-028
+A: Peningkatan untuk peluang yang belum pasti.
+B: Pembagian melibatkan pihak lain.
+C: Penerimaan tidak memanfaatkan peluang secara aktif.
+E: Mitigasi untuk risiko negatif.
+T: Peluang PASTI terjadi → manfaatkan maksimal = EKSPLOITASI.
+
+MR-029
+A: Mitigasi dan peningkatan dilakukan oleh unit sendiri.
+C: Penghindaran mengubah rencana; eskalasi soal wewenang.
+D: Eskalasi soal wewenang; eksploitasi untuk peluang pasti.
+E: Penerimaan tidak melibatkan pihak lain.
+T: Butuh pihak lain: negatif = TRANSFER, positif = PEMBAGIAN.
+
+MR-030
+A: Penerimaan bukan jawaban bila risikonya signifikan dan ada pihak berwenang.
+C: Kontrak internet cadangan bukan memindahkan tanggung jawab ke unit atas.
+D: Menghentikan layanan berlebihan.
+E: Unit kabupaten tidak berwenang menangani jaringan intra pemerintah.
+T: Di LUAR WEWENANG → ESKALASI ke unit lebih tinggi.
+
+MR-031
+A: Tidak perlu sampai besaran 1; cukup di bawah selera.
+B: Residual di bawah selera tidak perlu ditransfer.
+C: Eskalasi untuk masalah wewenang.
+D: Risiko tidak dihapus; tetap dipantau.
+T: Residual < selera → selesai ditangani, TETAP DIPANTAU.
+
+MR-032
+A: Terbalik: berkelanjutan harian, berkala triwulanan.
+B: Keduanya salah frekuensi.
+D: UPR justru melakukan pemantauan harian.
+E: Pemantauan berbeda dengan reviu kematangan.
+T: BERKELANJUTAN = harian oleh UPR. BERKALA = triwulan/tahunan/insidental atas rencana aksi.
+
+MR-033
+A: Kepemimpinan hanya 15%.
+B: Hasil penerapan 15%.
+C: Aktivitas penanganan 25%.
+E: Pencatatan bukan komponen berbobot 30%.
+T: Bobot: Kepemimpinan 15, PROSES 45, Aktivitas penanganan 25, Hasil 15.
+
+MR-034
+B: Level 3 adalah 55–74,99.
+C: Level 5 menuntut SELURUH pihak mampu memberi jaminan.
+D: Level 2 adalah 30–54,99.
+E: Level 1 < 30.
+T: 75–89,99 = level 4 RISIKO DIKELOLA.
+
+MR-035
+A: Periodik terjadwal, bukan segera.
+B: Laporan tahunan terlalu lambat.
+C: Reviu implementasi menilai kesesuaian proses.
+E: Laporan kematangan menilai level penerapan.
+T: Kondisi abnormal / permintaan pimpinan = INSIDENTAL.
+
+MR-036
+A: Itu keliru; risiko tidak pasti.
+B: Risiko bukan hanya peluang finansial.
+C: Kegagalan SI hanya contoh kejadian.
+E: Ancaman eksternal hanya salah satu sumber.
+T: ISO 31000: "effect of uncertainty on objectives".
+
+MR-037
+B: ISO 31000 netral (efek ketidakpastian).
+C: PermenPAN-RB 5/2020 memakai "peluang ... memengaruhi keberhasilan" (bisa positif).
+D: COSO ERM bukan yang dirujuk di sini.
+E: ITIL bukan sumber definisi risiko di modul.
+T: Definisi NEGATIF saja = PP 60/2008 (SPIP).
+
+MR-038
+A: Itu kepastian, kebalikannya.
+C: Kesalahan anggaran hanya contoh kejadian.
+D: Ketidakhadiran hanya contoh kejadian.
+E: Kegagalan perangkat hanya contoh kejadian.
+T: Ketidakpastian = KURANG INFORMASI tentang kemungkinan dan dampak.
+
+MR-039
+A: Programmer kompeten adalah risiko positif.
+B: Dukungan kebijakan adalah risiko positif.
+D: Teknologi interoperabilitas adalah risiko positif.
+E: Akses big data adalah risiko positif.
+T: Yang MENGHAMBAT (lisensi mahal, jaringan tak stabil, malware) = negatif.
+
+MR-040
+A: "Bukan alat sulap" adalah konsep keempat, tidak terkait keseragaman prosedur.
+B: Manajemen risiko tidak hanya untuk keuangan.
+C: Lingkungan modern justru makin kompleks.
+D: Manajemen risiko tidak menghilangkan semua risiko.
+T: Sama persis untuk semua kegiatan melanggar "sistematis tetapi TIDAK KAKU".
+
+MR-041
+A: Strategi mempertimbangkan konteks, bukan keinginan pimpinan semata.
+C: Anggaran lalu bukan penentu parameter.
+D: Jumlah pegawai bukan penentu parameter.
+E: Vendor bukan penentu parameter.
+T: Sifat INSTRUMEN menentukan parameter; tidak ada satu strategi untuk semua.
+
+MR-042
+B: Katalog layanan berisi daftar layanan.
+C: Roadmap EA adalah rencana arsitektur.
+D: KEDB berisi known error.
+E: Business case adalah justifikasi investasi.
+T: Sebaran kemungkinan × dampak = PETA RISIKO.
+
+MR-043
+A: Inovasi menyangkut pembaruan layanan.
+B: Pelayanan publik menyangkut kualitas layanan.
+C: Efisiensi menyangkut prioritas sumber daya.
+E: Reputasi vendor tidak relevan.
+T: Pemborosan, kecurangan, kesalahan berkurang = KEANDALAN PENGENDALIAN INTERN.
+
+MR-044
+A: Inklusif menyangkut pelibatan pihak.
+B: Dinamis menyangkut respons perubahan.
+D: Dapat disesuaikan menyangkut konteks.
+E: Perbaikan berkelanjutan menyangkut pembelajaran.
+T: Menyatu dengan rencana kerja dan tugas harian = TERINTEGRASI.
+
+MR-045
+A: Terstruktur menyangkut pendekatan konsisten.
+B: Inklusif menyangkut pelibatan.
+C: Informasi terbaik menyangkut data.
+D: Terintegrasi menyangkut penyatuan dengan tugas.
+T: Konteks berbeda → kerangka berbeda = DAPAT DISESUAIKAN.
+
+MR-046
+A: Dinamis menyangkut perubahan.
+C: Faktor manusia menyangkut budaya.
+D: Inklusif menyangkut pelibatan.
+E: Terstruktur menyangkut metode yang konsisten.
+T: Data historis + observasi + penilaian ahli = INFORMASI TERSEDIA & TERBAIK.
+
+MR-047
+B: Terstruktur menyangkut metode.
+C: Dapat disesuaikan menyangkut konteks.
+D: Informasi terbaik menyangkut data.
+E: Terintegrasi menyangkut penyatuan dengan tugas.
+T: Persepsi "formalitas" dan kesungguhan pegawai = FAKTOR MANUSIA & BUDAYA.
+
+MR-048
+A: Desain tidak mendahului integrasi.
+B: PDCA bukan siklus modul.
+C: Itu proses manajemen risiko.
+E: Itu domain EA.
+T: Integrasi → Desain → Implementasi → Pemantauan & Evaluasi → Perbaikan.
+
+MR-049
+A: Komunikasi & konsultasi termasuk proses.
+B: Penetapan konteks termasuk proses.
+D: Penanganan termasuk proses.
+E: Pencatatan & pelaporan termasuk proses.
+T: Enam proses: Kom-kons, Konteks, Penilaian, Penanganan, Pemantauan & reviu, Pencatatan & pelaporan.
+
+MR-050
+A: UPR melaksanakan.
+B: UKR mengawasi.
+C: Service desk tidak berperan dalam struktur risiko.
+D: Vendor bukan bagian struktur.
+T: Komite + kebijakan strategis = KOMITE PENGARAH TI.
+
+MR-051
+A: Menghindari semua risiko bukan budaya sadar risiko.
+C: Seluruh pegawai, bukan hanya pimpinan.
+D: Risiko dibahas terus, bukan hanya saat audit.
+E: Menyerahkan semua ke vendor bukan budaya sadar.
+T: Kenali + tindak lanjuti risiko POSITIF dan NEGATIF.
+
+MR-052
+B: Bentuk media bukan pembedanya.
+C: Keduanya berkelanjutan dan berulang.
+D: Sasaran pihak bukan pembedanya.
+E: Modul membedakan keduanya.
+T: Komunikasi = KESADARAN. Konsultasi = UMPAN BALIK.
+
+MR-053
+A: 1 bulan terlalu pendek.
+B: 3 bulan adalah periode pelaporan triwulan.
+C: 6 bulan bukan contoh modul.
+D: 5 tahun adalah horizon renstra.
+T: Periode penerapan manajemen risiko TI = 1 TAHUN.
+
+MR-054
+A: Direktur SIS adalah Koordinator.
+B: Koordinator Fungsi adalah Pengelola.
+D: Inspektur bukan bagian struktur pelaksana.
+E: Kabag Umum tidak disebut.
+T: Pemilik risiko = DEPUTI MIS.
+
+MR-055
+A: Pedoman MR SPBE adalah PermenPAN-RB 5/2020.
+B: Standar pelayanan diatur peraturan lain.
+C: Pengadaan diatur peraturan lain.
+E: Kearsipan diatur peraturan lain.
+T: Perka BPS 73/2016 = PRINSIP TATA KELOLA TI (6 prinsip).
+
+MR-056
+A: Aplikasi bukan penyebabnya.
+B: SDM bukan penyebabnya.
+C: Pengadaan bukan penyebabnya.
+D: Infrastruktur adalah yang terdampak, bukan penyebab.
+T: Kategori dari PENYEBAB: banjir = BENCANA ALAM.
+
+MR-057
+A: Tidak ada kerugian uang.
+B: Bukan kerusakan aset.
+C: Bukan dampak pada pegawai.
+E: Bukan penurunan capaian kinerja.
+T: Kepercayaan publik turun = REPUTASI.
+
+MR-058
+A: Level 1 peluang sangat kecil.
+C: Level 2 peluang 5–10%.
+D: Level 3 peluang 10–20%.
+E: Level 5 peluang > 50%.
+T: 20–50% = level 4 SERING.
+
+MR-059
+B: Data & Informasi menyangkut kualitas data.
+C: Layanan menyangkut penyampaian layanan.
+D: Aplikasi menyangkut sistem aplikasi.
+E: Kepatuhan menyangkut peraturan.
+T: CIA + keaslian + nonrepudiation = KEAMANAN.
+
+MR-060
+A: Probabilitas statistik termasuk pendekatan.
+B: Frekuensi termasuk pendekatan.
+D: Expert judgement termasuk pendekatan.
+E: Persentase peluang termasuk pendekatan.
+T: Harga perangkat terkait dampak, bukan kemungkinan.
+
+MR-061
+A: 9 adalah 3×3 (perkalian), bukan matriks PermenPAN-RB.
+B: 12 adalah hasil matriks perkalian 3×4, bukan sel 3×3.
+C: 16 adalah sel kemungkinan 4 × dampak 3.
+E: 17 adalah sel kemungkinan 3 × dampak 4.
+T: Baris kemungkinan 3 = 4, 10, 14, 17, 22.
+
+MR-062
+A: 5 adalah 1×5 (perkalian).
+B: 8 adalah sel kemungkinan 1 × dampak 4.
+D: 13 adalah sel kemungkinan 2 × dampak 4.
+E: 25 adalah sel 5 × 5.
+T: Baris kemungkinan 1 = 1, 3, 5, 8, 20; dampak sangat signifikan langsung Tinggi.
+
+MR-063
+A: 5 adalah 5×1 (perkalian).
+B: 15 adalah sel kemungkinan 5 × dampak 2.
+C: 20 adalah sel kemungkinan 1 × dampak 5.
+D: 25 adalah sel 5 × 5.
+T: Baris kemungkinan 5 = 9, 15, 18, 23, 25.
+
+MR-064
+B: Sedang 11–15.
+C: Tinggi 16–20.
+D: Rendah 6–10.
+E: Sangat rendah 1–5.
+T: Sel 4 × 5 = 24 → SANGAT TINGGI (21–25).
+
+MR-065
+A: 7 = 3 + 4, bukan perkalian.
+C: 14 adalah sel matriks PermenPAN-RB 3×3, bukan rumus perkalian.
+D: 17 adalah sel PermenPAN-RB 3×4, bukan rumus alternatif.
+E: 20 adalah 4×5.
+T: Matriks ALTERNATIF = kemungkinan × dampak; 3 × 4 = 12 (Sedang).
+
+MR-066
+A: Ambang adalah selera risiko (20), bukan level Sedang.
+C: Tidak ada masalah kewenangan.
+D: Risiko tetap dicatat.
+E: Tidak perlu dialihkan.
+T: Besaran < selera → TIDAK WAJIB ditangani.
+
+MR-067
+B: Kejadian adalah peristiwa risikonya.
+C: Dampak adalah akibatnya.
+D: Area dampak adalah pengelompokan akibat.
+E: Selera adalah ambang evaluasi.
+T: Akar masalah internal/eksternal = PENYEBAB.
+
+MR-068
+A: Urutan abjad tidak rasional.
+B: Undian tidak rasional.
+C: Urutan catat tidak relevan.
+E: Biaya termurah bukan aturan modul.
+T: Besaran sama → EXPERT JUDGEMENT.
+
+MR-069
+A: Mencatat adalah pencatatan.
+B: Menghitung besaran adalah analisis.
+C: Melapor adalah pelaporan.
+D: Menghapus bukan penanganan.
+T: Penanganan = MEMODIFIKASI PENYEBAB.
+
+MR-070
+A: Eksploitasi untuk peluang yang sudah pasti.
+B: Pembagian bekerja sama dengan pihak lain.
+D: Penerimaan pasif.
+E: Transfer untuk risiko negatif.
+T: Memperbesar peluang yang belum pasti = PENINGKATAN.
+
+MR-071
+A: Biaya mitigasi lebih besar dari manfaat.
+B: Transfer juga berbiaya.
+D: Menghindari berarti mengubah kegiatan; berlebihan.
+E: Tidak ada masalah kewenangan.
+T: Biaya > manfaat / dampak sangat kecil = PENERIMAAN.
+
+MR-072
+B: Jumlah pegawai dan server bukan dasar matriks.
+C: Itu atribut identifikasi.
+D: Itu dokumen layanan.
+E: Itu unsur strategi.
+T: Matriks opsi = LEVEL RISIKO × SUMBER DAYA × KEMAMPUAN UPR.
+
+MR-073
+A: Opsi penanganan termasuk isi rencana.
+C: Rencana aksi termasuk isi.
+D: Keluaran termasuk isi.
+E: Jadwal dan penanggung jawab termasuk isi.
+T: Soal KECUALI: "harga saham penyedia" jelas di luar konteks.
+
+MR-074
+A: Residual masih di atas selera.
+B: Selera tidak dinaikkan untuk menutupi risiko.
+C: Risiko tidak dihapus.
+E: Tidak boleh diterima tanpa catatan.
+T: Residual ≥ selera → ULANGI penilaian & penanganan.
+
+MR-075
+A: Auditor eksternal tahunan bukan pemantauan berkelanjutan.
+B: Bukan hanya saat insiden.
+C: Triwulanan adalah pemantauan berkala.
+D: Lima tahun tidak disebut.
+T: BERKELANJUTAN = HARIAN oleh UPR.
+
+MR-076
+A: Harian adalah pemantauan berkelanjutan.
+B: Mingguan tidak disebut.
+C: Lima tahunan tidak disebut.
+D: Reviu tidak hanya sekali.
+T: Reviu implementasi = TRIWULANAN atau insidental.
+
+MR-077
+B: 10% adalah bobot analisis/komunikasi di dalam proses.
+C: 25% adalah aktivitas penanganan.
+D: 45% adalah proses.
+E: 50% tidak ada.
+T: Kepemimpinan = 15%.
+
+MR-078
+A: Konteks 15%.
+C: Analisis 10%.
+D: Komunikasi 10%.
+E: Evaluasi 5%.
+T: Di dalam proses: Identifikasi 30, PENANGANAN 25, Konteks 15.
+
+MR-079
+A: 30% adalah keberhasilan menurunkan level.
+B: 50% tidak ada.
+C: 60% tidak ada.
+E: 100% adalah total komponen.
+T: Penanganan dijalankan 70% + berhasil menurunkan level 30%.
+
+MR-080
+A: Level 1 < 30.
+B: Level 3 = 55–74,99.
+D: Level 4 = 75–89,99.
+E: Level 5 = 90–100.
+T: 30–54,99 = level 2 SADAR RISIKO.
+
+MR-081
+B: Level 2 masih sadar risiko.
+C: Level 3 risiko ditetapkan.
+D: Level 4 jaminan hanya dari penanggung jawab langsung.
+E: Level 1 belum sadar.
+T: SELURUH pihak mampu menjamin = LEVEL 5.
+
+MR-082
+A: Periodik terjadwal.
+B: Tahunan terlalu lambat.
+C: Berkelanjutan adalah pemantauan, bukan pelaporan.
+E: Reviu kematangan menilai level.
+T: Permintaan khusus pimpinan di luar jadwal = INSIDENTAL.
+
+MR-083
+A: Mengomunikasikan aktivitas termasuk tujuan.
+B: Informasi keputusan termasuk tujuan.
+C: Peningkatan kualitas termasuk tujuan.
+D: Akuntabilitas termasuk tujuan.
+T: Pelaporan tidak MENGGANTIKAN proses penanganan.
+
+MR-084
+A: Terlalu sempit.
+B: Terlalu sempit.
+D: Bukan pengelompokan modul.
+E: Bukan pengelompokan modul.
+T: Internal, eksternal, instansi, non-instansi + HUBUNGANNYA.
+
+MR-085
+A: Mitigasi oleh unit sendiri, padahal di luar wewenang.
+C: Penerimaan tidak tepat untuk risiko yang dapat ditangani unit atas.
+D: Menghindari berarti membatalkan proyek.
+E: Eksploitasi untuk risiko positif.
+T: Bergantung kebijakan pihak lain/di luar wewenang = ESKALASI.
+
+MR-086
+A: 12 adalah hasil 3×4 (perkalian), bukan matriks PermenPAN-RB.
+B: 14 adalah sel 3 × 3.
+C: 16 adalah sel kemungkinan 4 × dampak 3.
+E: 19 adalah sel 4 × 4.
+T: Baris kemungkinan 3: 4, 10, 14, 17, 22 → dampak 4 = 17 (Tinggi).
+
+MR-087
+B: Sangat rendah 1–5.
+C: Rendah 6–10.
+D: Tinggi 16–20.
+E: Sangat tinggi 21–25.
+T: Sel 5 × 2 = 15 → SEDANG.
+
+MR-088
+A: Ambangnya selera risiko (12), bukan level Sedang.
+C: Kategori tidak menentukan eskalasi.
+D: Selera tidak diubah demi satu risiko.
+E: Risiko tetap tercatat dan dipantau.
+T: 11 < 12 → tidak wajib ditangani, TETAP DIPANTAU.
+
+MR-089
+A: Mitigasi oleh unit sendiri.
+B: Penghindaran mengubah kegiatan.
+D: Penerimaan membiarkan risiko.
+E: Bukan masalah wewenang.
+T: Kurang SDM → diserahkan ke pihak lain melalui kontrak = TRANSFER.
+
+MR-090
+A: Peningkatan untuk peluang belum pasti.
+B: Pembagian butuh kerja sama.
+C: Penerimaan pasif.
+D: Eskalasi soal wewenang.
+T: DIPASTIKAN terjadi → EKSPLOITASI.
+
+MR-091
+A: Eksploitasi untuk peluang pasti yang dapat dimanfaatkan sendiri.
+C: Peningkatan dilakukan sendiri.
+D: Transfer untuk risiko negatif.
+E: Mitigasi untuk risiko negatif.
+T: Peluang butuh KERJA SAMA pihak lain = PEMBAGIAN.
+
+MR-092
+B: Layanan adalah area dampaknya, bukan kategori penyebab.
+C: Aplikasi tidak terlibat.
+D: Pendingin tua bukan bencana alam.
+E: SDM tidak terlibat.
+T: Kategori dari PENYEBAB: pendingin ruang server = INFRASTRUKTUR.
+
+MR-093
+A: Tidak ada kerugian uang yang disebut.
+B: Bukan capaian kinerja.
+C: Bukan kerusakan aset.
+E: Bukan dampak pegawai.
+T: Pemberitaan + kepercayaan publik = REPUTASI.
+
+MR-094
+A: Pemilik = Deputi MIS.
+B: Pengelola = Koordinator Fungsi Integrasi SIS.
+D: UKR adalah unit pengawas.
+E: Komite Pengarah adalah komite kebijakan.
+T: Direktur SIS = KOORDINATOR risiko TI.
+
+MR-095
+A: Berkala bersifat triwulanan/tahunan.
+B: Reviu implementasi bersifat triwulanan.
+C: Reviu kematangan menilai level.
+D: Pelaporan insidental adalah laporan, bukan pemantauan.
+T: Harian sebagai bagian proses bisnis = BERKELANJUTAN.
+
+MR-096
+A: Terintegrasi menyangkut penyatuan dengan tugas.
+C: Dapat disesuaikan menyangkut konteks.
+D: Dinamis menyangkut respons perubahan.
+E: Perbaikan berkelanjutan menyangkut pembelajaran.
+T: Libatkan semua pihak = INKLUSIF.
+
+MR-097
+B: Konteks 15%.
+C: Analisis 10%.
+D: Penanganan 25%.
+E: Komunikasi 10%.
+T: Subkomponen proses terbesar = IDENTIFIKASI (30%).
+
+MR-098
+A: Periodik terjadwal.
+B: Reviu implementasi menilai kepatuhan proses.
+C: Berkelanjutan adalah pemantauan harian.
+E: Tahunan terlalu lambat.
+T: Kondisi abnormal → INSIDENTAL.
+
+MR-099
+A: Sel 2 × 2 = 7, bukan 2 × 3.
+B: Besaran sama dengan selera belum di bawah selera.
+D: 6 adalah 2×3 (perkalian), bukan matriks PermenPAN-RB.
+E: 13 adalah sel 2 × 4.
+T: Harus DI BAWAH selera (bukan sama dengan); 11 = 11 → lanjutkan.
+
+MR-100
+A: Informasi umum berisi nama, tugas, dan fungsi UPR.
+B: Sasaran TI berisi indikator dan target.
+C: Pemangku kepentingan berisi pihak terkait.
+D: Kategori risiko ditetapkan pada kriteria.
+T: Nama peraturan + amanatnya = IDENTIFIKASI PERATURAN.
+
+MR-101
+A: 59/2020 = pemantauan & evaluasi SPBE.
+C: 32/2020 = JF Pranata Komputer.
+D: PP 60/2008 = SPIP.
+E: Perpres 39/2019 = Satu Data Indonesia.
+T: Pedoman MR SPBE = PermenPAN-RB 5/2020.
+
+MR-102
+B: Level 1 < 2 kali.
+C: Level 2 = 2–5 kali.
+D: Level 4 = 10–12 kali.
+E: Level 5 > 12 kali.
+T: 6–9 kali per tahun = level 3.
