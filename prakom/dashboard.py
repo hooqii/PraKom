@@ -346,7 +346,7 @@ Sampai saat itu, angka Prakom Aceh di bawah adalah <b>estimasi</b> dari agregat 
       <div><span class="label">Field jumlah pelamar di API</span><b>${(MO.new_keys||[]).length?esc(MO.new_keys.join(", ")):"belum ada"}</b><span class="small">${MO.ok?"pengambilan terakhir berhasil":`<b class="red">gagal${MO.error?": "+esc(String(MO.error).slice(0,100)):""}</b>`}</span></div>
      </div>
      ${alerts.length?`<div class="callout" style="margin-top:10px"><b>Perubahan terdeteksi${MO.events_at?" ("+esc(wib(MO.events_at))+")":""}:</b><ul class="small">${alerts.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>`:""}
-     <p class="small" style="margin:8px 0 0">Jumlah pelamar tidak tersedia di API: angka pelamar BPS/nasional dicatat dari rekap BKN yang dikutip media (lihat tabel sumber). Setiap data baru membangun ulang situs; halaman yang sedang terbuka memuat <code>data.json</code> dan menggambar ulang grafik tanpa reload.</p></div>`;
+     <p class="small" style="margin:8px 0 0">Jumlah pelamar tidak tersedia di API SSCASN. Angka pelamar BPS/nasional diambil otomatis tiap jam dari salinan infografik harian BKN, yang sudah dicocokkan dengan kutipan media (lihat tabel sumber). Setiap data baru membangun ulang situs; halaman yang sedang terbuka memuat <code>data.json</code> dan menggambar ulang grafik tanpa reload.</p></div>`;
   }
 
   // ---- 01 Prakom Aceh

@@ -1,4 +1,4 @@
-# Pemantauan otomatis data formasi & jadwal SSCASN (endpoint publik, tanpa kredensial).
+# Pemantauan otomatis: rekap pelamar BKN (nasional & BPS) + data formasi & jadwal SSCASN (sumber publik, tanpa kredensial).
 # Tiap jam: ambil data -> bila berubah, commit ke main -> Vercel otomatis deploy ulang situs.
 # Bila ada peristiwa penting (field jumlah pelamar muncul, kuota/jadwal BPS berubah) dibuka issue -> notifikasi GitHub.
 name: Update data SSCASN
@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Ambil data SSCASN (formasi + jadwal BPS)
+      - name: Ambil data (rekap pelamar BKN + formasi + jadwal BPS)
         id: up
         env:
           PRAKOM_DB_PATH: ${{ runner.temp }}/prakom.sqlite   # DB sementara; riwayat tryout pribadi tidak ikut
@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/raw/sscasn
+          git add data/raw/sscasn data/seed_observations.csv
           if git diff --cached --quiet; then echo "tidak ada perubahan"; exit 0; fi
           git commit -m "data: pembaruan otomatis SSCASN ${{ steps.up.outputs.stamp }}"
           git pull --rebase origin main

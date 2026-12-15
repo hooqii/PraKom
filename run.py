@@ -3,7 +3,8 @@
 
   python3 run.py init                 # buat DB + muat data/seed_observations.csv + snapshot formasi
   python3 run.py collect [--force]    # ambil API publik SSCASN (maks 1x / jam), cek schema drift
-  python3 run.py autoupdate           # 1 putaran pemantauan: formasi + jadwal BPS + data/raw/sscasn/status.json
+  python3 run.py autoupdate           # 1 putaran pemantauan: rekap pelamar BKN + formasi + jadwal BPS + status.json
+  python3 run.py bkn                  # ambil rekap pelamar BKN terbaru (nasional & BPS) -> seed_observations.csv
                                       #   (dijalankan GitHub Actions tiap jam; commit hanya bila ada perubahan)
   python3 run.py add                  # tambah observasi manual (interaktif) — mis. rekap BKN harian
   python3 run.py pelamar WAKTU --bps PILIH SUBMIT [--nasional PILIH SUBMIT] --sumber NAMA --url URL
@@ -50,6 +51,7 @@ def cmd_autoupdate():
     """Satu putaran pemantauan otomatis (dipakai GitHub Actions tiap jam; bisa juga dijalankan lokal)."""
     import os
     from prakom.collect_sscasn import autoupdate
+    bkn = _bkn()
     cmd_init()
     res = autoupdate(db.connect())
     st = res["status"]
@@ -57,10 +59,33 @@ def cmd_autoupdate():
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as f:
-            f.write("commit=%s\n" % str(res["status_written"]).lower())
+            f.write("commit=%s\n" % str(bool(res["status_written"] or bkn)).lower())
             f.write("ok=%s\n" % str(st["ok"]).lower())
             f.write("stamp=%s\n" % st["last_check"])
             f.write("events=%s\n" % " | ".join(res["events"]).replace("\n", " "))
+
+
+def _bkn():
+    """Rekap pelamar BKN baru -> seed CSV. Gagal jaringan/format tidak menghentikan pemantauan lain."""
+    from prakom.collect_bkn import update_seed, SOURCE_URL
+    try:
+        new = update_seed()
+    except Exception as e:
+        print("rekap BKN: gagal diambil dari %s: %r" % (SOURCE_URL, e))
+        return []
+    for r in new:
+        print("rekap BKN baru: %s %s pelamar %s submit %s" % (r["timestamp"], r["scope"], r["applicant_count"],
+                                                             r["submitted_count"]))
+    if not new:
+        print("rekap BKN: tidak ada rilis baru")
+    return new
+
+
+def cmd_bkn():
+    if _bkn():
+        cmd_init()
+        from prakom.dashboard import build
+        print(build())
 
 
 def cmd_pelamar(argv):
@@ -195,6 +220,8 @@ def main(argv):
         print(json.dumps(collect(db.connect(), force="--force" in argv), indent=1, ensure_ascii=False))
     elif c == "autoupdate":
         cmd_autoupdate()
+    elif c == "bkn":
+        cmd_bkn()
     elif c == "add":
         cmd_add()
     elif c == "pelamar":

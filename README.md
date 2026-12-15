@@ -39,9 +39,17 @@ tab kembali aktif, atau lewat tombol "cek sekarang"): dashboard memuat `data.jso
 di tempat** (posisi gulir & tabel yang terbuka dipertahankan, tanpa reload), sedangkan halaman Belajar/Tryout
 menampilkan tautan "data baru tersedia".
 
-Jumlah pelamar tidak ada di API, jadi rekap BKN baru dimasukkan lewat `run.py pelamar` (lalu commit + push) atau
-langsung mengedit `data/seed_observations.csv` di GitHub. Setelah Vercel selesai membangun ulang, dashboard yang sedang
-terbuka ikut diperbarui.
+Jumlah pelamar tidak ada di API SSCASN. BKN merilisnya lewat infografik harian di Instagram, yang **tidak** diambil
+langsung. `autoupdate` (dan `python3 run.py bkn`) membaca salinan rilis itu dari blok JSON di
+[analitica.id](https://analitica.id/tools/jumlah-pendaftar-cpns-2026) (`prakom/collect_bkn.py`). Angka nasional dan
+seluruh BPS ditambahkan ke `data/seed_observations.csv` hanya bila tanggal rilisnya belum tercatat. Angka situs ini sama
+persis dengan kutipan media untuk semua rilis 4–14 Des. `deploy/build.py` juga menjalankannya di setiap build Vercel;
+bila gagal, build tetap jalan. Bila situs itu berhenti diperbarui, rekap tetap bisa dimasukkan lewat `run.py pelamar`
+atau dengan mengedit CSV di GitHub.
+
+**Bila workflow tidak pernah jalan** (tab Actions kosong): buka Settings → Actions → General, pilih *Allow all actions*,
+lalu Actions → "Update data SSCASN" → *Run workflow* sekali. GitHub kadang baru menjalankan jadwal (`schedule`) di repo
+baru setelah workflow pernah dijalankan manual. Jadwal juga nonaktif otomatis setelah 60 hari tanpa aktivitas repo.
 
 **Grafik di dashboard** (semua punya tooltip dan tabel data):
 corong seleksi Prakom Aceh (median + P10–P90 sampai 11 kursi) · pelamar & submit seluruh BPS dengan proyeksi sampai

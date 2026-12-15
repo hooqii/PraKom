@@ -15,5 +15,7 @@ def run(*args):
 
 with tempfile.TemporaryDirectory(prefix="formasi-vercel-") as tmp:
     os.environ["PRAKOM_DB_PATH"] = str(Path(tmp) / "prakom.sqlite")
+    # rekap pelamar BKN terbaru ikut terambil di setiap build (gagal jaringan tidak menggagalkan build)
+    subprocess.run([sys.executable, "-m", "prakom.collect_bkn"], cwd=ROOT, env=os.environ.copy(), check=False)
     run("run.py", "init")
     run("run.py", "dashboard")
