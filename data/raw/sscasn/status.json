@@ -1,12 +1,23 @@
 {
- "last_check": "2026-12-20T08:08:37Z",
- "ok": false,
- "error": "RemoteDisconnected('Remote end closed connection without response')",
+ "last_check": "2026-12-20T14:32:23Z",
+ "ok": true,
+ "error": null,
  "last_change": "2026-12-14T15:46:32Z",
- "rows_total": null,
- "rows_bps": null,
- "bps_quota_sum": null,
- "target_rows": null,
+ "rows_total": 28683,
+ "rows_bps": 135,
+ "bps_quota_sum": 7285,
+ "target_rows": [
+  {
+   "formation_type": "UMUM",
+   "quota": 11,
+   "extra_fields": null
+  },
+  {
+   "formation_type": "PENYANDANG DISABILITAS",
+   "quota": 1,
+   "extra_fields": null
+  }
+ ],
  "quota_total": 142954,
  "new_keys": [],
  "events": [],
