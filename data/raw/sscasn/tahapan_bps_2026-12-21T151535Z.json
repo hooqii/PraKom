@@ -1,0 +1,210 @@
+[
+ {
+  "urutan": 1,
+  "nama": null,
+  "tanggal_mulai": "2026-11-26 00:01:00",
+  "tanggal_akhir": "2026-11-29 23:59:00",
+  "tanggal_final": "2026-11-28 19:52:10",
+  "link": "https://casn.bps.go.id/"
+ },
+ {
+  "urutan": 2,
+  "nama": "Pengumuman Lowongan",
+  "tanggal_mulai": "2026-11-25 23:59:00",
+  "tanggal_akhir": "2026-12-09 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 3,
+  "nama": "Pendaftaran",
+  "tanggal_mulai": "2026-11-27 23:59:00",
+  "tanggal_akhir": "2026-12-27 23:59:00",
+  "tanggal_final": "2026-11-30 11:55:03",
+  "link": "https://casn.bps.go.id/"
+ },
+ {
+  "urutan": 4,
+  "nama": null,
+  "tanggal_mulai": "2026-11-27 00:01:00",
+  "tanggal_akhir": "2027-01-04 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 5,
+  "nama": "Pengumuman Hasil Seleksi Administrasi",
+  "tanggal_mulai": "2027-01-05 00:01:00",
+  "tanggal_akhir": "2027-01-08 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 6,
+  "nama": "Masa Sanggah Administrasi",
+  "tanggal_mulai": "2027-01-09 00:01:00",
+  "tanggal_akhir": "2027-01-11 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 7,
+  "nama": null,
+  "tanggal_mulai": "2027-01-09 00:01:00",
+  "tanggal_akhir": "2027-01-13 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 8,
+  "nama": "Pengumuman Pasca Sanggah Administrasi",
+  "tanggal_mulai": "2027-01-14 00:01:00",
+  "tanggal_akhir": "2027-01-16 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 9,
+  "nama": null,
+  "tanggal_mulai": "2027-01-23 00:01:00",
+  "tanggal_akhir": "2027-01-26 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 10,
+  "nama": "Pengumuman Jadwal SKD/Selkom",
+  "tanggal_mulai": "2027-01-27 00:01:00",
+  "tanggal_akhir": "2027-02-01 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 11,
+  "nama": "Pelaksanaan SKD/Selkom",
+  "tanggal_mulai": "2027-02-02 00:01:00",
+  "tanggal_akhir": "2027-02-21 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 12,
+  "nama": null,
+  "tanggal_mulai": "2027-02-17 00:01:00",
+  "tanggal_akhir": "2027-02-28 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 13,
+  "nama": "Pengumuman Hasil SKD/Selkom",
+  "tanggal_mulai": "2027-03-01 00:01:00",
+  "tanggal_akhir": "2027-03-07 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 14,
+  "nama": null,
+  "tanggal_mulai": "2027-03-18 00:01:00",
+  "tanggal_akhir": "2027-03-20 23:59:00",
+  "tanggal_final": null,
+  "link": null
+ },
+ {
+  "urutan": 15,
+  "nama": null,
+  "tanggal_mulai": "2027-03-21 00:01:00",
+  "tanggal_akhir": "2027-03-23 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 16,
+  "nama": "Pengumuman Jadwal SKB/SKT/SKTT",
+  "tanggal_mulai": "2027-03-24 00:01:00",
+  "tanggal_akhir": "2027-03-29 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 17,
+  "nama": "Pelaksanaan SKB CAT/SKT CAT/SKTT CAT Metode CAT",
+  "tanggal_mulai": "2027-03-30 00:01:00",
+  "tanggal_akhir": "2027-04-06 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 18,
+  "nama": "Pelaksanaan SKB Tambahan/SKT non CAT/SKTT non CAT",
+  "tanggal_mulai": "2027-04-03 00:01:00",
+  "tanggal_akhir": "2027-04-12 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 19,
+  "nama": null,
+  "tanggal_mulai": "2027-04-13 00:01:00",
+  "tanggal_akhir": "2027-04-17 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 20,
+  "nama": "Pengumuman Pra Sanggah Hasil Integrasi Akhir",
+  "tanggal_mulai": "2027-04-15 00:01:00",
+  "tanggal_akhir": "2027-04-20 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 21,
+  "nama": "Masa Sanggah Hasil Integrasi Akhir",
+  "tanggal_mulai": "2027-04-21 00:01:00",
+  "tanggal_akhir": "2027-04-23 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 22,
+  "nama": null,
+  "tanggal_mulai": "2027-04-21 00:01:00",
+  "tanggal_akhir": "2027-04-24 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 24,
+  "nama": "Pengumuman Pasca Sanggah Hasil  Integrasi Akhir",
+  "tanggal_mulai": "2027-04-29 00:01:00",
+  "tanggal_akhir": "2027-05-02 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 24,
+  "nama": null,
+  "tanggal_mulai": "2027-04-25 00:01:00",
+  "tanggal_akhir": "2027-04-28 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 25,
+  "nama": "Pengisian DRH",
+  "tanggal_mulai": "2027-05-03 00:01:00",
+  "tanggal_akhir": "2027-05-17 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ },
+ {
+  "urutan": 26,
+  "nama": null,
+  "tanggal_mulai": "2027-05-08 00:01:00",
+  "tanggal_akhir": "2027-05-22 23:59:00",
+  "tanggal_final": null,
+  "link": ""
+ }
+]

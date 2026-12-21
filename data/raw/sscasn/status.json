@@ -1,8 +1,8 @@
 {
- "last_check": "2026-12-21T05:37:40Z",
+ "last_check": "2026-12-21T15:15:35Z",
  "ok": true,
  "error": null,
- "last_change": "2026-12-14T15:46:32Z",
+ "last_change": "2026-12-21T15:15:35Z",
  "rows_total": 28683,
  "rows_bps": 135,
  "bps_quota_sum": 7285,
@@ -20,9 +20,11 @@
  ],
  "quota_total": 142954,
  "new_keys": [],
- "events": [],
- "events_at": null,
- "spf_file": "spf_bps_2026-12-14T154131Z.json",
- "tahapan_file": "tahapan_bps_2026-12-14T154632Z.json",
+ "events": [
+  "Jadwal BPS berubah: Pendaftaran: ['2026-11-27 23:59:00', '2026-12-21 23:59:00'] -> ['2026-11-27 23:59:00', '2026-12-27 23:59:00']"
+ ],
+ "events_at": "2026-12-21T15:15:35Z",
+ "spf_file": "spf_bps_2026-12-21T151535Z.json",
+ "tahapan_file": "tahapan_bps_2026-12-21T151535Z.json",
  "interval": "tiap jam (GitHub Actions)"
 }
