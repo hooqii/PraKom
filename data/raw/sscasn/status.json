@@ -1,7 +1,7 @@
 {
- "last_check": "2026-12-30T06:21:24Z",
+ "last_check": "2026-12-30T15:06:58Z",
  "ok": true,
- "error": "<HTTPError 429: 'Too Many Requests'>",
+ "error": null,
  "last_change": "2026-12-21T15:15:35Z",
  "rows_total": 28683,
  "rows_bps": 135,
